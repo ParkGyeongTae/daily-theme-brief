@@ -1,0 +1,52 @@
+{
+  "brief_date": "2026-11-30",
+  "weekday": "월",
+  "collection_window_kst": {
+    "start": "2026-11-29T07:00:00+09:00",
+    "end_exclusive": "2026-11-30T07:00:00+09:00"
+  },
+  "markets": {
+    "KR": {
+      "status": "거래 없음",
+      "trading_date": null,
+      "reason": "수집 기간(11/29 07:00~11/30 07:00 KST)은 일요일 11/29 하루로, KRX 정규장 없음. 직전 정규장 11/27(금) 15:30 KST 종료는 기간 이전.",
+      "price_source": "NAVER API (조회 불필요: 기간 내 정규장 없음)",
+      "top30": [],
+      "candidates": [],
+      "selected_theme": null
+    },
+    "US": {
+      "status": "거래 없음",
+      "trading_date": null,
+      "reason": "수집 기간은 미 동부 11/28(토) 17:00 ~ 11/29(일) 17:00 ET로 주말. 직전 정규장 11/27(금, 추수감사절 다음날 조기폐장 13:00 ET = 11/28 03:00 KST) 종료는 기간 이전.",
+      "price_source": "Yahoo Finance (조회 불필요: 기간 내 정규장 없음)",
+      "top30": [],
+      "candidates": [],
+      "selected_theme": null
+    }
+  },
+  "articles": [],
+  "messages": {
+    "theme": {
+      "channel_id": "C0CDFHG8PL7",
+      "parent": "📊 **Daily Theme Brief** | 2026-11-30 (월)\n_최근 24시간 마감 정규장·뉴스 · 11/29 07:00 ~ 11/30 07:00 KST_\n\n🇰🇷 **한국**\n• 거래 없음\n\n🇺🇸 **미국**\n• 거래 없음",
+      "replies": {},
+      "parent_ts": "1795990195.171679"
+    },
+    "english": {
+      "channel_id": "C0CMAQC3C0N",
+      "parent": "📊 **Daily Theme English Brief** | 2026-11-30 (월)\n_최근 24시간 마감 정규장·뉴스 · 11/29 07:00 ~ 11/30 07:00 KST_\n\n🇰🇷 **Korea / 한국**\n• No trading session in this period / 거래 없음\n\n🇺🇸 **US / 미국**\n• No trading session in this period / 거래 없음",
+      "replies": {},
+      "key_expressions": [],
+      "parent_ts": "1795990196.495039"
+    }
+  },
+  "verification": {
+    "passed": true,
+    "checks": [
+      "두 시장 모두 기간 내 정규장 없음 → 📊, 스레드 안내·답글 생략",
+      "출처·수치 없음",
+      "글자 수 3000 이하"
+    ]
+  }
+}
