@@ -1,0 +1,769 @@
+{
+ "brief_date": "2026-12-01",
+ "window": "2026-11-30T07:00+09:00 <= t < 2026-12-01T07:00+09:00",
+ "korea": {
+  "status": "theme",
+  "trading_day": "2026-11-30",
+  "source": {
+   "list_api": "https://stock.naver.com/api/stockSecurity/individual-stocks/v3/domestic?listingType=marketCapDesc&exchangeType=krx&index=0..27&size=100",
+   "list_total": 2774,
+   "unique": 2774,
+   "daily_api": "https://stock.naver.com/api/stockSecurity/items/v2/domestic/{code}/daily-prices?size=5",
+   "price_field": "regularMarketClosingPrice",
+   "compare": "2026-11-30 vs 2026-11-27",
+   "excluded": [
+    "0175C0 유캐스트(2026-11-30 신규상장, 전일 종가 없음)"
+   ],
+   "note": "상위 30 basePrice=직전 정규장 종가 일치, ETF·우선주 등 없음"
+  },
+  "top30": [
+   {
+    "rank": 1,
+    "code": "340440",
+    "name": "세림B&G",
+    "market": "KOSDAQ",
+    "prevDate": "2026-11-27",
+    "prev": 1800.0,
+    "close": 2340.0,
+    "pct": 30.0
+   },
+   {
+    "rank": 2,
+    "code": "356680",
+    "name": "엑스게이트",
+    "market": "KOSDAQ",
+    "prevDate": "2026-11-27",
+    "prev": 14270.0,
+    "close": 18550.0,
+    "pct": 29.99
+   },
+   {
+    "rank": 3,
+    "code": "250930",
+    "name": "예선테크",
+    "market": "KOSDAQ",
+    "prevDate": "2026-11-27",
+    "prev": 1187.0,
+    "close": 1543.0,
+    "pct": 29.99
+   },
+   {
+    "rank": 4,
+    "code": "475400",
+    "name": "씨메스로보틱스",
+    "market": "KOSDAQ",
+    "prevDate": "2026-11-27",
+    "prev": 18580.0,
+    "close": 24150.0,
+    "pct": 29.98
+   },
+   {
+    "rank": 5,
+    "code": "060900",
+    "name": "에이전트AI",
+    "market": "KOSDAQ",
+    "prevDate": "2026-11-27",
+    "prev": 1144.0,
+    "close": 1487.0,
+    "pct": 29.98
+   },
+   {
+    "rank": 6,
+    "code": "456010",
+    "name": "아이씨티케이",
+    "market": "KOSDAQ",
+    "prevDate": "2026-11-27",
+    "prev": 17850.0,
+    "close": 23200.0,
+    "pct": 29.97
+   },
+   {
+    "rank": 7,
+    "code": "093240",
+    "name": "형지엘리트",
+    "market": "KOSPI",
+    "prevDate": "2026-11-27",
+    "prev": 1378.0,
+    "close": 1791.0,
+    "pct": 29.97
+   },
+   {
+    "rank": 8,
+    "code": "096870",
+    "name": "엘디티",
+    "market": "KOSDAQ",
+    "prevDate": "2026-11-27",
+    "prev": 1308.0,
+    "close": 1700.0,
+    "pct": 29.97
+   },
+   {
+    "rank": 9,
+    "code": "103230",
+    "name": "에스앤더블류",
+    "market": "KOSDAQ",
+    "prevDate": "2026-11-27",
+    "prev": 1378.0,
+    "close": 1791.0,
+    "pct": 29.97
+   },
+   {
+    "rank": 10,
+    "code": "049070",
+    "name": "인탑스",
+    "market": "KOSDAQ",
+    "prevDate": "2026-11-27",
+    "prev": 14460.0,
+    "close": 18790.0,
+    "pct": 29.94
+   },
+   {
+    "rank": 11,
+    "code": "001380",
+    "name": "SG글로벌",
+    "market": "KOSPI",
+    "prevDate": "2026-11-27",
+    "prev": 541.0,
+    "close": 703.0,
+    "pct": 29.94
+   },
+   {
+    "rank": 12,
+    "code": "196700",
+    "name": "웹스",
+    "market": "KOSDAQ",
+    "prevDate": "2026-11-27",
+    "prev": 795.0,
+    "close": 1033.0,
+    "pct": 29.94
+   },
+   {
+    "rank": 13,
+    "code": "353190",
+    "name": "휴럼",
+    "market": "KOSDAQ",
+    "prevDate": "2026-11-27",
+    "prev": 1189.0,
+    "close": 1545.0,
+    "pct": 29.94
+   },
+   {
+    "rank": 14,
+    "code": "208640",
+    "name": "썸에이지",
+    "market": "KOSDAQ",
+    "prevDate": "2026-11-27",
+    "prev": 1905.0,
+    "close": 2475.0,
+    "pct": 29.92
+   },
+   {
+    "rank": 15,
+    "code": "060260",
+    "name": "뉴보텍",
+    "market": "KOSDAQ",
+    "prevDate": "2026-11-27",
+    "prev": 518.0,
+    "close": 673.0,
+    "pct": 29.92
+   },
+   {
+    "rank": 16,
+    "code": "131760",
+    "name": "파인텍",
+    "market": "KOSDAQ",
+    "prevDate": "2026-11-27",
+    "prev": 809.0,
+    "close": 1051.0,
+    "pct": 29.91
+   },
+   {
+    "rank": 17,
+    "code": "006050",
+    "name": "국영지앤엠",
+    "market": "KOSDAQ",
+    "prevDate": "2026-11-27",
+    "prev": 2040.0,
+    "close": 2650.0,
+    "pct": 29.9
+   },
+   {
+    "rank": 18,
+    "code": "014990",
+    "name": "인디에프",
+    "market": "KOSPI",
+    "prevDate": "2026-11-27",
+    "prev": 2125.0,
+    "close": 2760.0,
+    "pct": 29.88
+   },
+   {
+    "rank": 19,
+    "code": "003680",
+    "name": "한성기업",
+    "market": "KOSPI",
+    "prevDate": "2026-11-27",
+    "prev": 3265.0,
+    "close": 4240.0,
+    "pct": 29.86
+   },
+   {
+    "rank": 20,
+    "code": "062970",
+    "name": "한국첨단소재",
+    "market": "KOSDAQ",
+    "prevDate": "2026-11-27",
+    "prev": 1864.0,
+    "close": 2420.0,
+    "pct": 29.83
+   },
+   {
+    "rank": 21,
+    "code": "070300",
+    "name": "퀀텀레일",
+    "market": "KOSDAQ",
+    "prevDate": "2026-11-27",
+    "prev": 235.0,
+    "close": 305.0,
+    "pct": 29.79
+   },
+   {
+    "rank": 22,
+    "code": "033340",
+    "name": "좋은사람들",
+    "market": "KOSDAQ",
+    "prevDate": "2026-11-27",
+    "prev": 1584.0,
+    "close": 2055.0,
+    "pct": 29.73
+   },
+   {
+    "rank": 23,
+    "code": "382900",
+    "name": "범한퓨얼셀",
+    "market": "KOSDAQ",
+    "prevDate": "2026-11-27",
+    "prev": 14700.0,
+    "close": 18930.0,
+    "pct": 28.78
+   },
+   {
+    "rank": 24,
+    "code": "158430",
+    "name": "아톤",
+    "market": "KOSDAQ",
+    "prevDate": "2026-11-27",
+    "prev": 5210.0,
+    "close": 6600.0,
+    "pct": 26.68
+   },
+   {
+    "rank": 25,
+    "code": "056360",
+    "name": "코위버",
+    "market": "KOSDAQ",
+    "prevDate": "2026-11-27",
+    "prev": 4915.0,
+    "close": 6160.0,
+    "pct": 25.33
+   },
+   {
+    "rank": 26,
+    "code": "203650",
+    "name": "드림시큐리티",
+    "market": "KOSDAQ",
+    "prevDate": "2026-11-27",
+    "prev": 2250.0,
+    "close": 2800.0,
+    "pct": 24.44
+   },
+   {
+    "rank": 27,
+    "code": "056730",
+    "name": "CNT85",
+    "market": "KOSDAQ",
+    "prevDate": "2026-11-27",
+    "prev": 529.0,
+    "close": 650.0,
+    "pct": 22.87
+   },
+   {
+    "rank": 28,
+    "code": "099410",
+    "name": "동방선기",
+    "market": "KOSDAQ",
+    "prevDate": "2026-11-27",
+    "prev": 1925.0,
+    "close": 2365.0,
+    "pct": 22.86
+   },
+   {
+    "rank": 29,
+    "code": "034940",
+    "name": "조아제약",
+    "market": "KOSDAQ",
+    "prevDate": "2026-11-27",
+    "prev": 1446.0,
+    "close": 1770.0,
+    "pct": 22.41
+   },
+   {
+    "rank": 30,
+    "code": "177350",
+    "name": "베셀",
+    "market": "KOSDAQ",
+    "prevDate": "2026-11-27",
+    "prev": 774.0,
+    "close": 939.0,
+    "pct": 21.32
+   }
+  ],
+  "candidates": [
+   {
+    "theme": "관리종목 상장폐지 요건 완화",
+    "stocks_in_top30": [
+     "세림B&G",
+     "예선테크",
+     "에이전트AI",
+     "형지엘리트",
+     "에스앤더블류",
+     "SG글로벌",
+     "웹스",
+     "파인텍",
+     "퀀텀레일",
+     "엘디티",
+     "한성기업"
+    ],
+    "confirmed_by_2plus": 9,
+    "outlets": 4,
+    "selected": true
+   },
+   {
+    "theme": "양자내성암호(EU 양자법 초안·국정원 PQC 일정 단축)",
+    "stocks_in_top30": [
+     "엑스게이트",
+     "아이씨티케이",
+     "아톤",
+     "드림시큐리티"
+    ],
+    "confirmed_by_2plus": 4,
+    "outlets": 3,
+    "urls": [
+     "https://www.hankyung.com/article/2026113080986 (09:37)",
+     "https://www.newspim.com/news/view/20261130000474 (10:45)",
+     "https://www.news1.kr/finance/market-exr/6370884 (17:39)"
+    ],
+    "selected": false,
+    "reason": "종목 수 열세"
+   }
+  ],
+  "articles": [
+   {
+    "url": "https://www.fnnews.com/news/202611301001200720",
+    "outlet": "파이낸셜뉴스",
+    "published": "2026-11-30T10:18+09:00",
+    "supports": "상장규정 개정안(11/29 발표) 기대로 세림B&G·예선테크·웹스·파인텍·퀀텀레일·에스앤더블류·에이전트AI·형지엘리트·SG글로벌·한성기업 상한가"
+   },
+   {
+    "url": "https://www.newspim.com/news/view/20261130000945",
+    "outlet": "뉴스핌",
+    "published": "2026-11-30T14:50+09:00",
+    "supports": "관리종목 상폐 우려 완화로 형지엘리트·SG글로벌·세림B&G·예선테크·에이전트AI·에스앤더블류·웹스·파인텍·퀀텀레일 상한가; 12/7 예고, 12월 금융위 승인, 2027-01-01 시행; 이익요건 충족 기업만 제외, 시총 상폐 기준 단계 강화 유지"
+   },
+   {
+    "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=131227",
+    "outlet": "투데이신문",
+    "published": "2026-11-30 (본문 기준 당일, 시각 미확인 – 보조 근거)",
+    "supports": "세림B&G·예선테크·에이전트AI·형지엘리트·엘디티·에스앤더블류·SG글로벌 상한가; 세림B&G 동전주 후 시총 미달 추가 지정"
+   },
+   {
+    "url": "https://www.hankyung.com/article/2026113098121",
+    "outlet": "한국경제",
+    "published": "2026-11-30T17:27+09:00",
+    "supports": "9개 시총 미달 관리종목이 상폐 유예 기대에 가격제한폭; 정책 변경 잦아 단기 매매 몰렸다는 지적"
+   }
+  ],
+  "selected": "관리종목 상장폐지 요건 완화"
+ },
+ "us": {
+  "status": "조건을 충족한 상승 테마 없음",
+  "trading_day": "2026-11-30",
+  "source": {
+   "screener": "yfinance.screen EquityQuery(exchange in NMS,NYQ,NGM,NCM; percentchange>0) sorted desc, offsets 0-750 size 250 (total 3274)",
+   "reference": "nasdaqtrader nasdaqlisted.txt/otherlisted.txt (File Creation 1130202617:01)",
+   "price": "Yahoo daily Close (auto_adjust=False) 2026-11-30 vs 2026-11-27",
+   "excluded": [
+    "VESI/RMTX/NTCL: 전일 종가 없음(신규)",
+    "워런트·유닛·권리·ETF 제외",
+    "PBK/ALUR 등 11/30 거래 없음"
+   ]
+  },
+  "top30": [
+   {
+    "rank": 1,
+    "symbol": "SLGL",
+    "name": "Sol-Gel Technologies Ltd. - Ordinary Shares",
+    "exch": "NASDAQ",
+    "prev": 54.779998779296875,
+    "close": 193.83999633789062,
+    "pct": 253.85
+   },
+   {
+    "rank": 2,
+    "symbol": "CIRC",
+    "name": "Circle8 Group, Inc. - Common Stock",
+    "exch": "NASDAQ",
+    "prev": 0.13699999451637268,
+    "close": 0.36000001430511475,
+    "pct": 162.77
+   },
+   {
+    "rank": 3,
+    "symbol": "RETO",
+    "name": "ReTo Eco-Solutions, Inc. - Class A Shares",
+    "exch": "NASDAQ",
+    "prev": 5.480000019073486,
+    "close": 11.850000381469727,
+    "pct": 116.24
+   },
+   {
+    "rank": 4,
+    "symbol": "BGL",
+    "name": "Blue Gold Limited - Class A ordinary shares",
+    "exch": "NASDAQ",
+    "prev": 0.08799999952316284,
+    "close": 0.17430000007152557,
+    "pct": 98.07
+   },
+   {
+    "rank": 5,
+    "symbol": "SMMT",
+    "name": "Summit Therapeutics Inc.  - Common Stock",
+    "exch": "NASDAQ",
+    "prev": 10.630000114440918,
+    "close": 20.40999984741211,
+    "pct": 92.0
+   },
+   {
+    "rank": 6,
+    "symbol": "AEI",
+    "name": "Alset Inc. - Common Stock",
+    "exch": "NASDAQ",
+    "prev": 2.009999990463257,
+    "close": 3.5799999237060547,
+    "pct": 78.11
+   },
+   {
+    "rank": 7,
+    "symbol": "CNTY",
+    "name": "Century Casinos, Inc. - Common Stock",
+    "exch": "NASDAQ",
+    "prev": 0.3100000023841858,
+    "close": 0.4900999963283539,
+    "pct": 58.1
+   },
+   {
+    "rank": 8,
+    "symbol": "DOGZ",
+    "name": "Dogness (International) Corporation - Class A Common Stock",
+    "exch": "NASDAQ",
+    "prev": 0.35199999809265137,
+    "close": 0.5432000160217285,
+    "pct": 54.32
+   },
+   {
+    "rank": 9,
+    "symbol": "HCAI",
+    "name": "Huachen AI Parking Management Technology Holding Co., Ltd. - Class A Ordinary Shares",
+    "exch": "NASDAQ",
+    "prev": 2.4000000953674316,
+    "close": 3.700000047683716,
+    "pct": 54.17
+   },
+   {
+    "rank": 10,
+    "symbol": "MNDR",
+    "name": "Mobile-health Network Solutions - Class A Ordinary Shares",
+    "exch": "NASDAQ",
+    "prev": 0.921999990940094,
+    "close": 1.3799999952316284,
+    "pct": 49.67
+   },
+   {
+    "rank": 11,
+    "symbol": "CABO",
+    "name": "Cable One, Inc. Common Stock",
+    "exch": "NYSE",
+    "prev": 2.069999933242798,
+    "close": 3.0799999237060547,
+    "pct": 48.79
+   },
+   {
+    "rank": 12,
+    "symbol": "WKHS",
+    "name": "Workhorse Group, Inc. - Common Stock",
+    "exch": "NASDAQ",
+    "prev": 2.0,
+    "close": 2.930000066757202,
+    "pct": 46.5
+   },
+   {
+    "rank": 13,
+    "symbol": "CBIO",
+    "name": "Crescent Biopharma, Inc. - Common Stock",
+    "exch": "NASDAQ",
+    "prev": 13.0600004196167,
+    "close": 18.969999313354492,
+    "pct": 45.25
+   },
+   {
+    "rank": 14,
+    "symbol": "NIPG",
+    "name": "NIP Group Inc. - American Depositary Shares",
+    "exch": "NASDAQ",
+    "prev": 1.8300000429153442,
+    "close": 2.609999895095825,
+    "pct": 42.62
+   },
+   {
+    "rank": 15,
+    "symbol": "QUCY",
+    "name": "Quantum Cyber N.V. - Ordinary Shares",
+    "exch": "NASDAQ",
+    "prev": 0.6700000166893005,
+    "close": 0.9531999826431274,
+    "pct": 42.27
+   },
+   {
+    "rank": 16,
+    "symbol": "DAVA",
+    "name": "Endava plc American Depositary Shares (each representing one Class A Ordinary Share)",
+    "exch": "NYSE",
+    "prev": 1.3200000524520874,
+    "close": 1.8700000047683716,
+    "pct": 41.67
+   },
+   {
+    "rank": 17,
+    "symbol": "AIRS",
+    "name": "AirSculpt Technologies, Inc. - Common Stock",
+    "exch": "NASDAQ",
+    "prev": 0.6579999923706055,
+    "close": 0.9186999797821045,
+    "pct": 39.62
+   },
+   {
+    "rank": 18,
+    "symbol": "TLSA",
+    "name": "Tiziana Life Sciences Ltd - Common Shares",
+    "exch": "NASDAQ",
+    "prev": 0.7900000214576721,
+    "close": 1.090000033378601,
+    "pct": 37.97
+   },
+   {
+    "rank": 19,
+    "symbol": "CIGL",
+    "name": "Concorde International Group Ltd - Class A Ordinary Shares",
+    "exch": "NASDAQ",
+    "prev": 0.25,
+    "close": 0.34299999475479126,
+    "pct": 37.2
+   },
+   {
+    "rank": 20,
+    "symbol": "BTQ",
+    "name": "BTQ Technologies Corp. - Common Stock",
+    "exch": "NASDAQ",
+    "prev": 1.3600000143051147,
+    "close": 1.8600000143051147,
+    "pct": 36.76
+   },
+   {
+    "rank": 21,
+    "symbol": "PWCM",
+    "name": "PowerCompute, Inc. - Common Stock",
+    "exch": "NASDAQ",
+    "prev": 0.35100001096725464,
+    "close": 0.47999998927116394,
+    "pct": 36.75
+   },
+   {
+    "rank": 22,
+    "symbol": "XELB",
+    "name": "Xcel Brands, Inc - Common Stock",
+    "exch": "NASDAQ",
+    "prev": 0.3529999852180481,
+    "close": 0.47999998927116394,
+    "pct": 35.98
+   },
+   {
+    "rank": 23,
+    "symbol": "LICN",
+    "name": "Lichen International Limited - Class A Ordinary Shares",
+    "exch": "NASDAQ",
+    "prev": 1.0099999904632568,
+    "close": 1.350000023841858,
+    "pct": 33.66
+   },
+   {
+    "rank": 24,
+    "symbol": "EPSM",
+    "name": "Epsium Enterprise Limited - Class A Ordinary Shares",
+    "exch": "NASDAQ",
+    "prev": 0.7649999856948853,
+    "close": 1.0199999809265137,
+    "pct": 33.33
+   },
+   {
+    "rank": 25,
+    "symbol": "KPRX",
+    "name": "Kiora Pharmaceuticals, Inc.  - Common Stock",
+    "exch": "NASDAQ",
+    "prev": 0.699999988079071,
+    "close": 0.9240000247955322,
+    "pct": 32.0
+   },
+   {
+    "rank": 26,
+    "symbol": "DTCX",
+    "name": "Datacentrex, Inc. - Common Stock",
+    "exch": "NASDAQ",
+    "prev": 0.8299999833106995,
+    "close": 1.090000033378601,
+    "pct": 31.33
+   },
+   {
+    "rank": 27,
+    "symbol": "PRPL",
+    "name": "Purple Innovation, Inc. - Common Stock",
+    "exch": "NASDAQ",
+    "prev": 0.7710000276565552,
+    "close": 0.9905999898910522,
+    "pct": 28.48
+   },
+   {
+    "rank": 28,
+    "symbol": "PDYN",
+    "name": "Palladyne AI Corp. - Common stock",
+    "exch": "NASDAQ",
+    "prev": 2.609999895095825,
+    "close": 3.319999933242798,
+    "pct": 27.2
+   },
+   {
+    "rank": 29,
+    "symbol": "LAES",
+    "name": "SEALSQ Corp - Ordinary Shares",
+    "exch": "NASDAQ",
+    "prev": 1.3700000047683716,
+    "close": 1.7400000095367432,
+    "pct": 27.01
+   },
+   {
+    "rank": 30,
+    "symbol": "XCH",
+    "name": "XCHG Limited - ADS",
+    "exch": "NASDAQ",
+    "prev": 5.75,
+    "close": 7.300000190734863,
+    "pct": 26.96
+   }
+  ],
+  "candidates": [
+   {
+    "theme": "AI 암호 해독 우려(CIRG 출범) 양자보안주",
+    "stocks_in_top30": [
+     "LAES"
+    ],
+    "note": "BTQ(20위)·QUCY(15위)는 같은 사유를 명시한 기사 미확인; ARQQ는 73위",
+    "urls": [
+     "https://www.tipranks.com/news/sealsq-stock-soars-80-and-arqit-jumps-22-as-ai-encryption-fears-spread (2026-11-30T10:00Z)",
+     "https://www.tipranks.com/news/ai-sparks-fresh-encryption-fears-what-it-means-for-quantum-computing-and-cybersecurity-stocks (2026-11-30T09:34Z)"
+    ],
+    "selected": false,
+    "reason": "상위 30 내 확인 종목 1개"
+   },
+   {
+    "theme": "AI 인프라 소형주(SHAZ·PWCM·DTCX)",
+    "note": "공통 사건 명시 기사 없음",
+    "selected": false
+   }
+  ]
+ },
+ "korean_final": {
+  "theme": "관리종목 상장폐지 요건 완화",
+  "reasons": [
+   "거래소가 시가총액이 기준에 못 미쳐도 일정 이익을 내면 관리종목에서 제외하는 상장규정 개정안을 예고했다.",
+   "상장폐지 우려가 줄면서 시가총액 미달로 관리종목에 지정된 종목에 매수세가 몰렸다."
+  ],
+  "glance": "관리종목은 거래소가 상장폐지 기준에 가까워진 기업을 지정해 투자자에게 알리는 제도다.",
+  "stocks": [
+   "세림B&G — 주가 미달로 관리종목에 지정된 뒤 시가총액 미달 사유가 추가된 기업",
+   "형지엘리트 — 시가총액 미달로 관리종목에 지정된 유가증권시장 상장사",
+   "SG글로벌 — 시가총액 미달로 관리종목에 지정된 또 다른 유가증권시장 상장사"
+  ],
+  "watch": [
+   "개정안은 아직 예고 단계로, 12월 금융위원회 승인을 거쳐 2027년 1월 시행될 예정이다.",
+   "이익 요건을 충족한 기업만 지정에서 제외되며, 시가총액 상장폐지 기준의 단계적 강화는 유지된다."
+  ]
+ },
+ "english": {
+  "theme": "Eased delisting rules for watch-list stocks",
+  "reasons": [
+   "The Korea Exchange proposed listing rule changes exempting firms that earn a set profit from watch-list designation, despite a market cap gap.",
+   "With delisting fears easing, buyers piled into stocks put on the watch list for falling short of market cap rules."
+  ],
+  "glance": "The watch list is a system the exchange uses to flag firms nearing delisting criteria and alert investors.",
+  "stocks": [
+   "Serim B&G — A firm put on the watch list for a low share price, with a market cap shortfall later added as a reason",
+   "Hyungji Elite — A KOSPI-listed company designated a watch-list stock for falling short of the market cap threshold",
+   "SG Global — Another KOSPI-listed company placed on the watch list due to a market cap shortfall"
+  ],
+  "watch": [
+   "The proposal is still at the notice stage and needs Financial Services Commission approval in December before taking effect in January 2027.",
+   "Only firms meeting the profit requirement are exempt, and the phased tightening of market cap delisting thresholds remains in place."
+  ],
+  "expressions": [
+   [
+    "market cap shortfall",
+    "시가총액 미달"
+   ],
+   [
+    "at the notice stage",
+    "예고 단계에 있는"
+   ],
+   [
+    "phased tightening",
+    "단계적 강화"
+   ]
+  ]
+ },
+ "messages": {
+  "theme": {
+   "parent": "📈 **Daily Theme Brief** | 2026-12-01 (화)\n_최근 24시간 마감 정규장·뉴스 · 11/30 07:00 ~ 12/01 07:00 KST_\n\n🇰🇷 **한국** · **관리종목 상장폐지 요건 완화** 📈 상승\n_대상 정규장: 2026-11-30 (현지 거래일)_\n• 거래소가 시가총액이 기준에 못 미쳐도 일정 이익을 내면 관리종목에서 제외하는 상장규정 개정안을 예고했다.\n• 상장폐지 우려가 줄면서 시가총액 미달로 관리종목에 지정된 종목에 매수세가 몰렸다.\n\n🇺🇸 **미국**\n_대상 정규장: 2026-11-30 (현지 거래일)_\n• 조건을 충족한 상승 테마 없음\n\n🧵 자세한 내용은 스레드에서 확인",
+   "reply_kr": "🇰🇷 **한국 · 관리종목 상장폐지 요건 완화** 📈 상승\n_대상 정규장: 2026-11-30 (현지 거래일)_\n\n**테마 한눈에**\n• 관리종목은 거래소가 상장폐지 기준에 가까워진 기업을 지정해 투자자에게 알리는 제도다.\n\n**관련 종목**\n• 세림B&G — 주가 미달로 관리종목에 지정된 뒤 시가총액 미달 사유가 추가된 기업\n• 형지엘리트 — 시가총액 미달로 관리종목에 지정된 유가증권시장 상장사\n• SG글로벌 — 시가총액 미달로 관리종목에 지정된 또 다른 유가증권시장 상장사\n\n**함께 볼 점**\n• 개정안은 아직 예고 단계로, 12월 금융위원회 승인을 거쳐 2027년 1월 시행될 예정이다.\n• 이익 요건을 충족한 기업만 지정에서 제외되며, 시가총액 상장폐지 기준의 단계적 강화는 유지된다."
+  },
+  "english": {
+   "parent": "📚 **Daily Theme English Brief** | 2026-12-01 (화)\n_최근 24시간 마감 정규장·뉴스 · 11/30 07:00 ~ 12/01 07:00 KST_\n\n🇰🇷 **Korea · Eased delisting rules for watch-list stocks / 한국 · 관리종목 상장폐지 요건 완화** 📈 Up / 상승\n_대상 정규장: 2026-11-30 (현지 거래일)_\n• The Korea Exchange proposed listing rule changes exempting firms that earn a set profit from watch-list designation, despite a market cap gap.\n  _거래소가 시가총액이 기준에 못 미쳐도 일정 이익을 내면 관리종목에서 제외하는 상장규정 개정안을 예고했다._\n• With delisting fears easing, buyers piled into stocks put on the watch list for falling short of market cap rules.\n  _상장폐지 우려가 줄면서 시가총액 미달로 관리종목에 지정된 종목에 매수세가 몰렸다._\n\n🇺🇸 **US / 미국**\n_대상 정규장: 2026-11-30 (현지 거래일)_\n• No rising theme met the criteria / 조건을 충족한 상승 테마 없음\n\n🧵 Theme details in threads / 자세한 내용은 스레드에서 확인",
+   "reply_kr": "🇰🇷 **Korea · Eased delisting rules for watch-list stocks / 한국 · 관리종목 상장폐지 요건 완화** 📈 Up / 상승\n_대상 정규장: 2026-11-30 (현지 거래일)_\n\n**Theme at a glance / 테마 한눈에**\n• The watch list is a system the exchange uses to flag firms nearing delisting criteria and alert investors.\n  _관리종목은 거래소가 상장폐지 기준에 가까워진 기업을 지정해 투자자에게 알리는 제도다._\n\n**Related stocks / 관련 종목**\n• Serim B&G — A firm put on the watch list for a low share price, with a market cap shortfall later added as a reason\n  _세림B&G — 주가 미달로 관리종목에 지정된 뒤 시가총액 미달 사유가 추가된 기업_\n• Hyungji Elite — A KOSPI-listed company designated a watch-list stock for falling short of the market cap threshold\n  _형지엘리트 — 시가총액 미달로 관리종목에 지정된 유가증권시장 상장사_\n• SG Global — Another KOSPI-listed company placed on the watch list due to a market cap shortfall\n  _SG글로벌 — 시가총액 미달로 관리종목에 지정된 또 다른 유가증권시장 상장사_\n\n**Points to watch / 함께 볼 점**\n• The proposal is still at the notice stage and needs Financial Services Commission approval in December before taking effect in January 2027.\n  _개정안은 아직 예고 단계로, 12월 금융위원회 승인을 거쳐 2027년 1월 시행될 예정이다._\n• Only firms meeting the profit requirement are exempt, and the phased tightening of market cap delisting thresholds remains in place.\n  _이익 요건을 충족한 기업만 지정에서 제외되며, 시가총액 상장폐지 기준의 단계적 강화는 유지된다._\n\n📝 `market cap shortfall` 시가총액 미달 · `at the notice stage` 예고 단계에 있는 · `phased tightening` 단계적 강화"
+  }
+ },
+ "lengths": {
+  "theme_parent": 349,
+  "theme_reply_kr": 390,
+  "english_parent": 745,
+  "english_reply_kr": 1333
+ },
+ "verified": true,
+ "posted": {
+  "theme": {
+   "parent_ts": "1796077076.042069",
+   "reply_kr_ts": "1796077083.451849"
+  },
+  "english": {
+   "parent_ts": "1796077089.699029",
+   "reply_kr_ts": "1796077098.539579"
+  }
+ }
+}
