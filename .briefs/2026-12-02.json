@@ -857,12 +857,12 @@
  "verified": true,
  "posted": {
   "theme": {
-   "parent_ts": null,
-   "reply_kr_ts": null
+   "parent_ts": "1796163383.984839",
+   "reply_kr_ts": "1796163390.287609"
   },
   "english": {
-   "parent_ts": null,
-   "reply_kr_ts": null
+   "parent_ts": "1796163393.547219",
+   "reply_kr_ts": "1796163401.575089"
   }
  }
 }
