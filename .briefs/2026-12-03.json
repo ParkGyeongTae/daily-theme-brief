@@ -1,0 +1,805 @@
+{
+ "briefing_date": "2026-12-03",
+ "window_kst": [
+  "2026-12-02T07:00+09:00",
+  "2026-12-03T07:00+09:00"
+ ],
+ "markets": {
+  "KR": {
+   "traded": true,
+   "trading_date": "2026-12-02",
+   "source": "NAVER API",
+   "list_api": "https://stock.naver.com/api/stockSecurity/individual-stocks/v3/domestic?listingType=marketCapDesc&exchangeType=krx&index={0..27}&size=100",
+   "list_check": {
+    "pages": 28,
+    "unique": 2773,
+    "totalCount": 2773,
+    "KOSPI": 937,
+    "KOSDAQ": 1836
+   },
+   "daily_api": "https://stock.naver.com/api/stockSecurity/items/v2/domestic/{code}/daily-prices?size=5",
+   "price_field": "regularMarketClosingPrice (2026-12-02 vs 2026-12-01, tradingDateKst)",
+   "basePrice_check": "all top30 basePrice == prev regular close",
+   "exclusions": "pref (name ends 우/우B/우C), ETF/ETN/리츠/스팩/신주인수권/워런트/펀드; 대원전선우 excluded",
+   "top30": [
+    {
+     "code": "357550",
+     "name": "석경에이티",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-01",
+     "prev": 29500.0,
+     "close": 38350.0,
+     "pct": 30.0,
+     "base": "29500",
+     "rmcr": "30.00"
+    },
+    {
+     "code": "007610",
+     "name": "선도전기",
+     "mkt": "KOSPI",
+     "prev_date": "2026-12-01",
+     "prev": 3150.0,
+     "close": 4095.0,
+     "pct": 30.0,
+     "base": "3150",
+     "rmcr": "30.00"
+    },
+    {
+     "code": "455180",
+     "name": "케이지에이",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-01",
+     "prev": 820.0,
+     "close": 1066.0,
+     "pct": 30.0,
+     "base": "820",
+     "rmcr": "30.00"
+    },
+    {
+     "code": "006340",
+     "name": "대원전선",
+     "mkt": "KOSPI",
+     "prev_date": "2026-12-01",
+     "prev": 8480.0,
+     "close": 11020.0,
+     "pct": 29.95,
+     "base": "8480",
+     "rmcr": "29.95"
+    },
+    {
+     "code": "250060",
+     "name": "모비스",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-01",
+     "prev": 2475.0,
+     "close": 3215.0,
+     "pct": 29.9,
+     "base": "2475",
+     "rmcr": "29.90"
+    },
+    {
+     "code": "049120",
+     "name": "파인디앤씨",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-01",
+     "prev": 1979.0,
+     "close": 2570.0,
+     "pct": 29.86,
+     "base": "1979",
+     "rmcr": "29.86"
+    },
+    {
+     "code": "024840",
+     "name": "KBI메탈",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-01",
+     "prev": 3920.0,
+     "close": 5090.0,
+     "pct": 29.85,
+     "base": "3920",
+     "rmcr": "29.85"
+    },
+    {
+     "code": "060900",
+     "name": "에이전트AI",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-01",
+     "prev": 1933.0,
+     "close": 2510.0,
+     "pct": 29.85,
+     "base": "1933",
+     "rmcr": "29.85"
+    },
+    {
+     "code": "310200",
+     "name": "애니플러스",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-01",
+     "prev": 2100.0,
+     "close": 2660.0,
+     "pct": 26.67,
+     "base": "2100",
+     "rmcr": "26.67"
+    },
+    {
+     "code": "042370",
+     "name": "비츠로테크",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-01",
+     "prev": 7980.0,
+     "close": 10080.0,
+     "pct": 26.32,
+     "base": "7980",
+     "rmcr": "26.32"
+    },
+    {
+     "code": "294630",
+     "name": "서남",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-01",
+     "prev": 1865.0,
+     "close": 2330.0,
+     "pct": 24.93,
+     "base": "1865",
+     "rmcr": "24.93"
+    },
+    {
+     "code": "042000",
+     "name": "카페24",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-01",
+     "prev": 13930.0,
+     "close": 16960.0,
+     "pct": 21.75,
+     "base": "13930",
+     "rmcr": "21.75"
+    },
+    {
+     "code": "0053F0",
+     "name": "티앤이코리아",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-01",
+     "prev": 18070.0,
+     "close": 22000.0,
+     "pct": 21.75,
+     "base": "18070",
+     "rmcr": "21.75"
+    },
+    {
+     "code": "064800",
+     "name": "포니링크",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-01",
+     "prev": 1905.0,
+     "close": 2255.0,
+     "pct": 18.37,
+     "base": "1905",
+     "rmcr": "18.37"
+    },
+    {
+     "code": "032790",
+     "name": "엠젠솔루션",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-01",
+     "prev": 1177.0,
+     "close": 1380.0,
+     "pct": 17.25,
+     "base": "1177",
+     "rmcr": "17.25"
+    },
+    {
+     "code": "012200",
+     "name": "계양전기",
+     "mkt": "KOSPI",
+     "prev_date": "2026-12-01",
+     "prev": 2830.0,
+     "close": 3300.0,
+     "pct": 16.61,
+     "base": "2830",
+     "rmcr": "16.61"
+    },
+    {
+     "code": "002240",
+     "name": "고려제강",
+     "mkt": "KOSPI",
+     "prev_date": "2026-12-01",
+     "prev": 13920.0,
+     "close": 16160.0,
+     "pct": 16.09,
+     "base": "13920",
+     "rmcr": "16.09"
+    },
+    {
+     "code": "208640",
+     "name": "썸에이지",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-01",
+     "prev": 2475.0,
+     "close": 2870.0,
+     "pct": 15.96,
+     "base": "2475",
+     "rmcr": "15.96"
+    },
+    {
+     "code": "094360",
+     "name": "칩스앤미디어",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-01",
+     "prev": 10200.0,
+     "close": 11690.0,
+     "pct": 14.61,
+     "base": "10200",
+     "rmcr": "14.61"
+    },
+    {
+     "code": "488900",
+     "name": "비츠로넥스텍",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-01",
+     "prev": 8290.0,
+     "close": 9500.0,
+     "pct": 14.6,
+     "base": "8290",
+     "rmcr": "14.60"
+    },
+    {
+     "code": "065650",
+     "name": "하이퍼코퍼레이션",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-01",
+     "prev": 1620.0,
+     "close": 1851.0,
+     "pct": 14.26,
+     "base": "1620",
+     "rmcr": "14.26"
+    },
+    {
+     "code": "017510",
+     "name": "세명전기",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-01",
+     "prev": 5660.0,
+     "close": 6450.0,
+     "pct": 13.96,
+     "base": "5660",
+     "rmcr": "13.96"
+    },
+    {
+     "code": "226340",
+     "name": "본느",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-01",
+     "prev": 3125.0,
+     "close": 3530.0,
+     "pct": 12.96,
+     "base": "3125",
+     "rmcr": "12.96"
+    },
+    {
+     "code": "025550",
+     "name": "한국선재",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-01",
+     "prev": 1970.0,
+     "close": 2225.0,
+     "pct": 12.94,
+     "base": "1970",
+     "rmcr": "12.94"
+    },
+    {
+     "code": "950130",
+     "name": "엑세스바이오",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-01",
+     "prev": 1958.0,
+     "close": 2210.0,
+     "pct": 12.87,
+     "base": "1958",
+     "rmcr": "12.87"
+    },
+    {
+     "code": "094820",
+     "name": "일진파워",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-01",
+     "prev": 9450.0,
+     "close": 10650.0,
+     "pct": 12.7,
+     "base": "9450",
+     "rmcr": "12.70"
+    },
+    {
+     "code": "006260",
+     "name": "LS",
+     "mkt": "KOSPI",
+     "prev_date": "2026-12-01",
+     "prev": 189100.0,
+     "close": 212500.0,
+     "pct": 12.37,
+     "base": "189100",
+     "rmcr": "12.37"
+    },
+    {
+     "code": "398120",
+     "name": "에스지헬스케어",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-01",
+     "prev": 1150.0,
+     "close": 1283.0,
+     "pct": 11.57,
+     "base": "1150",
+     "rmcr": "11.57"
+    },
+    {
+     "code": "0039P0",
+     "name": "매드업",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-01",
+     "prev": 8950.0,
+     "close": 9970.0,
+     "pct": 11.4,
+     "base": "8950",
+     "rmcr": "11.40"
+    },
+    {
+     "code": "086890",
+     "name": "이수앱지스",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-01",
+     "prev": 2960.0,
+     "close": 3285.0,
+     "pct": 10.98,
+     "base": "2960",
+     "rmcr": "10.98"
+    }
+   ]
+  },
+  "US": {
+   "traded": true,
+   "trading_date": "2026-12-02",
+   "source": "Yahoo Finance yfinance.screen custom (exchange in NMS,NGM,NCM,NYQ; percentchange>0; sorted desc; 1250 of 3620 fetched) + chart v8 daily closes; Nasdaq Trader nasdaqlisted/otherlisted for common/ADR check",
+   "excluded": [
+    "AGXI (no real prior close: flat 9.5 placeholder through 12-01, treated as newly listed)",
+    "PBK, ALUR, NMZ-RI (not in Nasdaq Trader list)",
+    "warrants/rights/units"
+   ],
+   "top30": [
+    {
+     "sym": "EZGO",
+     "name": "EZGO Technologies Ltd. - Ordinary Shares",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-01",
+     "prev": 1.24,
+     "close": 5.32,
+     "pct": 329.03,
+     "scr": 332.52
+    },
+    {
+     "sym": "VGAS",
+     "name": "Verde Clean Fuels, Inc. - Class A Common Stock",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-01",
+     "prev": 0.999,
+     "close": 3.09,
+     "pct": 209.31,
+     "scr": 205.94
+    },
+    {
+     "sym": "RETO",
+     "name": "ReTo Eco-Solutions, Inc. - Class A Shares",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-01",
+     "prev": 11.19,
+     "close": 30.99,
+     "pct": 176.94,
+     "scr": 176.94
+    },
+    {
+     "sym": "TWG",
+     "name": "Top Wealth Group Holding Limited - Class A Ordinary Shares",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-01",
+     "prev": 1.58,
+     "close": 3.9,
+     "pct": 146.84,
+     "scr": 146.84
+    },
+    {
+     "sym": "JEM",
+     "name": "707 Cayman Holdings Limited - Ordinary Shares",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-01",
+     "prev": 14.03,
+     "close": 31.94,
+     "pct": 127.66,
+     "scr": 127.66
+    },
+    {
+     "sym": "OXBR",
+     "name": "Oxbridge Re Holdings Limited - Ordinary Shares",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-01",
+     "prev": 0.383,
+     "close": 0.7949,
+     "pct": 107.55,
+     "scr": 107.55
+    },
+    {
+     "sym": "BYAH",
+     "name": "Park Ha Biological Technology Co., Ltd. - Class A Ordinary Shares",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-01",
+     "prev": 1.2,
+     "close": 2.36,
+     "pct": 96.67,
+     "scr": 96.67
+    },
+    {
+     "sym": "AIXI",
+     "name": "XIAO-I Corporation - American Depositary Shares",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-01",
+     "prev": 1.4,
+     "close": 2.34,
+     "pct": 67.14,
+     "scr": 66.25
+    },
+    {
+     "sym": "BFRG",
+     "name": "Bullfrog AI Holdings, Inc. - Common Stock",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-01",
+     "prev": 2.15,
+     "close": 3.42,
+     "pct": 59.07,
+     "scr": 59.07
+    },
+    {
+     "sym": "ASPI",
+     "name": "ASP Isotopes Inc. - Common Stock",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-01",
+     "prev": 1.6,
+     "close": 2.43,
+     "pct": 51.88,
+     "scr": 51.88
+    },
+    {
+     "sym": "NCTY",
+     "name": "The9 Limited - American Depository Shares",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-01",
+     "prev": 2.09,
+     "close": 3.09,
+     "pct": 47.85,
+     "scr": 50.73
+    },
+    {
+     "sym": "CIRC",
+     "name": "Circle8 Group, Inc. - Common Stock",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-01",
+     "prev": 0.348,
+     "close": 0.511,
+     "pct": 46.84,
+     "scr": 46.88
+    },
+    {
+     "sym": "GOVX",
+     "name": "GeoVax Labs, Inc. - Common Stock",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-01",
+     "prev": 2.85,
+     "close": 4.09,
+     "pct": 43.51,
+     "scr": 43.51
+    },
+    {
+     "sym": "ZNB",
+     "name": "Zeta Network Group - Class A Ordinary Shares",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-01",
+     "prev": 0.22,
+     "close": 0.304,
+     "pct": 38.18,
+     "scr": 40.81
+    },
+    {
+     "sym": "SWAG",
+     "name": "Stran & Company, Inc. - Common Stock",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-01",
+     "prev": 1.19,
+     "close": 1.64,
+     "pct": 37.82,
+     "scr": 37.82
+    },
+    {
+     "sym": "ANPA",
+     "name": "Rich Sparkle Holdings Limited - Ordinary Shares",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-01",
+     "prev": 1.08,
+     "close": 1.47,
+     "pct": 36.11,
+     "scr": 36.11
+    },
+    {
+     "sym": "LAES",
+     "name": "SEALSQ Corp - Ordinary Shares",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-01",
+     "prev": 2.22,
+     "close": 3.01,
+     "pct": 35.59,
+     "scr": 35.59
+    },
+    {
+     "sym": "PAVM",
+     "name": "PAVmed Inc. - Common Stock",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-01",
+     "prev": 1.4,
+     "close": 1.86,
+     "pct": 32.86,
+     "scr": 32.86
+    },
+    {
+     "sym": "BTQ",
+     "name": "BTQ Technologies Corp. - Common Stock",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-01",
+     "prev": 2.07,
+     "close": 2.74,
+     "pct": 32.37,
+     "scr": 32.37
+    },
+    {
+     "sym": "STEM",
+     "name": "Stem, Inc. Class A Common Stock",
+     "ex": "NYSE",
+     "prev_date": "2026-12-01",
+     "prev": 1.37,
+     "close": 1.78,
+     "pct": 29.93,
+     "scr": 29.93
+    },
+    {
+     "sym": "TDIC",
+     "name": "Dreamland Limited - Class A Ordinary Shares",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-01",
+     "prev": 1.8,
+     "close": 2.33,
+     "pct": 29.44,
+     "scr": 29.44
+    },
+    {
+     "sym": "TVGN",
+     "name": "Tevogen Inc. - Common Stock",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-01",
+     "prev": 7.18,
+     "close": 9.22,
+     "pct": 28.41,
+     "scr": 28.41
+    },
+    {
+     "sym": "NTRP",
+     "name": "NextTrip, Inc. - Common Stock",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-01",
+     "prev": 0.86,
+     "close": 1.095,
+     "pct": 27.33,
+     "scr": 27.33
+    },
+    {
+     "sym": "FTCI",
+     "name": "FTC Solar, Inc. - Common Stock",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-01",
+     "prev": 0.804,
+     "close": 1.02,
+     "pct": 26.87,
+     "scr": 26.87
+    },
+    {
+     "sym": "MAAS",
+     "name": "Maase Inc. - Class A Ordinary Shares",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-01",
+     "prev": 10.12,
+     "close": 12.83,
+     "pct": 26.78,
+     "scr": 26.78
+    },
+    {
+     "sym": "VRAX",
+     "name": "Virax Biolabs Group Limited - Ordinary Shares",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-01",
+     "prev": 0.419,
+     "close": 0.53,
+     "pct": 26.49,
+     "scr": 26.61
+    },
+    {
+     "sym": "BNGO",
+     "name": "Bionano Genomics, Inc. - Common Stock",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-01",
+     "prev": 0.87,
+     "close": 1.1,
+     "pct": 26.44,
+     "scr": 26.29
+    },
+    {
+     "sym": "ZJK",
+     "name": "ZJK Industrial Co., Ltd. - Class A Ordinary Shares",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-01",
+     "prev": 1.08,
+     "close": 1.36,
+     "pct": 25.93,
+     "scr": 25.93
+    },
+    {
+     "sym": "EDBL",
+     "name": "Edible Garden AG Incorporated - Common Stock",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-01",
+     "prev": 1.883,
+     "close": 2.36,
+     "pct": 25.33,
+     "scr": 27.51
+    },
+    {
+     "sym": "RML",
+     "name": "Resolution Minerals Ltd - American Depositary Shares",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-01",
+     "prev": 3.0,
+     "close": 3.75,
+     "pct": 25.0,
+     "scr": 25.0
+    }
+   ]
+  }
+ },
+ "candidates": {
+  "KR": [
+   {
+    "theme": "미국 전력망 인허가 완화 (BAAJA 하원 가결)",
+    "related_in_top30": [
+     "대원전선#4",
+     "KBI메탈#7",
+     "LS#27",
+     "선도전기#2"
+    ],
+    "verified_count": 4,
+    "outlets": 4,
+    "selected": true
+   },
+   {
+    "theme": "핵융합·초전도체",
+    "related_in_top30": [
+     "모비스",
+     "비츠로테크",
+     "서남",
+     "비츠로넥스텍",
+     "일진파워"
+    ],
+    "selected": false,
+    "reason": "기사가 구체적 사건 없이 테마 수급·투자심리로만 설명(개별 공시·재료 없음 명시)"
+   }
+  ],
+  "US": [
+   {
+    "theme": "포스트 양자 보안 (LAES, BTQ)",
+    "selected": false,
+    "reason": "12/02 상승을 구체적 사건으로 설명한 기간 내 기사 없음(GuruFocus: 'without company news'); Anthropic 논문 반응은 12/01 거래일"
+   },
+   {
+    "theme": "기타(중국 소형주, 바이오 개별 재료)",
+    "selected": false,
+    "reason": "공통 상승 이유 기사 없음"
+   }
+  ]
+ },
+ "articles": [
+  {
+   "outlet": "뉴스핌",
+   "url": "https://newspim.com/news/view/20261202000302",
+   "published": "2026-12-02T09:50+09:00",
+   "stocks": [
+    "KBI메탈",
+    "대원전선",
+    "LS"
+   ],
+   "basis": "美 하원 1일 BAAJA 가결 → 송전망 투자 기대로 전선·전력기기주 강세"
+  },
+  {
+   "outlet": "아주경제",
+   "url": "https://ajunews.com/view/20261202125411070",
+   "published": "2026-12-02T12:55+09:00",
+   "stocks": [
+    "KBI메탈",
+    "대원전선",
+    "LS"
+   ],
+   "basis": "BAAJA 통과, 트럼프 서명만 남아; 북미 수주 기대"
+  },
+  {
+   "outlet": "와이드경제",
+   "url": "https://www.widedaily.com/news/articleView.html?idxno=305261",
+   "published": "2026-12-02T10:04+09:00",
+   "stocks": [
+    "대원전선"
+   ],
+   "basis": "미 인허가 단축 기대; 대원전선 송배전용 나선·전력전선 제조; 수주 공시 없음 주의"
+  },
+  {
+   "outlet": "스페셜타임스",
+   "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=493096",
+   "published": "2026-12-02T15:51+09:00",
+   "stocks": [
+    "선도전기",
+    "대원전선",
+    "LS"
+   ],
+   "basis": "BAAJA 하원 통과에 전력기기주 급등"
+  },
+  {
+   "outlet": "핀포인트뉴스",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510509",
+   "published": "2026-12-02T16:45+09:00",
+   "stocks": [
+    "KBI메탈",
+    "LS"
+   ],
+   "basis": "사업 설명 근거(KBI메탈 동선·전선 소재, LS 지주회사); BAAJA 미언급이라 매체 수에서 제외"
+  },
+  {
+   "outlet": "와이드경제",
+   "url": "https://www.widedaily.com/news/articleView.html?idxno=305347",
+   "published": "2026-12-02T13:10+09:00",
+   "basis": "핵융합·초전도 테마: 구체적 사건 없음 → 후보 탈락 근거"
+  },
+  {
+   "outlet": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9235709/sealsq-laes-stock-is-up-149-today-without-company-news",
+   "published": "2026-12-02 (ET)",
+   "basis": "LAES 12/02 상승 'without company news' → 미국 후보 탈락 근거"
+  }
+ ],
+ "korean_final": {
+  "theme_parent": "📈 **Daily Theme Brief** | 2026-12-03 (목)\n_최근 24시간 마감 정규장·뉴스 · 12/02 07:00 ~ 12/03 07:00 KST_\n\n🇰🇷 **한국** · **미국 전력망 인허가 완화** 📈 상승\n_대상 정규장: 2026-12-02 (현지 거래일)_\n• 미국 하원이 송전망 등 에너지 인프라 인허가를 간소화하는 BAAJA 법안을 가결했다.\n• 미국 송전망 투자와 발주가 빨라질 것이란 기대에 전선·전력기기주가 올랐다.\n\n🇺🇸 **미국**\n_대상 정규장: 2026-12-02 (현지 거래일)_\n• 조건을 충족한 상승 테마 없음\n\n🧵 자세한 내용은 스레드에서 확인",
+  "theme_reply_KR": "🇰🇷 **한국 · 미국 전력망 인허가 완화** 📈 상승\n_대상 정규장: 2026-12-02 (현지 거래일)_\n\n**테마 한눈에**\n• 전선·전력기기 업체는 케이블·변압기·차단기 등을 전력회사와 대형 설비 사업자에 공급한다.\n\n**관련 종목**\n• 대원전선 — 송배전망에 쓰이는 나선과 전력전선 등 각종 전선을 만든다.\n• KBI메탈 — 전력선 제조에 쓰이는 동선 등 전선 소재를 생산한다.\n• LS — 전선·전력기기 계열사를 거느린 지주회사다.\n\n**함께 볼 점**\n• 법안은 대통령 서명을 남겨 두고 있어 아직 발효 전이다.\n• 개별 수주 공시 없이 기대감으로 오른 만큼 실제 발주·수주 확인이 필요하다는 지적이 나왔다."
+ },
+ "english": {
+  "expressions": [
+   "awaits the president's signature",
+   "bare conductors",
+   "circuit breakers"
+  ]
+ },
+ "messages": {
+  "theme": {
+   "channel": "C0CDFHG8PL7",
+   "parent": "📈 **Daily Theme Brief** | 2026-12-03 (목)\n_최근 24시간 마감 정규장·뉴스 · 12/02 07:00 ~ 12/03 07:00 KST_\n\n🇰🇷 **한국** · **미국 전력망 인허가 완화** 📈 상승\n_대상 정규장: 2026-12-02 (현지 거래일)_\n• 미국 하원이 송전망 등 에너지 인프라 인허가를 간소화하는 BAAJA 법안을 가결했다.\n• 미국 송전망 투자와 발주가 빨라질 것이란 기대에 전선·전력기기주가 올랐다.\n\n🇺🇸 **미국**\n_대상 정규장: 2026-12-02 (현지 거래일)_\n• 조건을 충족한 상승 테마 없음\n\n🧵 자세한 내용은 스레드에서 확인",
+   "replies": {
+    "KR": "🇰🇷 **한국 · 미국 전력망 인허가 완화** 📈 상승\n_대상 정규장: 2026-12-02 (현지 거래일)_\n\n**테마 한눈에**\n• 전선·전력기기 업체는 케이블·변압기·차단기 등을 전력회사와 대형 설비 사업자에 공급한다.\n\n**관련 종목**\n• 대원전선 — 송배전망에 쓰이는 나선과 전력전선 등 각종 전선을 만든다.\n• KBI메탈 — 전력선 제조에 쓰이는 동선 등 전선 소재를 생산한다.\n• LS — 전선·전력기기 계열사를 거느린 지주회사다.\n\n**함께 볼 점**\n• 법안은 대통령 서명을 남겨 두고 있어 아직 발효 전이다.\n• 개별 수주 공시 없이 기대감으로 오른 만큼 실제 발주·수주 확인이 필요하다는 지적이 나왔다."
+   }
+  },
+  "english": {
+   "channel": "C0CMAQC3C0N",
+   "parent": "📚 **Daily Theme English Brief** | 2026-12-03 (목)\n_최근 24시간 마감 정규장·뉴스 · 12/02 07:00 ~ 12/03 07:00 KST_\n\n🇰🇷 **Korea · Easing US grid permits / 한국 · 미국 전력망 인허가 완화** 📈 Up / 상승\n_대상 정규장: 2026-12-02 (현지 거래일)_\n• The US House passed the BAAJA bill, which streamlines permits for energy infrastructure such as transmission lines.\n  _미국 하원이 송전망 등 에너지 인프라 인허가를 간소화하는 BAAJA 법안을 가결했다._\n• Cable and power equipment stocks rose on hopes that US grid investment and orders will speed up.\n  _미국 송전망 투자와 발주가 빨라질 것이란 기대에 전선·전력기기주가 올랐다._\n\n🇺🇸 **US / 미국**\n_대상 정규장: 2026-12-02 (현지 거래일)_\n• No rising theme met the criteria / 조건을 충족한 상승 테마 없음\n\n🧵 Theme details in threads / 자세한 내용은 스레드에서 확인",
+   "replies": {
+    "KR": "🇰🇷 **Korea · Easing US grid permits / 한국 · 미국 전력망 인허가 완화** 📈 Up / 상승\n_대상 정규장: 2026-12-02 (현지 거래일)_\n\n**Theme at a glance / 테마 한눈에**\n• Cable and power equipment makers supply cables, transformers and circuit breakers to utilities and large facility operators.\n  _전선·전력기기 업체는 케이블·변압기·차단기 등을 전력회사와 대형 설비 사업자에 공급한다._\n\n**Related stocks / 관련 종목**\n• Daewon Cable — Makes bare conductors, power cables and other wires used in transmission and distribution grids.\n  _대원전선 — 송배전망에 쓰이는 나선과 전력전선 등 각종 전선을 만든다._\n• KBI Metal — Produces copper wire and other cable materials used to make power lines.\n  _KBI메탈 — 전력선 제조에 쓰이는 동선 등 전선 소재를 생산한다._\n• LS — A holding company that controls cable and power equipment affiliates.\n  _LS — 전선·전력기기 계열사를 거느린 지주회사다._\n\n**Points to watch / 함께 볼 점**\n• The bill still awaits the president's signature and has not yet taken effect.\n  _법안은 대통령 서명을 남겨 두고 있어 아직 발효 전이다._\n• Some noted the stocks rose on expectations without company order filings, so actual orders need confirming.\n  _개별 수주 공시 없이 기대감으로 오른 만큼 실제 발주·수주 확인이 필요하다는 지적이 나왔다._\n\n📝 `awaits the president's signature` 대통령 서명을 기다리다 (await) · `bare conductors` 나선(피복 없는 전선) · `circuit breakers` 차단기"
+   }
+  }
+ },
+ "verified": true,
+ "posted": {}
+}
