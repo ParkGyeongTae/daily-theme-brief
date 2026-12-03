@@ -1,0 +1,850 @@
+{
+ "briefing_date": "2026-12-04",
+ "window_kst": [
+  "2026-12-03T07:00+09:00",
+  "2026-12-04T07:00+09:00"
+ ],
+ "markets": {
+  "KR": {
+   "traded": true,
+   "trading_date": "2026-12-03",
+   "session_close_kst": "2026-12-03T15:30+09:00",
+   "source": "NAVER API",
+   "list_api": "https://stock.naver.com/api/stockSecurity/individual-stocks/v3/domestic?listingType=marketCapDesc&exchangeType=krx&index={0..27}&size=100",
+   "list_check": {
+    "pages": 28,
+    "unique": 2774,
+    "totalCount": 2774,
+    "KOSPI": 937,
+    "KOSDAQ": 1837
+   },
+   "daily_api": "https://stock.naver.com/api/stockSecurity/items/v2/domestic/{code}/daily-prices?size=5",
+   "price_field": "regularMarketClosingPrice (2026-12-03 vs 2026-12-02, tradingDateKst); all 2774 had both dates",
+   "basePrice_check": "all top30 basePrice == prev regular close",
+   "exclusions": "pref (우/우B/우C), ETF/ETN/리츠/스팩/신주인수권/워런트/펀드 by name; 대원전선우 excluded",
+   "top30": [
+    {
+     "code": "273060",
+     "name": "와이즈버즈",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-02",
+     "prev": 4300.0,
+     "close": 5590.0,
+     "pct": 30.0,
+     "base": "4300",
+     "rmcr": "30.00",
+     "excl": false
+    },
+    {
+     "code": "070300",
+     "name": "퀀텀레일",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-02",
+     "prev": 260.0,
+     "close": 338.0,
+     "pct": 30.0,
+     "base": "260",
+     "rmcr": "30.00",
+     "excl": false
+    },
+    {
+     "code": "471800",
+     "name": "에이엘로봇",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-02",
+     "prev": 12170.0,
+     "close": 15820.0,
+     "pct": 29.99,
+     "base": "12170",
+     "rmcr": "29.99",
+     "excl": false
+    },
+    {
+     "code": "456010",
+     "name": "아이씨티케이",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-02",
+     "prev": 27700.0,
+     "close": 36000.0,
+     "pct": 29.96,
+     "base": "27700",
+     "rmcr": "29.96",
+     "excl": false
+    },
+    {
+     "code": "115500",
+     "name": "케이씨에스",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-02",
+     "prev": 10680.0,
+     "close": 13880.0,
+     "pct": 29.96,
+     "base": "10680",
+     "rmcr": "29.96",
+     "excl": false
+    },
+    {
+     "code": "059210",
+     "name": "메타바이오메드",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-02",
+     "prev": 3555.0,
+     "close": 4620.0,
+     "pct": 29.96,
+     "base": "3555",
+     "rmcr": "29.96",
+     "excl": false
+    },
+    {
+     "code": "084650",
+     "name": "랩지노믹스",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-02",
+     "prev": 2220.0,
+     "close": 2885.0,
+     "pct": 29.95,
+     "base": "2220",
+     "rmcr": "29.95",
+     "excl": false
+    },
+    {
+     "code": "377220",
+     "name": "프롬바이오",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-02",
+     "prev": 1643.0,
+     "close": 2135.0,
+     "pct": 29.95,
+     "base": "1643",
+     "rmcr": "29.95",
+     "excl": false
+    },
+    {
+     "code": "046120",
+     "name": "오르비텍",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-02",
+     "prev": 3240.0,
+     "close": 4210.0,
+     "pct": 29.94,
+     "base": "3240",
+     "rmcr": "29.94",
+     "excl": false
+    },
+    {
+     "code": "115440",
+     "name": "우리넷",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-02",
+     "prev": 8620.0,
+     "close": 11200.0,
+     "pct": 29.93,
+     "base": "8620",
+     "rmcr": "29.93",
+     "excl": false
+    },
+    {
+     "code": "900270",
+     "name": "헝셩그룹",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-02",
+     "prev": 1146.0,
+     "close": 1489.0,
+     "pct": 29.93,
+     "base": "1146",
+     "rmcr": "29.93",
+     "excl": false
+    },
+    {
+     "code": "192250",
+     "name": "케이사인",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-02",
+     "prev": 8790.0,
+     "close": 11420.0,
+     "pct": 29.92,
+     "base": "8790",
+     "rmcr": "29.92",
+     "excl": false
+    },
+    {
+     "code": "052400",
+     "name": "코나아이",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-02",
+     "prev": 19360.0,
+     "close": 25150.0,
+     "pct": 29.91,
+     "base": "19360",
+     "rmcr": "29.91",
+     "excl": false
+    },
+    {
+     "code": "356680",
+     "name": "엑스게이트",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-02",
+     "prev": 19900.0,
+     "close": 25850.0,
+     "pct": 29.9,
+     "base": "19900",
+     "rmcr": "29.90",
+     "excl": false
+    },
+    {
+     "code": "060900",
+     "name": "에이전트AI",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-02",
+     "prev": 2510.0,
+     "close": 3260.0,
+     "pct": 29.88,
+     "base": "2510",
+     "rmcr": "29.88",
+     "excl": false
+    },
+    {
+     "code": "232830",
+     "name": "아이티센피엔에스",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-02",
+     "prev": 2365.0,
+     "close": 3070.0,
+     "pct": 29.81,
+     "base": "2365",
+     "rmcr": "29.81",
+     "excl": false
+    },
+    {
+     "code": "021050",
+     "name": "서원",
+     "mkt": "KOSPI",
+     "prev_date": "2026-12-02",
+     "prev": 770.0,
+     "close": 971.0,
+     "pct": 26.1,
+     "base": "770",
+     "rmcr": "26.10",
+     "excl": false
+    },
+    {
+     "code": "203650",
+     "name": "드림시큐리티",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-02",
+     "prev": 2770.0,
+     "close": 3460.0,
+     "pct": 24.91,
+     "base": "2770",
+     "rmcr": "24.91",
+     "excl": false
+    },
+    {
+     "code": "158430",
+     "name": "아톤",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-02",
+     "prev": 5730.0,
+     "close": 7050.0,
+     "pct": 23.04,
+     "base": "5730",
+     "rmcr": "23.04",
+     "excl": false
+    },
+    {
+     "code": "047560",
+     "name": "이스트소프트",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-02",
+     "prev": 7060.0,
+     "close": 8590.0,
+     "pct": 21.67,
+     "base": "7060",
+     "rmcr": "21.67",
+     "excl": false
+    },
+    {
+     "code": "012800",
+     "name": "대창",
+     "mkt": "KOSPI",
+     "prev_date": "2026-12-02",
+     "prev": 755.0,
+     "close": 917.0,
+     "pct": 21.46,
+     "base": "755",
+     "rmcr": "21.46",
+     "excl": false
+    },
+    {
+     "code": "064400",
+     "name": "LG씨엔에스",
+     "mkt": "KOSPI",
+     "prev_date": "2026-12-02",
+     "prev": 75300.0,
+     "close": 90800.0,
+     "pct": 20.58,
+     "base": "75300",
+     "rmcr": "20.58",
+     "excl": false
+    },
+    {
+     "code": "267260",
+     "name": "HD현대일렉트릭",
+     "mkt": "KOSPI",
+     "prev_date": "2026-12-02",
+     "prev": 493000.0,
+     "close": 592000.0,
+     "pct": 20.08,
+     "base": "493000",
+     "rmcr": "20.08",
+     "excl": false
+    },
+    {
+     "code": "294570",
+     "name": "쿠콘",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-02",
+     "prev": 20750.0,
+     "close": 24850.0,
+     "pct": 19.76,
+     "base": "20750",
+     "rmcr": "19.76",
+     "excl": false
+    },
+    {
+     "code": "355390",
+     "name": "크라우드웍스",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-02",
+     "prev": 686.0,
+     "close": 820.0,
+     "pct": 19.53,
+     "base": "686",
+     "rmcr": "19.53",
+     "excl": false
+    },
+    {
+     "code": "174900",
+     "name": "앱클론",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-02",
+     "prev": 20650.0,
+     "close": 24500.0,
+     "pct": 18.64,
+     "base": "20650",
+     "rmcr": "18.64",
+     "excl": false
+    },
+    {
+     "code": "056360",
+     "name": "코위버",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-02",
+     "prev": 5720.0,
+     "close": 6770.0,
+     "pct": 18.36,
+     "base": "5720",
+     "rmcr": "18.36",
+     "excl": false
+    },
+    {
+     "code": "0158S0",
+     "name": "엘리스",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-02",
+     "prev": 56900.0,
+     "close": 67200.0,
+     "pct": 18.1,
+     "base": "56900",
+     "rmcr": "18.10",
+     "excl": false
+    },
+    {
+     "code": "354320",
+     "name": "알멕",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-02",
+     "prev": 40600.0,
+     "close": 47850.0,
+     "pct": 17.86,
+     "base": "40600",
+     "rmcr": "17.86",
+     "excl": false
+    },
+    {
+     "code": "189300",
+     "name": "인텔리안테크",
+     "mkt": "KOSDAQ",
+     "prev_date": "2026-12-02",
+     "prev": 56600.0,
+     "close": 66700.0,
+     "pct": 17.84,
+     "base": "56600",
+     "rmcr": "17.84",
+     "excl": false
+    }
+   ],
+   "result": "조건을 충족한 상승 테마 없음"
+  },
+  "US": {
+   "traded": true,
+   "trading_date": "2026-12-03",
+   "session_close_kst": "2026-12-04T06:00+09:00",
+   "source": "Yahoo Finance yfinance.screen custom (exchange in NMS,NGM,NCM,NYQ; percentchange>0; sort desc; 1000 of 2884 fetched) + yf.download daily closes 12-02/12-03; Nasdaq Trader nasdaqlisted/otherlisted (File Creation 1203202617:01) for exchange & common/ADR check",
+   "excluded": [
+    "PBK, NMZ-RI, DSX-WT, HYAC-WT, CREG (not in Nasdaq Trader list as eligible)",
+    "warrants/rights/units by security name"
+   ],
+   "top30": [
+    {
+     "sym": "INV",
+     "name": "Innventure, Inc. - Common Stock",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-02",
+     "prev": 0.051,
+     "close": 0.275,
+     "pct": 439.22,
+     "scr": 440.28,
+     "split": 0.0
+    },
+    {
+     "sym": "AUID",
+     "name": "authID Inc. - Common Stock",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-02",
+     "prev": 0.163,
+     "close": 0.4237,
+     "pct": 159.94,
+     "scr": 160.42,
+     "split": 0.0
+    },
+    {
+     "sym": "CCTG",
+     "name": "CCSC Technology International Holdings Limited - Class A Ordinary Shares",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-02",
+     "prev": 5.005,
+     "close": 12.31,
+     "pct": 145.95,
+     "scr": 145.95,
+     "split": 0.0
+    },
+    {
+     "sym": "FGL",
+     "name": "Founder Group Limited - Class A Ordinary Shares",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-02",
+     "prev": 0.526,
+     "close": 1.17,
+     "pct": 122.43,
+     "scr": 122.65,
+     "split": 0.0
+    },
+    {
+     "sym": "QXL",
+     "name": "Quantum X Labs Inc. - Common Stock",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-02",
+     "prev": 2.0,
+     "close": 4.17,
+     "pct": 108.5,
+     "scr": 107.46,
+     "split": 0.0
+    },
+    {
+     "sym": "LICN",
+     "name": "Lichen International Limited - Class A Ordinary Shares",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-02",
+     "prev": 1.35,
+     "close": 2.14,
+     "pct": 58.52,
+     "scr": 58.52,
+     "split": 0.0
+    },
+    {
+     "sym": "QCLS",
+     "name": "Q/C Technologies, Inc. - Common Stock",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-02",
+     "prev": 0.287,
+     "close": 0.4547,
+     "pct": 58.43,
+     "scr": 62.33,
+     "split": 0.0
+    },
+    {
+     "sym": "WQEY",
+     "name": "WISeQey Corp - Ordinary Shares",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-02",
+     "prev": 7.36,
+     "close": 11.0,
+     "pct": 49.46,
+     "scr": 49.46,
+     "split": 0.0
+    },
+    {
+     "sym": "SGLY",
+     "name": "Compower Ltd. - Common Stock",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-02",
+     "prev": 3.25,
+     "close": 4.7,
+     "pct": 44.62,
+     "scr": 44.62,
+     "split": 0.0
+    },
+    {
+     "sym": "LINK",
+     "name": "Interlink Electronics, Inc. - Common Stock",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-02",
+     "prev": 2.88,
+     "close": 4.165,
+     "pct": 44.62,
+     "scr": 35.9,
+     "split": 0.0
+    },
+    {
+     "sym": "CYAB",
+     "name": "Cyabra, Inc. - Common Stock",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-02",
+     "prev": 1.48,
+     "close": 2.11,
+     "pct": 42.57,
+     "scr": 42.57,
+     "split": 0.0
+    },
+    {
+     "sym": "EDBL",
+     "name": "Edible Garden AG Incorporated - Common Stock",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-02",
+     "prev": 2.36,
+     "close": 3.35,
+     "pct": 41.95,
+     "scr": 41.95,
+     "split": 0.0
+    },
+    {
+     "sym": "CHSN",
+     "name": "Chanson International Holding - Class A Ordinary Shares",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-02",
+     "prev": 3.9,
+     "close": 5.49,
+     "pct": 40.77,
+     "scr": 40.77,
+     "split": 0.01,
+     "note": "1:100 reverse split effective 12-03; daily bar for 12-02 missing on Yahoo, prev close from split-adjusted 1h bars (last 12-02 regular bar 3.90) and screener regularMarketPreviousClose 3.90"
+    },
+    {
+     "sym": "ARQQ",
+     "name": "Arqit Quantum Inc. - Ordinary Shares",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-02",
+     "prev": 18.725,
+     "close": 26.05,
+     "pct": 39.12,
+     "scr": 39.12,
+     "split": 0.0
+    },
+    {
+     "sym": "SLGB",
+     "name": "Smart Logistics Global Limited - Class A Ordinary Shares",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-02",
+     "prev": 0.151,
+     "close": 0.2088,
+     "pct": 38.28,
+     "scr": 38.37,
+     "split": 0.0
+    },
+    {
+     "sym": "GP",
+     "name": "GreenPower Motor Company Inc. - Common Shares",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-02",
+     "prev": 1.21,
+     "close": 1.66,
+     "pct": 37.19,
+     "scr": 37.19,
+     "split": 0.0
+    },
+    {
+     "sym": "MVST",
+     "name": "Microvast Holdings, Inc. - Common Stock",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-02",
+     "prev": 0.326,
+     "close": 0.4372,
+     "pct": 34.11,
+     "scr": 34.28,
+     "split": 0.0
+    },
+    {
+     "sym": "FNUC",
+     "name": "Frontier Nuclear and Minerals Inc. - Common Shares",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-02",
+     "prev": 8.02,
+     "close": 10.71,
+     "pct": 33.54,
+     "scr": 31.25,
+     "split": 0.0
+    },
+    {
+     "sym": "SMX",
+     "name": "SMX (Security Matters) Public Limited Company - Ordinary Shares",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-02",
+     "prev": 3.49,
+     "close": 4.66,
+     "pct": 33.52,
+     "scr": 33.52,
+     "split": 0.0
+    },
+    {
+     "sym": "GIXI",
+     "name": "Gix Internet Ltd. - Ordinary Shares",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-02",
+     "prev": 3.09,
+     "close": 4.1,
+     "pct": 32.69,
+     "scr": 32.69,
+     "split": 0.0
+    },
+    {
+     "sym": "GOVX",
+     "name": "GeoVax Labs, Inc. - Common Stock",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-02",
+     "prev": 4.09,
+     "close": 5.41,
+     "pct": 32.27,
+     "scr": 32.27,
+     "split": 0.0
+    },
+    {
+     "sym": "NTSK",
+     "name": "Netskope, Inc. - Class A Common Stock",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-02",
+     "prev": 28.32,
+     "close": 37.03,
+     "pct": 30.76,
+     "scr": 30.76,
+     "split": 0.0
+    },
+    {
+     "sym": "QNT",
+     "name": "Quantinuum Inc. - Class A Common Stock",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-02",
+     "prev": 43.99,
+     "close": 56.15,
+     "pct": 27.64,
+     "scr": 27.64,
+     "split": 0.0
+    },
+    {
+     "sym": "BKYI",
+     "name": "BIO-key International, Inc. - Common Stock",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-02",
+     "prev": 1.93,
+     "close": 2.46,
+     "pct": 27.46,
+     "scr": 27.46,
+     "split": 0.0
+    },
+    {
+     "sym": "SAIQ",
+     "name": "WISeSat.Space Holdings Corp. - Ordinary Shares",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-02",
+     "prev": 2.83,
+     "close": 3.6,
+     "pct": 27.21,
+     "scr": 27.21,
+     "split": 0.0
+    },
+    {
+     "sym": "KBSX",
+     "name": "FST Corp. - Ordinary Shares",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-02",
+     "prev": 1.1,
+     "close": 1.38,
+     "pct": 25.45,
+     "scr": 25.45,
+     "split": 0.0
+    },
+    {
+     "sym": "PSIG",
+     "name": "PS International Group Ltd. - Ordinary Shares",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-02",
+     "prev": 0.27,
+     "close": 0.338,
+     "pct": 25.19,
+     "scr": 25.05,
+     "split": 0.0
+    },
+    {
+     "sym": "LX",
+     "name": "LexinFintech Holdings Ltd. - American Depositary Shares",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-02",
+     "prev": 0.531,
+     "close": 0.6603,
+     "pct": 24.35,
+     "scr": 24.44,
+     "split": 0.0
+    },
+    {
+     "sym": "EXYN",
+     "name": "Exyn Technologies, Inc. - Common Stock",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-02",
+     "prev": 0.7,
+     "close": 0.8646,
+     "pct": 23.51,
+     "scr": 23.51,
+     "split": 0.0
+    },
+    {
+     "sym": "INLF",
+     "name": "INLIF LIMITED - Class A Ordinary shares",
+     "ex": "Nasdaq",
+     "prev_date": "2026-12-02",
+     "prev": 1.67,
+     "close": 2.06,
+     "pct": 23.35,
+     "scr": 23.35,
+     "split": 0.0
+    }
+   ],
+   "result": "양자내성암호 전환 권고"
+  }
+ },
+ "candidates": {
+  "KR": [
+   {
+    "theme": "양자내성암호·정보보안",
+    "stocks_in_top30": [
+     "아이씨티케이",
+     "케이씨에스",
+     "우리넷",
+     "케이사인",
+     "엑스게이트",
+     "드림시큐리티",
+     "아톤",
+     "아이티센피엔에스",
+     "코위버"
+    ],
+    "verdict": "rejected: 3일 기사들이 공통의 구체적 사건을 상승 원인으로 명시하지 않음. 이투데이는 EU PQC 확대 움직임·공공부문 전환 기대를 \"풀이\"로 제시, 데일리머니는 공시 없는 순환매, 와이드경제(09:28)는 해킹 사태·NIST 등 복수 배경. 동일 사건을 원인으로 든 매체 2곳 미충족. NSA 권고를 국내 종목 상승 원인으로 명시한 국내 기사 미확인."
+   },
+   {
+    "theme": "기타(코나아이 지역화폐 예산, 메타바이오메드 공개매수, 랩지노믹스 라이선스, LG씨엔에스 스테이블코인·데이터센터 등)",
+    "verdict": "rejected: 개별 재료 또는 2종목 이상 공통 근거 미확인"
+   }
+  ],
+  "US": [
+   {
+    "theme": "양자내성암호 전환 권고 (NSA 12/2 권고 + 빅테크 8곳 성명)",
+    "stocks_verified": [
+     "ARQQ",
+     "QNT"
+    ],
+    "stock_count": 2,
+    "media_count": 3,
+    "selected": true,
+    "notes": "ARQQ #13~14, QNT #22~23 in top30. WQEY/SAIQ/AUID/BKYI/QXL/QCLS possibly related but no in-window article tying them to the event; NTSK rose on earnings (excluded). IONQ #41 outside top30."
+   }
+  ]
+ },
+ "articles": [
+  {
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-3-2026",
+   "media": "StockTitan",
+   "published": "2026-12-03T07:00-05:00 (updated 16:19 EST)",
+   "supports": "NSA 12/2 PQC 전환 즉시 가속 권고, 빅테크 8곳 지지 성명; 12/3 Arqit +39.12% post-quantum security, Quantinuum +27.64% quantum computing names rose with sector after NSA warning; 정부는 즉각적·광범위 위협 아님"
+  },
+  {
+   "url": "https://www.ibtimes.com.au/quantinuum-shares-surge-nsa-quantum-encryption-warning-1879757",
+   "media": "IBTimes Australia",
+   "published": "2026-12-04T02:41+11:00",
+   "supports": "Quantinuum 12/3 상승을 NSA 12/2 PQC 권고와 결함 허용 논리 연산 연구 발표에 귀속"
+  },
+  {
+   "url": "https://www.archyde.com/nsa-tech-giants-urge-encryption-upgrade-quantum-stocks-surge/",
+   "media": "Archyde",
+   "published": "2026-12-03 (time not shown; supplementary)",
+   "supports": "Thursday Arqit ~45% early trading, Quantinuum extended gains after NSA+tech firms warning"
+  },
+  {
+   "url": "https://www.ddaily.co.kr/page/view/2026120406344577170",
+   "media": "디지털데일리",
+   "published": "2026-12-04T06:34+09:00",
+   "supports": "3일(현지) PQC 전환 촉구로 사이버보안주 급등 (supplementary; ARQQ/QNT 미언급); 미 정부 즉각적 위협 아님"
+  },
+  {
+   "url": "https://www.etoday.co.kr/news/view/2656652",
+   "media": "이투데이",
+   "published": "2026-12-03T17:24+09:00",
+   "supports": "KR 양자보안주 16개 상한가; EU PQC 확대·공공부문 전환 기대로 \"풀이\""
+  },
+  {
+   "url": "http://www.thedailymoney.com/news/articleView.html?idxno=1148216",
+   "media": "데일리머니",
+   "published": "2026-12-03T17:21+09:00",
+   "supports": "케이사인 상한가, 공시 없는 PQC·AI 보안 순환매"
+  },
+  {
+   "url": "https://www.widedaily.com/news/articleView.html?idxno=305402",
+   "media": "와이드경제",
+   "published": "2026-12-03T09:28+09:00",
+   "supports": "아이씨티케이 급등, 개별 재료 없음, 해킹 사태·NIST 등 배경"
+  }
+ ],
+ "korean_final": {
+  "theme_parent": "📈 **Daily Theme Brief** | 2026-12-04 (금)\n_최근 24시간 마감 정규장·뉴스 · 12/03 07:00 ~ 12/04 07:00 KST_\n\n🇰🇷 **한국**\n_대상 정규장: 2026-12-03 (현지 거래일)_\n• 조건을 충족한 상승 테마 없음\n\n🇺🇸 **미국** · **양자내성암호 전환 권고** 📈 상승\n_대상 정규장: 2026-12-03 (현지 거래일)_\n• 미국 국가안보국(NSA)이 국가안보시스템의 양자내성암호(PQC) 전환을 즉시 서두르라고 권고했다.\n• 빅테크 8곳이 지지 성명을 내면서 양자 보안·양자컴퓨팅주가 함께 올랐다.\n\n🧵 자세한 내용은 스레드에서 확인",
+  "theme_reply_US": "🇺🇸 **미국 · 양자내성암호 전환 권고** 📈 상승\n_대상 정규장: 2026-12-03 (현지 거래일)_\n\n**테마 한눈에**\n• 양자내성암호는 양자컴퓨터로도 풀기 어렵게 설계한 차세대 암호로, 정부·금융·통신망 보안에 쓰인다.\n\n**관련 종목**\n• Arqit Quantum — 양자 시대 공격에 대비한 암호화·키 관리 소프트웨어를 공급하는 기업\n• Quantinuum — 기존 공개키 암호를 위협할 수 있는 양자컴퓨터를 개발하는 기업\n\n**함께 볼 점**\n• 미국 정부는 이번 AI 연구 결과가 기존 암호에 즉각적·광범위한 위협은 아니라고 밝혔다.\n• Quantinuum은 결함 허용 양자 연산 연구 성과도 부각돼 상승 이유가 하나만은 아니다."
+ },
+ "english": {
+  "theme_name": "Post-quantum encryption push",
+  "expressions": [
+   "key management",
+   "fault-tolerant",
+   "public-key encryption"
+  ]
+ },
+ "messages": {
+  "theme": {
+   "channel": "C0CDFHG8PL7",
+   "parent": "📈 **Daily Theme Brief** | 2026-12-04 (금)\n_최근 24시간 마감 정규장·뉴스 · 12/03 07:00 ~ 12/04 07:00 KST_\n\n🇰🇷 **한국**\n_대상 정규장: 2026-12-03 (현지 거래일)_\n• 조건을 충족한 상승 테마 없음\n\n🇺🇸 **미국** · **양자내성암호 전환 권고** 📈 상승\n_대상 정규장: 2026-12-03 (현지 거래일)_\n• 미국 국가안보국(NSA)이 국가안보시스템의 양자내성암호(PQC) 전환을 즉시 서두르라고 권고했다.\n• 빅테크 8곳이 지지 성명을 내면서 양자 보안·양자컴퓨팅주가 함께 올랐다.\n\n🧵 자세한 내용은 스레드에서 확인",
+   "replies": {
+    "US": "🇺🇸 **미국 · 양자내성암호 전환 권고** 📈 상승\n_대상 정규장: 2026-12-03 (현지 거래일)_\n\n**테마 한눈에**\n• 양자내성암호는 양자컴퓨터로도 풀기 어렵게 설계한 차세대 암호로, 정부·금융·통신망 보안에 쓰인다.\n\n**관련 종목**\n• Arqit Quantum — 양자 시대 공격에 대비한 암호화·키 관리 소프트웨어를 공급하는 기업\n• Quantinuum — 기존 공개키 암호를 위협할 수 있는 양자컴퓨터를 개발하는 기업\n\n**함께 볼 점**\n• 미국 정부는 이번 AI 연구 결과가 기존 암호에 즉각적·광범위한 위협은 아니라고 밝혔다.\n• Quantinuum은 결함 허용 양자 연산 연구 성과도 부각돼 상승 이유가 하나만은 아니다."
+   }
+  },
+  "english": {
+   "channel": "C0CMAQC3C0N",
+   "parent": "📚 **Daily Theme English Brief** | 2026-12-04 (금)\n_최근 24시간 마감 정규장·뉴스 · 12/03 07:00 ~ 12/04 07:00 KST_\n\n🇰🇷 **Korea / 한국**\n_대상 정규장: 2026-12-03 (현지 거래일)_\n• No rising theme met the criteria / 조건을 충족한 상승 테마 없음\n\n🇺🇸 **US · Post-quantum encryption push / 미국 · 양자내성암호 전환 권고** 📈 Up / 상승\n_대상 정규장: 2026-12-03 (현지 거래일)_\n• The US National Security Agency (NSA) urged national security systems to immediately speed up their shift to post-quantum cryptography (PQC).\n  _미국 국가안보국(NSA)이 국가안보시스템의 양자내성암호(PQC) 전환을 즉시 서두르라고 권고했다._\n• Quantum security and quantum computing stocks rose together as eight Big Tech firms issued a statement backing the move.\n  _빅테크 8곳이 지지 성명을 내면서 양자 보안·양자컴퓨팅주가 함께 올랐다._\n\n🧵 Theme details in threads / 자세한 내용은 스레드에서 확인",
+   "replies": {
+    "US": "🇺🇸 **US · Post-quantum encryption push / 미국 · 양자내성암호 전환 권고** 📈 Up / 상승\n_대상 정규장: 2026-12-03 (현지 거래일)_\n\n**Theme at a glance / 테마 한눈에**\n• Post-quantum cryptography is next-generation encryption built to resist quantum computers, used to secure government, finance and telecom networks.\n  _양자내성암호는 양자컴퓨터로도 풀기 어렵게 설계한 차세대 암호로, 정부·금융·통신망 보안에 쓰인다._\n\n**Related stocks / 관련 종목**\n• Arqit Quantum — Supplies encryption and key management software designed to withstand quantum-era attacks\n  _Arqit Quantum — 양자 시대 공격에 대비한 암호화·키 관리 소프트웨어를 공급하는 기업_\n• Quantinuum — Develops quantum computers that could threaten today's public-key encryption\n  _Quantinuum — 기존 공개키 암호를 위협할 수 있는 양자컴퓨터를 개발하는 기업_\n\n**Points to watch / 함께 볼 점**\n• The US government said the AI research findings pose no immediate and widespread threat to current encryption.\n  _미국 정부는 이번 AI 연구 결과가 기존 암호에 즉각적·광범위한 위협은 아니라고 밝혔다._\n• Quantinuum's fault-tolerant computing research also drew attention, so its rise had more than one driver.\n  _Quantinuum은 결함 허용 양자 연산 연구 성과도 부각돼 상승 이유가 하나만은 아니다._\n\n📝 `key management` 암호 키 관리 · `fault-tolerant` 결함 허용(오류가 나도 계속 작동하는) · `public-key encryption` 공개키 암호"
+   }
+  }
+ },
+ "lengths": {
+  "TP": 337,
+  "TR": 363,
+  "EP": 723,
+  "ER": 1142
+ },
+ "verified": true,
+ "posted": {}
+}
