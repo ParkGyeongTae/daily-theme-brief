@@ -1,0 +1,815 @@
+{
+ "briefDate": "2026-12-05",
+ "window": {
+  "start": "2026-12-04T07:00:00+09:00",
+  "end": "2026-12-05T07:00:00+09:00"
+ },
+ "markets": {
+  "KR": {
+   "traded": true,
+   "tradingDate": "2026-12-04",
+   "status": "theme",
+   "priceSource": {
+    "listApi": "https://stock.naver.com/api/stockSecurity/individual-stocks/v3/domestic?listingType=marketCapDesc&exchangeType=krx&index={0..27}&size=100",
+    "listPages": 28,
+    "uniqueCount": 2774,
+    "totalCount": 2774,
+    "dailyApi": "https://stock.naver.com/api/stockSecurity/items/v2/domestic/{code}/daily-prices?size=5",
+    "field": "regularMarketClosingPrice",
+    "compareDates": [
+     "2026-12-03",
+     "2026-12-04"
+    ],
+    "filters": "marketType KOSPI/KOSDAQ, stockEndType=stock, name-based exclusion of preferred/SPAC/REIT/infra/ETF/ETN/fund/warrant (208 excluded; none above 6% on target day)",
+    "compared": 2566,
+    "positive": 381,
+    "basePriceCheck": "basePrice == prior regularMarketClosingPrice for all top30"
+   },
+   "top30": [
+    {
+     "code": "317120",
+     "name": "라닉스",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-03",
+     "prevClose": 1337.0,
+     "close": 1738.0,
+     "pct": 29.99,
+     "base": 1337.0,
+     "listedAt": "2019-09-18"
+    },
+    {
+     "code": "131760",
+     "name": "파인텍",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-03",
+     "prevClose": 1134.0,
+     "close": 1474.0,
+     "pct": 29.98,
+     "base": 1134.0,
+     "listedAt": "2015-08-17"
+    },
+    {
+     "code": "065350",
+     "name": "신성델타테크",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-03",
+     "prevClose": 32700.0,
+     "close": 42500.0,
+     "pct": 29.97,
+     "base": 32700.0,
+     "listedAt": "2004-08-06"
+    },
+    {
+     "code": "053300",
+     "name": "한국정보인증",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-03",
+     "prevClose": 6480.0,
+     "close": 8420.0,
+     "pct": 29.94,
+     "base": 6480.0,
+     "listedAt": "2014-02-04"
+    },
+    {
+     "code": "047310",
+     "name": "파워로직스",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-03",
+     "prevClose": 2840.0,
+     "close": 3690.0,
+     "pct": 29.93,
+     "base": 2840.0,
+     "listedAt": "2003-07-25"
+    },
+    {
+     "code": "054220",
+     "name": "비츠로시스",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-03",
+     "prevClose": 735.0,
+     "close": 955.0,
+     "pct": 29.93,
+     "base": 735.0,
+     "listedAt": "2001-12-26"
+    },
+    {
+     "code": "070300",
+     "name": "퀀텀레일",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-03",
+     "prevClose": 338.0,
+     "close": 439.0,
+     "pct": 29.88,
+     "base": 338.0,
+     "listedAt": "2010-06-09"
+    },
+    {
+     "code": "011390",
+     "name": "부산산업",
+     "mkt": "KOSPI",
+     "prevDate": "2026-12-03",
+     "prevClose": 39150.0,
+     "close": 50800.0,
+     "pct": 29.76,
+     "base": 39150.0,
+     "listedAt": "1990-09-14"
+    },
+    {
+     "code": "027040",
+     "name": "서울전자통신",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-03",
+     "prevClose": 1942.0,
+     "close": 2520.0,
+     "pct": 29.76,
+     "base": 1942.0,
+     "listedAt": "1999-12-03"
+    },
+    {
+     "code": "356680",
+     "name": "엑스게이트",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-03",
+     "prevClose": 25850.0,
+     "close": 31700.0,
+     "pct": 22.63,
+     "base": 25850.0,
+     "listedAt": "2023-03-16"
+    },
+    {
+     "code": "054920",
+     "name": "한컴위드",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-03",
+     "prevClose": 4835.0,
+     "close": 5900.0,
+     "pct": 22.03,
+     "base": 4835.0,
+     "listedAt": "2001-11-01"
+    },
+    {
+     "code": "150900",
+     "name": "파수AI",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-03",
+     "prevClose": 8520.0,
+     "close": 10090.0,
+     "pct": 18.43,
+     "base": 8520.0,
+     "listedAt": "2013-10-18"
+    },
+    {
+     "code": "402490",
+     "name": "그린리소스",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-03",
+     "prevClose": 5190.0,
+     "close": 6120.0,
+     "pct": 17.92,
+     "base": 5190.0,
+     "listedAt": "2023-11-24"
+    },
+    {
+     "code": "140430",
+     "name": "카티스",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-03",
+     "prevClose": 2500.0,
+     "close": 2915.0,
+     "pct": 16.6,
+     "base": 2500.0,
+     "listedAt": "2024-05-03"
+    },
+    {
+     "code": "232830",
+     "name": "아이티센피엔에스",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-03",
+     "prevClose": 3070.0,
+     "close": 3560.0,
+     "pct": 15.96,
+     "base": 3070.0,
+     "listedAt": "2023-06-29"
+    },
+    {
+     "code": "043590",
+     "name": "웰킵스하이텍",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-03",
+     "prevClose": 1554.0,
+     "close": 1798.0,
+     "pct": 15.7,
+     "base": 1554.0,
+     "listedAt": "2001-12-20"
+    },
+    {
+     "code": "056360",
+     "name": "코위버",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-03",
+     "prevClose": 6770.0,
+     "close": 7820.0,
+     "pct": 15.51,
+     "base": 6770.0,
+     "listedAt": "2001-12-04"
+    },
+    {
+     "code": "030960",
+     "name": "양지사",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-03",
+     "prevClose": 4875.0,
+     "close": 5630.0,
+     "pct": 15.49,
+     "base": 4875.0,
+     "listedAt": "1996-10-24"
+    },
+    {
+     "code": "002240",
+     "name": "고려제강",
+     "mkt": "KOSPI",
+     "prevDate": "2026-12-03",
+     "prevClose": 15140.0,
+     "close": 17110.0,
+     "pct": 13.01,
+     "base": 15140.0,
+     "listedAt": "1976-05-25"
+    },
+    {
+     "code": "465480",
+     "name": "인스피언",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-03",
+     "prevClose": 3290.0,
+     "close": 3715.0,
+     "pct": 12.92,
+     "base": 3290.0,
+     "listedAt": "2024-10-18"
+    },
+    {
+     "code": "069140",
+     "name": "누리플랜",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-03",
+     "prevClose": 1475.0,
+     "close": 1661.0,
+     "pct": 12.61,
+     "base": 1475.0,
+     "listedAt": "2010-10-26"
+    },
+    {
+     "code": "083470",
+     "name": "이엠앤아이",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-03",
+     "prevClose": 847.0,
+     "close": 949.0,
+     "pct": 12.04,
+     "base": 847.0,
+     "listedAt": "2008-09-18"
+    },
+    {
+     "code": "053350",
+     "name": "이니텍",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-03",
+     "prevClose": 3945.0,
+     "close": 4400.0,
+     "pct": 11.53,
+     "base": 3945.0,
+     "listedAt": "2001-11-15"
+    },
+    {
+     "code": "321820",
+     "name": "아티스트컴퍼니",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-03",
+     "prevClose": 3640.0,
+     "close": 4045.0,
+     "pct": 11.13,
+     "base": 3640.0,
+     "listedAt": "2021-02-03"
+    },
+    {
+     "code": "425040",
+     "name": "티이엠씨",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-03",
+     "prevClose": 11560.0,
+     "close": 12800.0,
+     "pct": 10.73,
+     "base": 11560.0,
+     "listedAt": "2023-01-19"
+    },
+    {
+     "code": "416180",
+     "name": "신성에스티",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-03",
+     "prevClose": 21000.0,
+     "close": 23200.0,
+     "pct": 10.48,
+     "base": 21000.0,
+     "listedAt": "2023-10-19"
+    },
+    {
+     "code": "048830",
+     "name": "엔피케이",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-03",
+     "prevClose": 711.0,
+     "close": 783.0,
+     "pct": 10.13,
+     "base": 711.0,
+     "listedAt": "2000-10-12"
+    },
+    {
+     "code": "263860",
+     "name": "지니언스",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-03",
+     "prevClose": 49550.0,
+     "close": 54400.0,
+     "pct": 9.79,
+     "base": 49550.0,
+     "listedAt": "2017-08-02"
+    },
+    {
+     "code": "084670",
+     "name": "동양고속",
+     "mkt": "KOSPI",
+     "prevDate": "2026-12-03",
+     "prevClose": 37250.0,
+     "close": 40800.0,
+     "pct": 9.53,
+     "base": 37250.0,
+     "listedAt": "2005-07-25"
+    },
+    {
+     "code": "900270",
+     "name": "헝셩그룹",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-03",
+     "prevClose": 1489.0,
+     "close": 1630.0,
+     "pct": 9.47,
+     "base": 1489.0,
+     "listedAt": "2016-08-18"
+    }
+   ]
+  },
+  "US": {
+   "traded": true,
+   "tradingDate": "2026-12-04",
+   "status": "no_theme",
+   "priceSource": {
+    "screener": "yfinance.screen EquityQuery exchange in [NMS,NGM,NCM,NYQ] and percentchange>0, sorted desc, all pages (total 2660)",
+    "reference": "nasdaqtrader nasdaqlisted.txt / otherlisted.txt (File Creation 2026-12-04 17:01)",
+    "eligibleCandidates": 2084,
+    "verify": "yfinance.download daily Close (auto_adjust=False) for top 150 eligible by screener pct; compare 2026-12-03 vs 2026-12-04",
+    "notes": "PBK excluded (stale symbol, now POWB; daily close fell)."
+   },
+   "top30": [
+    {
+     "sym": "EVRL",
+     "name": "Everli Global Holdings - Class A Common Stock",
+     "exch": "NASDAQ",
+     "scr": 170.03484,
+     "prevDate": "2026-12-03",
+     "prevClose": 0.459,
+     "close": 1.24,
+     "pct": 170.15,
+     "split": 0.0
+    },
+    {
+     "sym": "POLA",
+     "name": "Polar Power, Inc. - Common Stock",
+     "exch": "NASDAQ",
+     "scr": 88.6514,
+     "prevDate": "2026-12-03",
+     "prevClose": 0.2,
+     "close": 0.3707,
+     "pct": 85.35,
+     "split": 0.0
+    },
+    {
+     "sym": "EHGO",
+     "name": "Eshallgo International Inc - Class A Ordinary Shares",
+     "exch": "NASDAQ",
+     "scr": 76.92307,
+     "prevDate": "2026-12-03",
+     "prevClose": 1.95,
+     "close": 3.45,
+     "pct": 76.92,
+     "split": 0.0
+    },
+    {
+     "sym": "FGL",
+     "name": "Founder Group Limited - Class A Ordinary Shares",
+     "exch": "NASDAQ",
+     "scr": 64.95727,
+     "prevDate": "2026-12-03",
+     "prevClose": 1.17,
+     "close": 1.93,
+     "pct": 64.96,
+     "split": 0.0
+    },
+    {
+     "sym": "JAGX",
+     "name": "Jaguar Health, Inc. - Common Stock",
+     "exch": "NASDAQ",
+     "scr": 61.5238,
+     "prevDate": "2026-12-03",
+     "prevClose": 5.25,
+     "close": 8.48,
+     "pct": 61.52,
+     "split": 0.0
+    },
+    {
+     "sym": "SPWR",
+     "name": "SunPower Inc. - Common Stock",
+     "exch": "NASDAQ",
+     "scr": 55.172413,
+     "prevDate": "2026-12-03",
+     "prevClose": 2.32,
+     "close": 3.6,
+     "pct": 55.17,
+     "split": 0.0
+    },
+    {
+     "sym": "GSIW",
+     "name": "Garden Stage Limited - Class A Ordinary Shares",
+     "exch": "NASDAQ",
+     "scr": 36.907024,
+     "prevDate": "2026-12-03",
+     "prevClose": 9.3,
+     "close": 14.43,
+     "pct": 55.16,
+     "split": 0.0
+    },
+    {
+     "sym": "GOVX",
+     "name": "GeoVax Labs, Inc. - Common Stock",
+     "exch": "NASDAQ",
+     "scr": 53.604446,
+     "prevDate": "2026-12-03",
+     "prevClose": 5.41,
+     "close": 8.31,
+     "pct": 53.6,
+     "split": 0.0
+    },
+    {
+     "sym": "DPU",
+     "name": "Nexpu Ltd. - Class A Ordinary Shares",
+     "exch": "NASDAQ",
+     "scr": 49.16249,
+     "prevDate": "2026-12-03",
+     "prevClose": 0.818,
+     "close": 1.22,
+     "pct": 49.14,
+     "split": 0.0
+    },
+    {
+     "sym": "ELPW",
+     "name": "Elong Power Holding Limited - Class A Ordinary Shares",
+     "exch": "NASDAQ",
+     "scr": 36.422127,
+     "prevDate": "2026-12-03",
+     "prevClose": 0.777,
+     "close": 1.06,
+     "pct": 36.42,
+     "split": 0.0
+    },
+    {
+     "sym": "VAI",
+     "name": "Valor Energy Incorporated - Common Stock",
+     "exch": "NASDAQ",
+     "scr": 34.381138,
+     "prevDate": "2026-12-03",
+     "prevClose": 2.545,
+     "close": 3.42,
+     "pct": 34.38,
+     "split": 0.0
+    },
+    {
+     "sym": "NCI",
+     "name": "Neo-Concept International Group Holdings Limited - Class A Ordinary Shares",
+     "exch": "NASDAQ",
+     "scr": 30.696201,
+     "prevDate": "2026-12-03",
+     "prevClose": 3.16,
+     "close": 4.13,
+     "pct": 30.7,
+     "split": 0.0
+    },
+    {
+     "sym": "UZX",
+     "name": "Linkage Global Inc - Class A Ordinary Shares",
+     "exch": "NASDAQ",
+     "scr": 34.188046,
+     "prevDate": "2026-12-03",
+     "prevClose": 1.205,
+     "close": 1.57,
+     "pct": 30.29,
+     "split": 0.0
+    },
+    {
+     "sym": "OXBR",
+     "name": "Oxbridge Re Holdings Limited - Ordinary Shares",
+     "exch": "NASDAQ",
+     "scr": 29.665539,
+     "prevDate": "2026-12-03",
+     "prevClose": 0.825,
+     "close": 1.07,
+     "pct": 29.7,
+     "split": 0.0
+    },
+    {
+     "sym": "FOFO",
+     "name": "Hang Feng Technology Innovation Co., Ltd. - Class A Ordinary Shares",
+     "exch": "NASDAQ",
+     "scr": 29.38597,
+     "prevDate": "2026-12-03",
+     "prevClose": 2.28,
+     "close": 2.95,
+     "pct": 29.39,
+     "split": 0.0
+    },
+    {
+     "sym": "PSNY",
+     "name": "Polestar Automotive Holding UK Limited - Class A ADS",
+     "exch": "NASDAQ",
+     "scr": 28.636356,
+     "prevDate": "2026-12-03",
+     "prevClose": 2.2,
+     "close": 2.83,
+     "pct": 28.64,
+     "split": 0.0
+    },
+    {
+     "sym": "BZFD",
+     "name": "BuzzFeed, Inc. - Class A Common Stock",
+     "exch": "NASDAQ",
+     "scr": 28.595924,
+     "prevDate": "2026-12-03",
+     "prevClose": 0.467,
+     "close": 0.5999,
+     "pct": 28.46,
+     "split": 0.0
+    },
+    {
+     "sym": "PASW",
+     "name": "Ping An Biomedical Co., Ltd. - Class A Ordinary Shares",
+     "exch": "NASDAQ",
+     "scr": 27.843985,
+     "prevDate": "2026-12-03",
+     "prevClose": 0.923,
+     "close": 1.18,
+     "pct": 27.84,
+     "split": 0.0
+    },
+    {
+     "sym": "DAVI",
+     "name": "Davion Healthcare Plc - Ordinary Shares",
+     "exch": "NASDAQ",
+     "scr": 26.34458,
+     "prevDate": "2026-12-03",
+     "prevClose": 0.55,
+     "close": 0.693,
+     "pct": 26.0,
+     "split": 0.0
+    },
+    {
+     "sym": "BDRX",
+     "name": "Biodexa Pharmaceuticals plc - American Depositary Shares",
+     "exch": "NASDAQ",
+     "scr": 25.33333,
+     "prevDate": "2026-12-03",
+     "prevClose": 2.25,
+     "close": 2.82,
+     "pct": 25.33,
+     "split": 0.0
+    },
+    {
+     "sym": "GRAN",
+     "name": "Grande Group Limited - Class A Ordinary Shares",
+     "exch": "NASDAQ",
+     "scr": 25.185188,
+     "prevDate": "2026-12-03",
+     "prevClose": 1.35,
+     "close": 1.69,
+     "pct": 25.19,
+     "split": 0.0
+    },
+    {
+     "sym": "HIHO",
+     "name": "Highway Holdings Limited - Common Stock",
+     "exch": "NASDAQ",
+     "scr": 23.952354,
+     "prevDate": "2026-12-03",
+     "prevClose": 0.68,
+     "close": 0.843,
+     "pct": 23.97,
+     "split": 0.0
+    },
+    {
+     "sym": "ATRC",
+     "name": "AtriCure, Inc. - Common Stock",
+     "exch": "NASDAQ",
+     "scr": 23.888151,
+     "prevDate": "2026-12-03",
+     "prevClose": 53.29,
+     "close": 66.02,
+     "pct": 23.89,
+     "split": 0.0
+    },
+    {
+     "sym": "FBYD",
+     "name": "Falcon's Beyond Global, Inc. - Class A Common Stock",
+     "exch": "NASDAQ",
+     "scr": 23.86363,
+     "prevDate": "2026-12-03",
+     "prevClose": 4.4,
+     "close": 5.45,
+     "pct": 23.86,
+     "split": 0.0
+    },
+    {
+     "sym": "CIGL",
+     "name": "Concorde International Group Ltd - Class A Ordinary Shares",
+     "exch": "NASDAQ",
+     "scr": 23.66666,
+     "prevDate": "2026-12-03",
+     "prevClose": 0.36,
+     "close": 0.4452,
+     "pct": 23.67,
+     "split": 0.0
+    },
+    {
+     "sym": "IZM",
+     "name": "ICZOOM Group Inc. - Class A Ordinary Shares",
+     "exch": "NASDAQ",
+     "scr": 23.186522,
+     "prevDate": "2026-12-03",
+     "prevClose": 0.463,
+     "close": 0.5706,
+     "pct": 23.24,
+     "split": 0.0
+    },
+    {
+     "sym": "OPTH",
+     "name": "Optimi Health Corp. - Common Shares",
+     "exch": "NASDAQ",
+     "scr": 23.076933,
+     "prevDate": "2026-12-03",
+     "prevClose": 2.34,
+     "close": 2.88,
+     "pct": 23.08,
+     "split": 0.0
+    },
+    {
+     "sym": "CTY",
+     "name": "City Therapeutics, Inc. - Common Stock",
+     "exch": "NASDAQ",
+     "scr": 23.03579,
+     "prevDate": "2026-12-03",
+     "prevClose": 24.31,
+     "close": 29.91,
+     "pct": 23.04,
+     "split": 0.0
+    },
+    {
+     "sym": "BYND",
+     "name": "Beyond Meat, Inc. - Common stock",
+     "exch": "NASDAQ",
+     "scr": 22.30769,
+     "prevDate": "2026-12-03",
+     "prevClose": 6.5,
+     "close": 7.95,
+     "pct": 22.31,
+     "split": 0.0
+    },
+    {
+     "sym": "SWRD",
+     "name": "Stewards Inc - Common Stock",
+     "exch": "NASDAQ",
+     "scr": 21.4876,
+     "prevDate": "2026-12-03",
+     "prevClose": 1.21,
+     "close": 1.47,
+     "pct": 21.49,
+     "split": 0.0
+    }
+   ],
+   "candidatesReviewed": "Top30 mostly micro-caps with separate catalysts (e.g. POLA defense partnership); cybersecurity names (S rank 33) outside top30; no group with 2+ top30 stocks and 2+ outlets on a common in-window catalyst."
+  }
+ },
+ "candidates": {
+  "KR": [
+   {
+    "theme": "양자내성암호 전환 권고",
+    "confirmedStocks": [
+     "라닉스(1)",
+     "한국정보인증(4)",
+     "엑스게이트(10)",
+     "한컴위드(11)",
+     "아이티센피엔에스(15)",
+     "코위버(17)"
+    ],
+    "stockCount": 6,
+    "outletCount": 5,
+    "selected": true
+   },
+   {
+    "theme": "초전도체",
+    "stocks": [
+     "신성델타테크(3)",
+     "파워로직스(5)"
+    ],
+    "outletCount": 1,
+    "selected": false,
+    "reason": "기사가 구체적 사건 없이 테마성 매수로만 설명"
+   }
+  ]
+ },
+ "articles": [
+  {
+   "url": "https://www.hankyung.com/article/2026120490306",
+   "outlet": "한국경제",
+   "published": "2026-12-04T09:18+09:00",
+   "evidence": "NSA 등 2일 PQC 전환 권고, 빅테크 8곳 지지; 엑스게이트·라닉스·퀀텀레일 등 상한가; 당국은 당장 광범위한 위협 아님; 교체 투자 향후 수년 기대"
+  },
+  {
+   "url": "https://www.newspim.com/news/view/20261204000239",
+   "outlet": "뉴스핌",
+   "published": "2026-12-04T09:37+09:00",
+   "evidence": "빅테크 공동성명·NSA 경고 후 라닉스·엑스게이트 상한가"
+  },
+  {
+   "url": "https://www.news2day.co.kr/article/20261204500079",
+   "outlet": "뉴스투데이",
+   "published": "2026-12-04T10:02+09:00",
+   "evidence": "NSA·CISA·ONCD 권고가 직접 재료; 라닉스 자체 PQC 칩·협력체계; 아이티센피엔에스 AI보안·PQC 사업 재편; 엑스게이트·코위버·한컴위드 등"
+  },
+  {
+   "url": "https://www.widedaily.com/news/articleView.html?idxno=305666",
+   "outlet": "와이드경제",
+   "published": "2026-12-04T11:08+09:00",
+   "evidence": "NSA·CISA PQC 전환 촉구, 빅테크 지지; 라닉스·엑스게이트·코위버·아이티센피엔에스·한컴위드·한국정보인증 등"
+  },
+  {
+   "url": "https://www.etoday.co.kr/news/view/2657133",
+   "outlet": "이투데이",
+   "published": "2026-12-04T16:22+09:00",
+   "evidence": "라닉스 NSA PQC 권고로 상한가; 한국정보인증(전자서명·인증서·디지털 신원확인) 차세대 인증·암호 전환 수요 기대 29.94% 마감"
+  }
+ ],
+ "final": {
+  "KR": {
+   "theme": "양자내성암호 전환 권고",
+   "themeEn": "Post-quantum encryption push",
+   "stocks": [
+    "라닉스",
+    "한국정보인증",
+    "아이티센피엔에스"
+   ]
+  },
+  "US": {
+   "status": "조건을 충족한 상승 테마 없음"
+  }
+ },
+ "messages": {
+  "theme": {
+   "parent": "📈 **Daily Theme Brief** | 2026-12-05 (토)\n_최근 24시간 마감 정규장·뉴스 · 12/04 07:00 ~ 12/05 07:00 KST_\n\n🇰🇷 **한국** · **양자내성암호 전환 권고** 📈 상승\n_대상 정규장: 2026-12-04 (현지 거래일)_\n• 미국 NSA 등 안보 당국이 국가안보시스템의 양자내성암호(PQC) 전환을 서두르라고 권고했다.\n• 빅테크 8곳도 지지하면서 보안 인프라 교체 수요 기대에 국내 양자보안주가 올랐다.\n\n🇺🇸 **미국**\n_대상 정규장: 2026-12-04 (현지 거래일)_\n• 조건을 충족한 상승 테마 없음\n\n🧵 자세한 내용은 스레드에서 확인",
+   "replies": {
+    "KR": "🇰🇷 **한국 · 양자내성암호 전환 권고** 📈 상승\n_대상 정규장: 2026-12-04 (현지 거래일)_\n\n**테마 한눈에**\n• 양자내성암호(PQC)는 양자컴퓨터로도 풀기 어렵게 설계한 차세대 암호로, 정부·금융·통신망 보안에 쓰인다.\n\n**관련 종목**\n• 라닉스 — 자체 PQC 보안 칩을 보유하고 국내 보안·통신 기업과 협력해 적용 범위를 넓히고 있다.\n• 한국정보인증 — 전자서명·인증서·디지털 신원확인 사업이 차세대 인증·암호 체계 전환과 맞닿아 있다.\n• 아이티센피엔에스 — 올해 AI 보안과 PQC 중심으로 사업 구조를 재편하고 있다.\n\n**함께 볼 점**\n• 미국 당국은 당장 광범위한 보안 위협이 발생한 것은 아니라고 설명했다.\n• 보안 인프라 교체 투자는 향후 수년에 걸쳐 이어질 것이란 기대에 기반한다."
+   }
+  },
+  "english": {
+   "parent": "📚 **Daily Theme English Brief** | 2026-12-05 (토)\n_최근 24시간 마감 정규장·뉴스 · 12/04 07:00 ~ 12/05 07:00 KST_\n\n🇰🇷 **Korea · Post-quantum encryption push / 한국 · 양자내성암호 전환 권고** 📈 Up / 상승\n_대상 정규장: 2026-12-04 (현지 거래일)_\n• The US NSA and other security agencies urged national security systems to speed up their shift to post-quantum cryptography (PQC).\n  _미국 NSA 등 안보 당국이 국가안보시스템의 양자내성암호(PQC) 전환을 서두르라고 권고했다._\n• With eight Big Tech firms backing the call, Korean quantum security stocks rose on hopes of demand to replace security infrastructure.\n  _빅테크 8곳도 지지하면서 보안 인프라 교체 수요 기대에 국내 양자보안주가 올랐다._\n\n🇺🇸 **US / 미국**\n_대상 정규장: 2026-12-04 (현지 거래일)_\n• No rising theme met the criteria / 조건을 충족한 상승 테마 없음\n\n🧵 Theme details in threads / 자세한 내용은 스레드에서 확인",
+   "replies": {
+    "KR": "🇰🇷 **Korea · Post-quantum encryption push / 한국 · 양자내성암호 전환 권고** 📈 Up / 상승\n_대상 정규장: 2026-12-04 (현지 거래일)_\n\n**Theme at a glance / 테마 한눈에**\n• Post-quantum cryptography (PQC) is next-generation encryption built to resist even quantum computers, used to secure government, finance and telecom networks.\n  _양자내성암호(PQC)는 양자컴퓨터로도 풀기 어렵게 설계한 차세대 암호로, 정부·금융·통신망 보안에 쓰인다._\n\n**Related stocks / 관련 종목**\n• Ranix — Owns its own PQC security chip and is widening its use through partnerships with Korean security and telecom firms.\n  _라닉스 — 자체 PQC 보안 칩을 보유하고 국내 보안·통신 기업과 협력해 적용 범위를 넓히고 있다._\n• Korea Information Certificate Authority — Its e-signature, certificate and digital ID business ties into the shift to next-generation authentication and encryption.\n  _한국정보인증 — 전자서명·인증서·디지털 신원확인 사업이 차세대 인증·암호 체계 전환과 맞닿아 있다._\n• ITCEN PNS — Is reshaping its business structure this year around AI security and PQC.\n  _아이티센피엔에스 — 올해 AI 보안과 PQC 중심으로 사업 구조를 재편하고 있다._\n\n**Points to watch / 함께 볼 점**\n• US authorities said no widespread security threat has emerged for now.\n  _미국 당국은 당장 광범위한 보안 위협이 발생한 것은 아니라고 설명했다._\n• The hopes rest on security infrastructure replacement spending playing out over the next several years.\n  _보안 인프라 교체 투자는 향후 수년에 걸쳐 이어질 것이란 기대에 기반한다._\n\n📝 `built to resist` ~에 견디도록 설계된 · `reshaping its business structure` 사업 구조를 재편하는 (reshape) · `playing out over` ~에 걸쳐 전개되는 (play out)"
+   }
+  }
+ },
+ "expressions": [
+  "built to resist",
+  "reshaping its business structure",
+  "playing out over"
+ ],
+ "verified": true,
+ "posted": {
+  "theme": {
+   "parent": "1796422696.985089",
+   "replies": {
+    "KR": "1796422703.003049"
+   }
+  },
+  "english": {
+   "parent": "1796422706.398839",
+   "replies": {
+    "KR": "1796422715.417599"
+   }
+  }
+ }
+}
