@@ -1,0 +1,1991 @@
+{
+ "briefDate": "2026-12-08",
+ "runStartKst": "2026-12-08 07:08 KST",
+ "collectionWindow": {
+  "start": "2026-12-07T07:00:00+09:00",
+  "end": "2026-12-08T07:00:00+09:00",
+  "rule": "start inclusive, end exclusive"
+ },
+ "markets": {
+  "KR": {
+   "traded": true,
+   "tradingDate": "2026-12-07",
+   "sessionCloseKst": "2026-12-07T15:30:00+09:00",
+   "priceSource": {
+    "list": "https://stock.naver.com/api/stockSecurity/individual-stocks/v3/domestic?listingType=marketCapDesc&exchangeType=krx&index={0..27}&size=100",
+    "listTotalCount": 2774,
+    "listUnique": 2774,
+    "pages": 28,
+    "daily": "https://stock.naver.com/api/stockSecurity/items/v2/domestic/{code}/daily-prices?size=5",
+    "field": "regularMarketClosingPrice",
+    "compare": "2026-12-07 vs 2026-12-04 (직전 거래일)",
+    "fetchErrors": 0
+   },
+   "universe": 2599,
+   "exclusions": {
+    "spac_count": 68,
+    "spac_method": "종목명 '스팩'(제N호스팩 명명) — 상위 30 경계 내 해당 종목: IBKS제24호스팩(469480, 하락 계산값 -8.46%) 제외",
+    "preferred": [
+     [
+      "005935",
+      "삼성전자우"
+     ],
+     [
+      "005387",
+      "현대차2우B"
+     ],
+     [
+      "005385",
+      "현대차우"
+     ],
+     [
+      "000815",
+      "삼성화재우"
+     ],
+     [
+      "00680K",
+      "미래에셋증권2우B"
+     ],
+     [
+      "009155",
+      "삼성전기우"
+     ],
+     [
+      "066575",
+      "LG전자우"
+     ],
+     [
+      "000155",
+      "두산우"
+     ],
+     [
+      "051915",
+      "LG화학우"
+     ],
+     [
+      "071055",
+      "한국금융지주우"
+     ],
+     [
+      "003545",
+      "대신증권우"
+     ],
+     [
+      "090435",
+      "아모레퍼시픽우"
+     ],
+     [
+      "00088K",
+      "한화3우B"
+     ],
+     [
+      "005945",
+      "NH투자증권우"
+     ],
+     [
+      "005389",
+      "현대차3우B"
+     ],
+     [
+      "006405",
+      "삼성SDI우"
+     ],
+     [
+      "02826K",
+      "삼성물산우B"
+     ],
+     [
+      "010955",
+      "S-Oil우"
+     ],
+     [
+      "03473K",
+      "SK우"
+     ],
+     [
+      "051905",
+      "LG생활건강우"
+     ],
+     [
+      "003555",
+      "LG우"
+     ],
+     [
+      "003547",
+      "대신증권2우B"
+     ],
+     [
+      "00279K",
+      "아모레퍼시픽홀딩스3우C"
+     ],
+     [
+      "000157",
+      "두산2우B"
+     ],
+     [
+      "001045",
+      "CJ우"
+     ],
+     [
+      "097955",
+      "CJ제일제당 우"
+     ],
+     [
+      "006805",
+      "미래에셋증권우"
+     ],
+     [
+      "011785",
+      "금호석유화학우"
+     ],
+     [
+      "078935",
+      "GS우"
+     ],
+     [
+      "001275",
+      "부국증권우"
+     ],
+     [
+      "000105",
+      "유한양행우"
+     ],
+     [
+      "002795",
+      "아모레퍼시픽홀딩스우"
+     ],
+     [
+      "096775",
+      "SK이노베이션우"
+     ],
+     [
+      "0220WL",
+      "한화머시너리앤서비스홀딩스3우B"
+     ],
+     [
+      "33626K",
+      "두산퓨얼셀1우"
+     ],
+     [
+      "120115",
+      "코오롱인더우"
+     ],
+     [
+      "001465",
+      "BYC우"
+     ],
+     [
+      "005305",
+      "롯데칠성우"
+     ],
+     [
+      "003475",
+      "유안타증권우"
+     ],
+     [
+      "003465",
+      "유화증권우"
+     ],
+     [
+      "003925",
+      "남양유업우"
+     ],
+     [
+      "006125",
+      "SK디스커버리우"
+     ],
+     [
+      "28513K",
+      "SK케미칼우"
+     ],
+     [
+      "000725",
+      "현대건설우"
+     ],
+     [
+      "18064K",
+      "한진칼우"
+     ],
+     [
+      "007815",
+      "코리아써우"
+     ],
+     [
+      "35320K",
+      "대덕전자1우"
+     ],
+     [
+      "37550K",
+      "DL이앤씨우"
+     ],
+     [
+      "000215",
+      "DL우"
+     ],
+     [
+      "009835",
+      "한화솔루션우"
+     ],
+     [
+      "004365",
+      "세방우"
+     ],
+     [
+      "006345",
+      "대원전선우"
+     ],
+     [
+      "003495",
+      "대한항공우"
+     ],
+     [
+      "003535",
+      "한화투자증권우"
+     ],
+     [
+      "019175",
+      "신풍제약우"
+     ],
+     [
+      "002355",
+      "넥센타이어1우B"
+     ],
+     [
+      "33637K",
+      "솔루스첨단소재1우"
+     ],
+     [
+      "008775",
+      "호텔신라우"
+     ],
+     [
+      "33626L",
+      "두산퓨얼셀2우B"
+     ],
+     [
+      "00499K",
+      "롯데지주우"
+     ],
+     [
+      "001685",
+      "대상우"
+     ],
+     [
+      "005725",
+      "넥센우"
+     ],
+     [
+      "108675",
+      "LX하우시스우"
+     ],
+     [
+      "004105",
+      "태양금속우"
+     ],
+     [
+      "001795",
+      "대한제당우"
+     ],
+     [
+      "000087",
+      "하이트진로2우B"
+     ],
+     [
+      "005257",
+      "녹십자홀딩스2우"
+     ],
+     [
+      "084695",
+      "대상홀딩스우"
+     ],
+     [
+      "00806K",
+      "대덕1우"
+     ],
+     [
+      "002025",
+      "코오롱우"
+     ],
+     [
+      "145995",
+      "삼양사우"
+     ],
+     [
+      "00781K",
+      "코리아써키트2우B"
+     ],
+     [
+      "45226K",
+      "한화갤러리아우"
+     ],
+     [
+      "38380K",
+      "LX홀딩스1우"
+     ],
+     [
+      "019685",
+      "대교우B"
+     ],
+     [
+      "001067",
+      "JW중외제약2우B"
+     ],
+     [
+      "004255",
+      "NPC우"
+     ],
+     [
+      "001755",
+      "한양증권우"
+     ],
+     [
+      "003075",
+      "코오롱글로벌우"
+     ],
+     [
+      "03481K",
+      "해성산업1우"
+     ],
+     [
+      "004835",
+      "덕성우"
+     ],
+     [
+      "000225",
+      "유유제약1우"
+     ],
+     [
+      "001515",
+      "SK증권우"
+     ],
+     [
+      "001065",
+      "JW중외제약우"
+     ],
+     [
+      "33637L",
+      "솔루스첨단소재2우B"
+     ],
+     [
+      "000325",
+      "노루홀딩스우"
+     ],
+     [
+      "004985",
+      "성신양회우"
+     ],
+     [
+      "012205",
+      "계양전기우"
+     ],
+     [
+      "090355",
+      "노루페인트우"
+     ],
+     [
+      "26490K",
+      "크라운제과우"
+     ],
+     [
+      "002995",
+      "금호건설우"
+     ],
+     [
+      "000545",
+      "흥국화재우"
+     ],
+     [
+      "000145",
+      "하이트진로홀딩스우"
+     ],
+     [
+      "009415",
+      "태영건설우"
+     ],
+     [
+      "005965",
+      "동부건설우"
+     ],
+     [
+      "014825",
+      "동원시스템즈우"
+     ],
+     [
+      "36328K",
+      "티와이홀딩스우"
+     ],
+     [
+      "007575",
+      "일양약품우"
+     ],
+     [
+      "014285",
+      "금강공업우"
+     ],
+     [
+      "005745",
+      "크라운해태홀딩스우"
+     ],
+     [
+      "000227",
+      "유유제약2우B"
+     ],
+     [
+      "014915",
+      "성문전자우"
+     ],
+     [
+      "008355",
+      "남선알미우"
+     ],
+     [
+      "004545",
+      "깨끗한나라우"
+     ],
+     [
+      "001525",
+      "동양우"
+     ],
+     [
+      "021045",
+      "대호특수강우"
+     ],
+     [
+      "001527",
+      "동양2우B"
+     ]
+    ],
+    "preferred_note": "이오플로우·성우·에코글로우는 이름이 '우'로 끝나는 보통주라 유지",
+    "liquidation": "상위 30 내 정리매매 종목 확인되지 않음(일반 가격제한폭 범위 내 등락). KRX 정리매매 공시 직접 대조는 하지 못함",
+    "haltedZeroVolume": 21,
+    "basePriceAdjusted": {
+     "317240": "주식병합(5:1) 변경상장 후 12/07 거래재개, basePrice 3985 기준",
+     "206560": "액면병합(2:1) 변경상장 후 12/07 거래재개, basePrice 1602 기준"
+    }
+   },
+   "top30": {
+    "up": [
+     {
+      "rank": 1,
+      "code": "170790",
+      "name": "파이오링크",
+      "market": "KOSDAQ",
+      "prevRegularClose": 12800.0,
+      "compareBase": 12800.0,
+      "regularClose": 16640.0,
+      "chgPct": 30.0,
+      "note": ""
+     },
+     {
+      "rank": 2,
+      "code": "263860",
+      "name": "지니언스",
+      "market": "KOSDAQ",
+      "prevRegularClose": 54400.0,
+      "compareBase": 54400.0,
+      "regularClose": 70700.0,
+      "chgPct": 29.96,
+      "note": ""
+     },
+     {
+      "rank": 3,
+      "code": "053300",
+      "name": "한국정보인증",
+      "market": "KOSDAQ",
+      "prevRegularClose": 8420.0,
+      "compareBase": 8420.0,
+      "regularClose": 10940.0,
+      "chgPct": 29.93,
+      "note": ""
+     },
+     {
+      "rank": 4,
+      "code": "067920",
+      "name": "이글루",
+      "market": "KOSDAQ",
+      "prevRegularClose": 7450.0,
+      "compareBase": 7450.0,
+      "regularClose": 9680.0,
+      "chgPct": 29.93,
+      "note": ""
+     },
+     {
+      "rank": 5,
+      "code": "158430",
+      "name": "아톤",
+      "market": "KOSDAQ",
+      "prevRegularClose": 7060.0,
+      "compareBase": 7060.0,
+      "regularClose": 9170.0,
+      "chgPct": 29.89,
+      "note": ""
+     },
+     {
+      "rank": 6,
+      "code": "304840",
+      "name": "타임X AI",
+      "market": "KOSDAQ",
+      "prevRegularClose": 1686.0,
+      "compareBase": 1686.0,
+      "regularClose": 2190.0,
+      "chgPct": 29.89,
+      "note": ""
+     },
+     {
+      "rank": 7,
+      "code": "465480",
+      "name": "인스피언",
+      "market": "KOSDAQ",
+      "prevRegularClose": 3715.0,
+      "compareBase": 3715.0,
+      "regularClose": 4825.0,
+      "chgPct": 29.88,
+      "note": ""
+     },
+     {
+      "rank": 8,
+      "code": "290270",
+      "name": "휴네시온",
+      "market": "KOSDAQ",
+      "prevRegularClose": 2560.0,
+      "compareBase": 2560.0,
+      "regularClose": 3325.0,
+      "chgPct": 29.88,
+      "note": ""
+     },
+     {
+      "rank": 9,
+      "code": "331740",
+      "name": "아우토크립트",
+      "market": "KOSDAQ",
+      "prevRegularClose": 5930.0,
+      "compareBase": 5930.0,
+      "regularClose": 7700.0,
+      "chgPct": 29.85,
+      "note": ""
+     },
+     {
+      "rank": 10,
+      "code": "206560",
+      "name": "덱스터",
+      "market": "KOSDAQ",
+      "prevRegularClose": 801.0,
+      "compareBase": 1602.0,
+      "regularClose": 2080.0,
+      "chgPct": 29.84,
+      "note": "액면병합(2:1) 변경상장 후 12/07 거래재개, basePrice 1602 기준"
+     },
+     {
+      "rank": 11,
+      "code": "136540",
+      "name": "윈스테크넷",
+      "market": "KOSDAQ",
+      "prevRegularClose": 13370.0,
+      "compareBase": 13370.0,
+      "regularClose": 17110.0,
+      "chgPct": 27.97,
+      "note": ""
+     },
+     {
+      "rank": 12,
+      "code": "041460",
+      "name": "한국전자인증",
+      "market": "KOSDAQ",
+      "prevRegularClose": 3700.0,
+      "compareBase": 3700.0,
+      "regularClose": 4735.0,
+      "chgPct": 27.97,
+      "note": ""
+     },
+     {
+      "rank": 13,
+      "code": "054920",
+      "name": "한컴위드",
+      "market": "KOSDAQ",
+      "prevRegularClose": 5900.0,
+      "compareBase": 5900.0,
+      "regularClose": 7330.0,
+      "chgPct": 24.24,
+      "note": ""
+     },
+     {
+      "rank": 14,
+      "code": "443670",
+      "name": "에스피소프트",
+      "market": "KOSDAQ",
+      "prevRegularClose": 6210.0,
+      "compareBase": 6210.0,
+      "regularClose": 7680.0,
+      "chgPct": 23.67,
+      "note": ""
+     },
+     {
+      "rank": 15,
+      "code": "356890",
+      "name": "싸이버원",
+      "market": "KOSDAQ",
+      "prevRegularClose": 2640.0,
+      "compareBase": 2640.0,
+      "regularClose": 3220.0,
+      "chgPct": 21.97,
+      "note": ""
+     },
+     {
+      "rank": 16,
+      "code": "131090",
+      "name": "시큐브",
+      "market": "KOSDAQ",
+      "prevRegularClose": 4095.0,
+      "compareBase": 4095.0,
+      "regularClose": 4900.0,
+      "chgPct": 19.66,
+      "note": ""
+     },
+     {
+      "rank": 17,
+      "code": "042510",
+      "name": "라온시큐어",
+      "market": "KOSDAQ",
+      "prevRegularClose": 20900.0,
+      "compareBase": 20900.0,
+      "regularClose": 24950.0,
+      "chgPct": 19.38,
+      "note": ""
+     },
+     {
+      "rank": 18,
+      "code": "041020",
+      "name": "폴라리스오피스",
+      "market": "KOSDAQ",
+      "prevRegularClose": 2720.0,
+      "compareBase": 2720.0,
+      "regularClose": 3245.0,
+      "chgPct": 19.3,
+      "note": ""
+     },
+     {
+      "rank": 19,
+      "code": "179530",
+      "name": "애드바이오텍",
+      "market": "KOSDAQ",
+      "prevRegularClose": 743.0,
+      "compareBase": 743.0,
+      "regularClose": 886.0,
+      "chgPct": 19.25,
+      "note": ""
+     },
+     {
+      "rank": 20,
+      "code": "115500",
+      "name": "케이씨에스",
+      "market": "KOSDAQ",
+      "prevRegularClose": 13820.0,
+      "compareBase": 13820.0,
+      "regularClose": 16460.0,
+      "chgPct": 19.1,
+      "note": ""
+     },
+     {
+      "rank": 21,
+      "code": "025770",
+      "name": "한국정보통신",
+      "market": "KOSDAQ",
+      "prevRegularClose": 8060.0,
+      "compareBase": 8060.0,
+      "regularClose": 9590.0,
+      "chgPct": 18.98,
+      "note": ""
+     },
+     {
+      "rank": 22,
+      "code": "456010",
+      "name": "아이씨티케이",
+      "market": "KOSDAQ",
+      "prevRegularClose": 33700.0,
+      "compareBase": 33700.0,
+      "regularClose": 39500.0,
+      "chgPct": 17.21,
+      "note": ""
+     },
+     {
+      "rank": 23,
+      "code": "192250",
+      "name": "케이사인",
+      "market": "KOSDAQ",
+      "prevRegularClose": 11330.0,
+      "compareBase": 11330.0,
+      "regularClose": 13250.0,
+      "chgPct": 16.95,
+      "note": ""
+     },
+     {
+      "rank": 24,
+      "code": "131370",
+      "name": "알서포트",
+      "market": "KOSDAQ",
+      "prevRegularClose": 1314.0,
+      "compareBase": 1314.0,
+      "regularClose": 1536.0,
+      "chgPct": 16.89,
+      "note": ""
+     },
+     {
+      "rank": 25,
+      "code": "000210",
+      "name": "DL",
+      "market": "KOSPI",
+      "prevRegularClose": 39800.0,
+      "compareBase": 39800.0,
+      "regularClose": 46500.0,
+      "chgPct": 16.83,
+      "note": ""
+     },
+     {
+      "rank": 26,
+      "code": "338840",
+      "name": "와이바이오로직스",
+      "market": "KOSDAQ",
+      "prevRegularClose": 9660.0,
+      "compareBase": 9660.0,
+      "regularClose": 11200.0,
+      "chgPct": 15.94,
+      "note": ""
+     },
+     {
+      "rank": 27,
+      "code": "049480",
+      "name": "오픈베이스",
+      "market": "KOSDAQ",
+      "prevRegularClose": 2235.0,
+      "compareBase": 2235.0,
+      "regularClose": 2590.0,
+      "chgPct": 15.88,
+      "note": ""
+     },
+     {
+      "rank": 28,
+      "code": "053800",
+      "name": "안랩",
+      "market": "KOSDAQ",
+      "prevRegularClose": 166400.0,
+      "compareBase": 166400.0,
+      "regularClose": 192700.0,
+      "chgPct": 15.81,
+      "note": ""
+     },
+     {
+      "rank": 29,
+      "code": "030210",
+      "name": "다올투자증권",
+      "market": "KOSPI",
+      "prevRegularClose": 3765.0,
+      "compareBase": 3765.0,
+      "regularClose": 4335.0,
+      "chgPct": 15.14,
+      "note": ""
+     },
+     {
+      "rank": 30,
+      "code": "383930",
+      "name": "디티앤씨알오",
+      "market": "KOSDAQ",
+      "prevRegularClose": 1585.0,
+      "compareBase": 1585.0,
+      "regularClose": 1823.0,
+      "chgPct": 15.02,
+      "note": ""
+     }
+    ],
+    "down": [
+     {
+      "rank": 1,
+      "code": "373200",
+      "name": "엑스플러스",
+      "market": "KOSDAQ",
+      "prevRegularClose": 1611.0,
+      "compareBase": 1611.0,
+      "regularClose": 1200.0,
+      "chgPct": -25.51,
+      "note": ""
+     },
+     {
+      "rank": 2,
+      "code": "408900",
+      "name": "스튜디오미르",
+      "market": "KOSDAQ",
+      "prevRegularClose": 1031.0,
+      "compareBase": 1031.0,
+      "regularClose": 844.0,
+      "chgPct": -18.14,
+      "note": ""
+     },
+     {
+      "rank": 3,
+      "code": "271160",
+      "name": "하나에어로",
+      "market": "KOSDAQ",
+      "prevRegularClose": 8390.0,
+      "compareBase": 8390.0,
+      "regularClose": 6950.0,
+      "chgPct": -17.16,
+      "note": ""
+     },
+     {
+      "rank": 4,
+      "code": "354200",
+      "name": "엔젠바이오",
+      "market": "KOSDAQ",
+      "prevRegularClose": 890.0,
+      "compareBase": 890.0,
+      "regularClose": 757.0,
+      "chgPct": -14.94,
+      "note": ""
+     },
+     {
+      "rank": 5,
+      "code": "060900",
+      "name": "에이전트AI",
+      "market": "KOSDAQ",
+      "prevRegularClose": 3420.0,
+      "compareBase": 3420.0,
+      "regularClose": 2950.0,
+      "chgPct": -13.74,
+      "note": ""
+     },
+     {
+      "rank": 6,
+      "code": "402490",
+      "name": "그린리소스",
+      "market": "KOSDAQ",
+      "prevRegularClose": 6120.0,
+      "compareBase": 6120.0,
+      "regularClose": 5300.0,
+      "chgPct": -13.4,
+      "note": ""
+     },
+     {
+      "rank": 7,
+      "code": "047310",
+      "name": "파워로직스",
+      "market": "KOSDAQ",
+      "prevRegularClose": 3690.0,
+      "compareBase": 3690.0,
+      "regularClose": 3260.0,
+      "chgPct": -11.65,
+      "note": ""
+     },
+     {
+      "rank": 8,
+      "code": "317240",
+      "name": "TS트릴리온",
+      "market": "KOSDAQ",
+      "prevRegularClose": 797.0,
+      "compareBase": 3985.0,
+      "regularClose": 3525.0,
+      "chgPct": -11.54,
+      "note": "주식병합(5:1) 변경상장 후 12/07 거래재개, basePrice 3985 기준"
+     },
+     {
+      "rank": 9,
+      "code": "092870",
+      "name": "엑시콘",
+      "market": "KOSDAQ",
+      "prevRegularClose": 64000.0,
+      "compareBase": 64000.0,
+      "regularClose": 56900.0,
+      "chgPct": -11.09,
+      "note": ""
+     },
+     {
+      "rank": 10,
+      "code": "273060",
+      "name": "와이즈버즈",
+      "market": "KOSDAQ",
+      "prevRegularClose": 5480.0,
+      "compareBase": 5480.0,
+      "regularClose": 4875.0,
+      "chgPct": -11.04,
+      "note": ""
+     },
+     {
+      "rank": 11,
+      "code": "054220",
+      "name": "비츠로시스",
+      "market": "KOSDAQ",
+      "prevRegularClose": 955.0,
+      "compareBase": 955.0,
+      "regularClose": 851.0,
+      "chgPct": -10.89,
+      "note": ""
+     },
+     {
+      "rank": 12,
+      "code": "089970",
+      "name": "브이엠",
+      "market": "KOSDAQ",
+      "prevRegularClose": 41100.0,
+      "compareBase": 41100.0,
+      "regularClose": 36750.0,
+      "chgPct": -10.58,
+      "note": ""
+     },
+     {
+      "rank": 13,
+      "code": "043590",
+      "name": "웰킵스하이텍",
+      "market": "KOSDAQ",
+      "prevRegularClose": 1798.0,
+      "compareBase": 1798.0,
+      "regularClose": 1620.0,
+      "chgPct": -9.9,
+      "note": ""
+     },
+     {
+      "rank": 14,
+      "code": "085620",
+      "name": "미래에셋생명",
+      "market": "KOSPI",
+      "prevRegularClose": 23800.0,
+      "compareBase": 23800.0,
+      "regularClose": 21600.0,
+      "chgPct": -9.24,
+      "note": ""
+     },
+     {
+      "rank": 15,
+      "code": "250060",
+      "name": "모비스",
+      "market": "KOSDAQ",
+      "prevRegularClose": 3375.0,
+      "compareBase": 3375.0,
+      "regularClose": 3065.0,
+      "chgPct": -9.19,
+      "note": ""
+     },
+     {
+      "rank": 16,
+      "code": "104200",
+      "name": "NHN벅스",
+      "market": "KOSDAQ",
+      "prevRegularClose": 2130.0,
+      "compareBase": 2130.0,
+      "regularClose": 1936.0,
+      "chgPct": -9.11,
+      "note": ""
+     },
+     {
+      "rank": 17,
+      "code": "0175C0",
+      "name": "유캐스트",
+      "market": "KOSDAQ",
+      "prevRegularClose": 11100.0,
+      "compareBase": 11100.0,
+      "regularClose": 10120.0,
+      "chgPct": -8.83,
+      "note": ""
+     },
+     {
+      "rank": 18,
+      "code": "347850",
+      "name": "디앤디파마텍",
+      "market": "KOSDAQ",
+      "prevRegularClose": 42150.0,
+      "compareBase": 42150.0,
+      "regularClose": 38450.0,
+      "chgPct": -8.78,
+      "note": ""
+     },
+     {
+      "rank": 19,
+      "code": "493410",
+      "name": "넥스아이",
+      "market": "KOSDAQ",
+      "prevRegularClose": 3905.0,
+      "compareBase": 3905.0,
+      "regularClose": 3570.0,
+      "chgPct": -8.58,
+      "note": ""
+     },
+     {
+      "rank": 20,
+      "code": "498150",
+      "name": "엠비디",
+      "market": "KOSDAQ",
+      "prevRegularClose": 3300.0,
+      "compareBase": 3300.0,
+      "regularClose": 3020.0,
+      "chgPct": -8.48,
+      "note": ""
+     },
+     {
+      "rank": 21,
+      "code": "403490",
+      "name": "우듬지팜",
+      "market": "KOSDAQ",
+      "prevRegularClose": 2235.0,
+      "compareBase": 2235.0,
+      "regularClose": 2050.0,
+      "chgPct": -8.28,
+      "note": ""
+     },
+     {
+      "rank": 22,
+      "code": "417030",
+      "name": "니어스랩",
+      "market": "KOSDAQ",
+      "prevRegularClose": 9400.0,
+      "compareBase": 9400.0,
+      "regularClose": 8630.0,
+      "chgPct": -8.19,
+      "note": ""
+     },
+     {
+      "rank": 23,
+      "code": "091440",
+      "name": "한울소재과학",
+      "market": "KOSDAQ",
+      "prevRegularClose": 1276.0,
+      "compareBase": 1276.0,
+      "regularClose": 1173.0,
+      "chgPct": -8.07,
+      "note": ""
+     },
+     {
+      "rank": 24,
+      "code": "298000",
+      "name": "효성화학",
+      "market": "KOSPI",
+      "prevRegularClose": 35750.0,
+      "compareBase": 35750.0,
+      "regularClose": 32900.0,
+      "chgPct": -7.97,
+      "note": ""
+     },
+     {
+      "rank": 25,
+      "code": "011330",
+      "name": "유니켐",
+      "market": "KOSPI",
+      "prevRegularClose": 5920.0,
+      "compareBase": 5920.0,
+      "regularClose": 5450.0,
+      "chgPct": -7.94,
+      "note": ""
+     },
+     {
+      "rank": 26,
+      "code": "122640",
+      "name": "예스티",
+      "market": "KOSDAQ",
+      "prevRegularClose": 26800.0,
+      "compareBase": 26800.0,
+      "regularClose": 24700.0,
+      "chgPct": -7.84,
+      "note": ""
+     },
+     {
+      "rank": 27,
+      "code": "010060",
+      "name": "OCI홀딩스",
+      "market": "KOSPI",
+      "prevRegularClose": 195300.0,
+      "compareBase": 195300.0,
+      "regularClose": 180100.0,
+      "chgPct": -7.78,
+      "note": ""
+     },
+     {
+      "rank": 28,
+      "code": "0039P0",
+      "name": "매드업",
+      "market": "KOSDAQ",
+      "prevRegularClose": 9680.0,
+      "compareBase": 9680.0,
+      "regularClose": 8930.0,
+      "chgPct": -7.75,
+      "note": ""
+     },
+     {
+      "rank": 29,
+      "code": "323350",
+      "name": "다원넥스뷰",
+      "market": "KOSDAQ",
+      "prevRegularClose": 14960.0,
+      "compareBase": 14960.0,
+      "regularClose": 13800.0,
+      "chgPct": -7.75,
+      "note": ""
+     },
+     {
+      "rank": 30,
+      "code": "170920",
+      "name": "엘티씨",
+      "market": "KOSDAQ",
+      "prevRegularClose": 39400.0,
+      "compareBase": 39400.0,
+      "regularClose": 36350.0,
+      "chgPct": -7.74,
+      "note": ""
+     }
+    ]
+   }
+  },
+  "US": {
+   "traded": true,
+   "tradingDate": "2026-12-07",
+   "sessionCloseLocal": "2026-12-07T16:00:00-05:00",
+   "sessionCloseKst": "2026-12-08T06:00:00+09:00",
+   "priceSource": {
+    "screener": "yfinance.screen EquityQuery exchange in [NMS,NYQ,NGM,NCM], intradaymarketcap>=2e8, intradayprice>=3, sort percentchange desc/asc, 750 rows each (offset 0-500)",
+    "verify": "yfinance daily close 2026-12-07 vs 2026-12-04 (auto_adjust=False)",
+    "candidatesVerified": "screener top 220 each direction; 30th-ranked stock at screener index ~41",
+    "nasdaqTrader": "nasdaqlisted.txt / otherlisted.txt (2026-12-07)",
+    "note": "스크리너 조건(현재가 3달러·현재 시총 2억 달러)으로 인해 직전 종가 5달러 이상이었으나 당일 40% 넘게 하락한 종목은 후보에서 빠졌을 수 있음"
+   },
+   "floors": "prevClose>=5 and prevClose*sharesOutstanding>=3e8",
+   "exclusionLog": {
+    "floorBelow": 87,
+    "nonCommon": [
+     [
+      "BHFAP",
+      "Brighthouse Financial, Inc. - Depositary Shares 6.6% Non-Cumulative Preferred Stock, Series A"
+     ],
+     [
+      "KNOP",
+      "KNOT Offshore Partners LP Common Units representing Limited Partner Interests"
+     ],
+     [
+      "MNR",
+      "Mach Natural Resources LP Common Units representing Limited Partner Interests"
+     ],
+     [
+      "XIFR",
+      "XPLR Infrastructure, LP Common Units representing limited partner interests"
+     ],
+     [
+      "RFAIU",
+      "RF Acquisition Corp II - Unit"
+     ]
+    ],
+    "split": [
+     "SITM (3:1 split effective 2026-12-07)"
+    ],
+    "noData": [
+     "BNT",
+     "SLE",
+     "IPXG"
+    ],
+    "noNasdaqTraderMatch": [
+     [
+      "BFS-PD",
+      "Saul Centers, Inc."
+     ]
+    ],
+    "noShares": [],
+    "lpUnitsExcluded": "KNOP, MNR, XIFR (LP common units, 보통주 아님)"
+   },
+   "top30": {
+    "up": [
+     {
+      "symbol": "AGXI",
+      "name": "Ace Green Holdings, Inc.",
+      "exch": "NGM",
+      "prevClose": 21.2,
+      "close": 130.0,
+      "chgPct": 513.21,
+      "prevMcapM": 691,
+      "ntName": "Ace Green Holdings, Inc. - Common stock",
+      "rank": 1
+     },
+     {
+      "symbol": "MOD",
+      "name": "Modexus Solutions, Inc.",
+      "exch": "NYQ",
+      "prevClose": 142.59,
+      "close": 189.06,
+      "chgPct": 32.59,
+      "prevMcapM": 7585,
+      "ntName": "Modexus Solutions, Inc. Common Stock",
+      "rank": 2
+     },
+     {
+      "symbol": "KPLT",
+      "name": "Katapult Holdings, Inc.",
+      "exch": "NGM",
+      "prevClose": 8.41,
+      "close": 9.84,
+      "chgPct": 17.0,
+      "prevMcapM": 714,
+      "ntName": "Katapult Holdings, Inc. - Common Stock",
+      "rank": 3
+     },
+     {
+      "symbol": "BLSH",
+      "name": "Bullish",
+      "exch": "NYQ",
+      "prevClose": 17.5,
+      "close": 19.98,
+      "chgPct": 14.17,
+      "prevMcapM": 2654,
+      "ntName": "Bullish Ordinary Shares",
+      "rank": 4
+     },
+     {
+      "symbol": "CRTO",
+      "name": "Criteo S.A.",
+      "exch": "NMS",
+      "prevClose": 19.89,
+      "close": 22.36,
+      "chgPct": 12.42,
+      "prevMcapM": 979,
+      "ntName": "Criteo S.A. - Ordinary Shares",
+      "rank": 5
+     },
+     {
+      "symbol": "MMSI",
+      "name": "Merit Medical Systems, Inc.",
+      "exch": "NMS",
+      "prevClose": 82.78,
+      "close": 91.09,
+      "chgPct": 10.04,
+      "prevMcapM": 4960,
+      "ntName": "Merit Medical Systems, Inc. - Common Stock",
+      "rank": 6
+     },
+     {
+      "symbol": "AVZO",
+      "name": "Avenzo Therapeutics, Inc.",
+      "exch": "NCM",
+      "prevClose": 6.9,
+      "close": 7.55,
+      "chgPct": 9.42,
+      "prevMcapM": 719,
+      "ntName": "Avenzo Therapeutics, Inc. - Common Stock",
+      "rank": 7
+     },
+     {
+      "symbol": "QDEL",
+      "name": "QuidelOrtho Corporation",
+      "exch": "NMS",
+      "prevClose": 8.92,
+      "close": 9.75,
+      "chgPct": 9.3,
+      "prevMcapM": 612,
+      "ntName": "QuidelOrtho Corporation - Common Stock",
+      "rank": 8
+     },
+     {
+      "symbol": "FRHC",
+      "name": "Freedom Holdings Corp.",
+      "exch": "NCM",
+      "prevClose": 131.01,
+      "close": 143.02,
+      "chgPct": 9.17,
+      "prevMcapM": 8359,
+      "ntName": "Freedom Holding Corp. - Common Stock",
+      "rank": 9
+     },
+     {
+      "symbol": "IDT",
+      "name": "IDT Corporation",
+      "exch": "NYQ",
+      "prevClose": 73.53,
+      "close": 80.13,
+      "chgPct": 8.98,
+      "prevMcapM": 1712,
+      "ntName": "IDT Corporation Class B Common Stock",
+      "rank": 10
+     },
+     {
+      "symbol": "PD",
+      "name": "PagerDuty, Inc.",
+      "exch": "NYQ",
+      "prevClose": 15.54,
+      "close": 16.88,
+      "chgPct": 8.62,
+      "prevMcapM": 1213,
+      "ntName": "PagerDuty, Inc. Common Stock",
+      "rank": 11
+     },
+     {
+      "symbol": "WGS",
+      "name": "GeneDx Holdings Corp.",
+      "exch": "NMS",
+      "prevClose": 60.17,
+      "close": 64.98,
+      "chgPct": 7.99,
+      "prevMcapM": 1803,
+      "ntName": "GeneDx Holdings Corp. - Class A Common Stock",
+      "rank": 12
+     },
+     {
+      "symbol": "RBLX",
+      "name": "Roblox Corporation",
+      "exch": "NYQ",
+      "prevClose": 59.74,
+      "close": 64.5,
+      "chgPct": 7.97,
+      "prevMcapM": 40105,
+      "ntName": "Roblox Corporation Class A Common Stock",
+      "rank": 13
+     },
+     {
+      "symbol": "COIN",
+      "name": "Coinbase Global, Inc.",
+      "exch": "NMS",
+      "prevClose": 91.32,
+      "close": 98.55,
+      "chgPct": 7.92,
+      "prevMcapM": 20431,
+      "ntName": "Coinbase Global, Inc. - Class A Common Stock",
+      "rank": 14
+     },
+     {
+      "symbol": "MAT",
+      "name": "Mattel, Inc.",
+      "exch": "NMS",
+      "prevClose": 13.76,
+      "close": 14.78,
+      "chgPct": 7.41,
+      "prevMcapM": 3928,
+      "ntName": "Mattel, Inc. - Common Stock",
+      "rank": 15
+     },
+     {
+      "symbol": "SENS",
+      "name": "Senseonics Holdings, Inc.",
+      "exch": "NMS",
+      "prevClose": 8.85,
+      "close": 9.5,
+      "chgPct": 7.34,
+      "prevMcapM": 485,
+      "ntName": "Senseonics Holdings, Inc. - Common Stock",
+      "rank": 16
+     },
+     {
+      "symbol": "SM",
+      "name": "SM Energy Company",
+      "exch": "NYQ",
+      "prevClose": 29.6,
+      "close": 31.74,
+      "chgPct": 7.23,
+      "prevMcapM": 6957,
+      "ntName": "SM Energy Company Common Stock",
+      "rank": 17
+     },
+     {
+      "symbol": "EVMN",
+      "name": "Evommune, Inc. Common Stock",
+      "exch": "NYQ",
+      "prevClose": 8.48,
+      "close": 9.08,
+      "chgPct": 7.08,
+      "prevMcapM": 351,
+      "ntName": "Evommune, Inc. Common Stock",
+      "rank": 18
+     },
+     {
+      "symbol": "TRXB",
+      "name": "TRex Bio, Inc.",
+      "exch": "NMS",
+      "prevClose": 17.0,
+      "close": 18.2,
+      "chgPct": 7.06,
+      "prevMcapM": 489,
+      "ntName": "TRex Bio, Inc. - Common stock",
+      "rank": 19
+     },
+     {
+      "symbol": "BGIN",
+      "name": "Bgin Blockchain Limited",
+      "exch": "NGM",
+      "prevClose": 5.48,
+      "close": 5.86,
+      "chgPct": 6.93,
+      "prevMcapM": 496,
+      "ntName": "Bgin Blockchain Limited - Class A Ordinary Shares",
+      "rank": 20
+     },
+     {
+      "symbol": "AD",
+      "name": "Array Digital Infrastructure, Inc.",
+      "exch": "NYQ",
+      "prevClose": 31.95,
+      "close": 34.14,
+      "chgPct": 6.85,
+      "prevMcapM": 1708,
+      "ntName": "Array Digital Infrastructure, Inc. Common Shares",
+      "rank": 21
+     },
+     {
+      "symbol": "MFI",
+      "name": "mF International Limited",
+      "exch": "NCM",
+      "prevClose": 7.7,
+      "close": 8.22,
+      "chgPct": 6.75,
+      "prevMcapM": 378,
+      "ntName": "mF International Limited - Class A Ordinary Shares",
+      "rank": 22
+     },
+     {
+      "symbol": "CHTR",
+      "name": "Charter Communications, Inc.",
+      "exch": "NMS",
+      "prevClose": 150.29,
+      "close": 160.02,
+      "chgPct": 6.47,
+      "prevMcapM": 17201,
+      "ntName": "Charter Communications, Inc. - Class A Common Stock",
+      "rank": 23
+     },
+     {
+      "symbol": "IRTC",
+      "name": "iRhythm Holdings, Inc.",
+      "exch": "NMS",
+      "prevClose": 101.0,
+      "close": 107.53,
+      "chgPct": 6.47,
+      "prevMcapM": 3395,
+      "ntName": "iRhythm Holdings, Inc.  - Common Stock",
+      "rank": 24
+     },
+     {
+      "symbol": "TNDM",
+      "name": "Tandem Diabetes Care, Inc.",
+      "exch": "NGM",
+      "prevClose": 15.61,
+      "close": 16.6,
+      "chgPct": 6.34,
+      "prevMcapM": 1089,
+      "ntName": "Tandem Diabetes Care, Inc. - Common Stock",
+      "rank": 25
+     },
+     {
+      "symbol": "OOMA",
+      "name": "Ooma, Inc.",
+      "exch": "NYQ",
+      "prevClose": 19.67,
+      "close": 20.91,
+      "chgPct": 6.3,
+      "prevMcapM": 543,
+      "ntName": "Ooma, Inc. Common Stock",
+      "rank": 26
+     },
+     {
+      "symbol": "FOIL",
+      "name": "Londian Wason New Energy Tech Inc.",
+      "exch": "NYQ",
+      "prevClose": 12.61,
+      "close": 13.4,
+      "chgPct": 6.26,
+      "prevMcapM": 993,
+      "ntName": "Londian Wason New Energy Tech Inc. American Depositary Shares, each representing five Ordinary Shares",
+      "rank": 27
+     },
+     {
+      "symbol": "BHVN",
+      "name": "Biohaven Ltd.",
+      "exch": "NYQ",
+      "prevClose": 14.42,
+      "close": 15.32,
+      "chgPct": 6.24,
+      "prevMcapM": 2178,
+      "ntName": "Biohaven Ltd. Common Shares ",
+      "rank": 28
+     },
+     {
+      "symbol": "TCOM",
+      "name": "Trip.com Group Limited",
+      "exch": "NMS",
+      "prevClose": 39.76,
+      "close": 42.19,
+      "chgPct": 6.11,
+      "prevMcapM": 25037,
+      "ntName": "Trip.com Group Limited - American Depositary Shares",
+      "rank": 29
+     },
+     {
+      "symbol": "CRCT",
+      "name": "Cricut, Inc.",
+      "exch": "NMS",
+      "prevClose": 9.32,
+      "close": 9.88,
+      "chgPct": 6.01,
+      "prevMcapM": 515,
+      "ntName": "Cricut, Inc. - Class A common stock",
+      "rank": 30
+     }
+    ],
+    "down": [
+     {
+      "symbol": "BKV",
+      "name": "BKV Corporation",
+      "exch": "NYQ",
+      "prevClose": 17.81,
+      "close": 11.44,
+      "chgPct": -35.77,
+      "prevMcapM": 1923,
+      "ntName": "BKV Corporation Common Stock",
+      "rank": 1
+     },
+     {
+      "symbol": "TVGN",
+      "name": "Tevogen Inc.",
+      "exch": "NGM",
+      "prevClose": 9.0,
+      "close": 5.99,
+      "chgPct": -33.44,
+      "prevMcapM": 618,
+      "ntName": "Tevogen Inc. - Common Stock",
+      "rank": 2
+     },
+     {
+      "symbol": "BLSM",
+      "name": "BlossomHill Therapeutics, Inc.",
+      "exch": "NMS",
+      "prevClose": 14.38,
+      "close": 11.49,
+      "chgPct": -20.1,
+      "prevMcapM": 457,
+      "ntName": "BlossomHill Therapeutics, Inc. - Common Stock",
+      "rank": 3
+     },
+     {
+      "symbol": "BHF",
+      "name": "Brighthouse Financial, Inc.",
+      "exch": "NMS",
+      "prevClose": 43.78,
+      "close": 35.76,
+      "chgPct": -18.32,
+      "prevMcapM": 2518,
+      "ntName": "Brighthouse Financial, Inc. - Common Stock",
+      "rank": 4
+     },
+     {
+      "symbol": "ETON",
+      "name": "Eton Pharmaceuticals, Inc.",
+      "exch": "NGM",
+      "prevClose": 72.16,
+      "close": 61.54,
+      "chgPct": -14.72,
+      "prevMcapM": 2081,
+      "ntName": "Eton Pharmaceuticals, Inc. - Common Stock",
+      "rank": 5
+     },
+     {
+      "symbol": "SCTX",
+      "name": "Scribe Therapeutics Inc.",
+      "exch": "NGM",
+      "prevClose": 16.08,
+      "close": 13.74,
+      "chgPct": -14.55,
+      "prevMcapM": 305,
+      "ntName": "Scribe Therapeutics Inc. - Common Stock",
+      "rank": 6
+     },
+     {
+      "symbol": "AGMB",
+      "name": "AgomAb Therapeutics NV",
+      "exch": "NMS",
+      "prevClose": 6.81,
+      "close": 5.84,
+      "chgPct": -14.24,
+      "prevMcapM": 335,
+      "ntName": "AgomAb Therapeutics NV - ADRs representing one common share.",
+      "rank": 7
+     },
+     {
+      "symbol": "ETRA",
+      "name": "Electra Therapeutics, Inc.",
+      "exch": "NMS",
+      "prevClose": 10.11,
+      "close": 8.72,
+      "chgPct": -13.75,
+      "prevMcapM": 636,
+      "ntName": "Electra Therapeutics, Inc. - Common stock",
+      "rank": 8
+     },
+     {
+      "symbol": "NLST",
+      "name": "Netlist, Inc.",
+      "exch": "NMS",
+      "prevClose": 5.65,
+      "close": 4.875,
+      "chgPct": -13.72,
+      "prevMcapM": 2192,
+      "ntName": "Netlist, Inc. - Common Stock",
+      "rank": 9
+     },
+     {
+      "symbol": "EIKN",
+      "name": "Eikon Therapeutics, Inc.",
+      "exch": "NMS",
+      "prevClose": 5.83,
+      "close": 5.04,
+      "chgPct": -13.55,
+      "prevMcapM": 316,
+      "ntName": "Eikon Therapeutics, Inc. - Common Stock",
+      "rank": 10
+     },
+     {
+      "symbol": "ARQQ",
+      "name": "Arqit Quantum Inc.",
+      "exch": "NCM",
+      "prevClose": 23.92,
+      "close": 20.77,
+      "chgPct": -13.17,
+      "prevMcapM": 416,
+      "ntName": "Arqit Quantum Inc. - Ordinary Shares",
+      "rank": 11
+     },
+     {
+      "symbol": "XE",
+      "name": "X-Energy, Inc.",
+      "exch": "NMS",
+      "prevClose": 8.53,
+      "close": 7.41,
+      "chgPct": -13.13,
+      "prevMcapM": 2452,
+      "ntName": "X-Energy, Inc. - Class A Common Stock",
+      "rank": 12
+     },
+     {
+      "symbol": "PBLS",
+      "name": "Parabilis Medicines, Inc.",
+      "exch": "NMS",
+      "prevClose": 41.88,
+      "close": 36.56,
+      "chgPct": -12.7,
+      "prevMcapM": 5180,
+      "ntName": "Parabilis Medicines, Inc. - Common Stock",
+      "rank": 13
+     },
+     {
+      "symbol": "WWB",
+      "name": "Windward Bio Group AG",
+      "exch": "NMS",
+      "prevClose": 27.81,
+      "close": 24.58,
+      "chgPct": -11.61,
+      "prevMcapM": 1657,
+      "ntName": "Windward Bio Group AG - Common shares",
+      "rank": 14
+     },
+     {
+      "symbol": "MWH",
+      "name": "SOLV Energy, Inc.",
+      "exch": "NMS",
+      "prevClose": 31.55,
+      "close": 27.89,
+      "chgPct": -11.6,
+      "prevMcapM": 4147,
+      "ntName": "SOLV Energy, Inc. - Class A common stock",
+      "rank": 15
+     },
+     {
+      "symbol": "SNDK",
+      "name": "Sandisk Corporation",
+      "exch": "NMS",
+      "prevClose": 102.46,
+      "close": 90.83,
+      "chgPct": -11.35,
+      "prevMcapM": 116632,
+      "ntName": "Sandisk Corporation - Common Stock When-Issued",
+      "rank": 16
+     },
+     {
+      "symbol": "METC",
+      "name": "Ramaco Resources, Inc.",
+      "exch": "NMS",
+      "prevClose": 6.38,
+      "close": 5.66,
+      "chgPct": -11.29,
+      "prevMcapM": 331,
+      "ntName": "Ramaco Resources, Inc. - Class A Common Stock",
+      "rank": 17
+     },
+     {
+      "symbol": "RGNX",
+      "name": "REGENXBIO Inc.",
+      "exch": "NMS",
+      "prevClose": 7.87,
+      "close": 6.99,
+      "chgPct": -11.18,
+      "prevMcapM": 520,
+      "ntName": "REGENXBIO Inc. - Common Stock",
+      "rank": 18
+     },
+     {
+      "symbol": "FCEL",
+      "name": "FuelCell Energy, Inc.",
+      "exch": "NGM",
+      "prevClose": 10.29,
+      "close": 9.145,
+      "chgPct": -11.13,
+      "prevMcapM": 823,
+      "ntName": "FuelCell Energy, Inc. - Common Stock",
+      "rank": 19
+     },
+     {
+      "symbol": "VSTM",
+      "name": "Verastem, Inc.",
+      "exch": "NCM",
+      "prevClose": 9.08,
+      "close": 8.1,
+      "chgPct": -10.79,
+      "prevMcapM": 1144,
+      "ntName": "Verastem, Inc. - Common Stock",
+      "rank": 20
+     },
+     {
+      "symbol": "USAR",
+      "name": "USA Rare Earth, Inc.",
+      "exch": "NGM",
+      "prevClose": 7.51,
+      "close": 6.7,
+      "chgPct": -10.79,
+      "prevMcapM": 2819,
+      "ntName": "USA Rare Earth, Inc. - Common Stock",
+      "rank": 21
+     },
+     {
+      "symbol": "AEHR",
+      "name": "Aehr Test Systems, Inc.",
+      "exch": "NCM",
+      "prevClose": 51.43,
+      "close": 45.89,
+      "chgPct": -10.77,
+      "prevMcapM": 1687,
+      "ntName": "Aehr Test Systems - Common Stock",
+      "rank": 22
+     },
+     {
+      "symbol": "CPAC",
+      "name": "Cementos Pacasmayo S.A.A.",
+      "exch": "NYQ",
+      "prevClose": 9.87,
+      "close": 8.81,
+      "chgPct": -10.74,
+      "prevMcapM": 837,
+      "ntName": "Cementos Pacasmayo S.A.A. American Depositary Shares (Each representing five Common Shares)",
+      "rank": 23
+     },
+     {
+      "symbol": "LEU",
+      "name": "Centrus Energy Corp.",
+      "exch": "NYQ",
+      "prevClose": 83.5,
+      "close": 74.59,
+      "chgPct": -10.67,
+      "prevMcapM": 1662,
+      "ntName": "Centrus Energy Corp. Class A Common Stock",
+      "rank": 24
+     },
+     {
+      "symbol": "AMBA",
+      "name": "Ambarella, Inc.",
+      "exch": "NMS",
+      "prevClose": 35.47,
+      "close": 31.69,
+      "chgPct": -10.66,
+      "prevMcapM": 1579,
+      "ntName": "Ambarella, Inc. - Ordinary Shares",
+      "rank": 25
+     },
+     {
+      "symbol": "PTLO",
+      "name": "Portillo's Inc.",
+      "exch": "NMS",
+      "prevClose": 6.45,
+      "close": 5.77,
+      "chgPct": -10.54,
+      "prevMcapM": 469,
+      "ntName": "Portillo's Inc. - Class A Common Stock",
+      "rank": 26
+     },
+     {
+      "symbol": "HNRG",
+      "name": "Hallador Energy Company",
+      "exch": "NCM",
+      "prevClose": 10.0,
+      "close": 8.95,
+      "chgPct": -10.5,
+      "prevMcapM": 471,
+      "ntName": "Hallador Energy Company - Common Stock",
+      "rank": 27
+     },
+     {
+      "symbol": "TSLA",
+      "name": "Tesla, Inc.",
+      "exch": "NMS",
+      "prevClose": 410.65,
+      "close": 368.12,
+      "chgPct": -10.36,
+      "prevMcapM": 1623200,
+      "ntName": "Tesla, Inc.  - Common Stock",
+      "rank": 28
+     },
+     {
+      "symbol": "LIME",
+      "name": "Neutron Holdings, Inc.",
+      "exch": "NMS",
+      "prevClose": 19.8,
+      "close": 17.75,
+      "chgPct": -10.35,
+      "prevMcapM": 1294,
+      "ntName": "Neutron Holdings, Inc. - Common Stock",
+      "rank": 29
+     },
+     {
+      "symbol": "DBVT",
+      "name": "DBV Technologies S.A.",
+      "exch": "NCM",
+      "prevClose": 9.12,
+      "close": 8.18,
+      "chgPct": -10.31,
+      "prevMcapM": 575,
+      "ntName": "DBV Technologies S.A. - American Depositary Shares",
+      "rank": 30
+     }
+    ]
+   }
+  }
+ },
+ "selection": {
+  "KR_up": {
+   "result": "선정",
+   "theme": "정보보안",
+   "themeEn": "Cybersecurity",
+   "event": {
+    "desc": "LG에너지솔루션 랜섬웨어 추정 사이버 공격(국내외 시스템 차단·피해 조사) 및 11번가 개인정보 7485명 유출 공지 등 국내 기업 해킹 사고 연속",
+    "timeLocal": "LG에너지솔루션 공격 2026-12-06 새벽 KST(현지=KST), 11번가 공지 2026-12-05 KST",
+    "timeKst": "2026-12-06 새벽 / 2026-12-05",
+    "vsSessionClose": "대상 정규장 종료 2026-12-07 15:30 KST 이전 발생 — 충족"
+   },
+   "articles": [
+    {
+     "outlet": "아주경제",
+     "url": "https://www.ajunews.com/view/20261207090821411",
+     "published": "2026-12-07 09:12 KST",
+     "basis": "LG엔솔 랜섬웨어 추정 공격(12/6 새벽)·11번가 유출로 보안 솔루션 수요 기대; 파이오링크·인스피언·아톤·휴네시온·지니언스·오픈베이스·한국정보인증·케이사인·이글루·윈스테크넷·안랩 언급"
+    },
+    {
+     "outlet": "조선비즈(네이트)",
+     "url": "https://m.news.nate.com/view/20261207n07701",
+     "published": "2026-12-07 09:52 KST",
+     "basis": "잇따르는 해킹·개인정보 유출 사고(산업은행·NHN클라우드·웅진씽크빅)에 보안주 상한가; 파이오링크·한국정보인증·휴네시온·인스피언·아톤·지니언스 언급"
+    },
+    {
+     "outlet": "데일리안(네이트)",
+     "url": "https://m.news.nate.com/view/20261207n21370",
+     "published": "2026-12-07 14:58 KST",
+     "basis": "LG엔솔 사이버 공격·11번가 유출 등으로 보안 솔루션 수요 기대; 파이오링크·지니언스·한국정보인증·이글루·휴네시온·아우토크립트·아톤·윈스테크넷·한국전자인증·한컴위드·시큐브·케이씨에스·라온시큐어·싸이버원·아이씨티케이·오픈베이스·한싹·안랩 언급; PQC 권고도 언급"
+    },
+    {
+     "outlet": "이투데이",
+     "url": "https://www.etoday.co.kr/news/view/2657860",
+     "published": "2026-12-07 16:26 KST",
+     "basis": "미국 PQC 전환 권고·국내외 해킹 우려로 보안주 상한가(함께 볼 점 근거); 아우토크립트는 CES 참가 개별 재료로 분류"
+    }
+   ],
+   "mediaCount": 3,
+   "relatedInTop30": [
+    "파이오링크(1)",
+    "지니언스(2)",
+    "한국정보인증(3)",
+    "이글루(4)",
+    "아톤(5)",
+    "인스피언(7)",
+    "휴네시온(8)",
+    "윈스테크넷(11)",
+    "한국전자인증(12)",
+    "한컴위드(13)",
+    "싸이버원(15)",
+    "시큐브(16)",
+    "라온시큐어(17)",
+    "케이씨에스(20)",
+    "아이씨티케이(22)",
+    "케이사인(23)",
+    "오픈베이스(27)",
+    "안랩(28)"
+   ],
+   "relatedCount": 18,
+   "excludedFromCount": "아우토크립트(이투데이가 CES 개별 재료로 설명)",
+   "shownStocks": [
+    "파이오링크",
+    "지니언스",
+    "이글루"
+   ]
+  },
+  "KR_down": {
+   "result": "조건을 충족한 하락 테마 없음",
+   "candidates": "반도체 장비(엑시콘·브이엠·예스티·다원넥스뷰·엘티씨): 엔비디아 분기보고서 지연·미 반도체 약세 기사는 주성엔지니어링·심텍 등 상위 30 밖 종목만 언급, 상위 30 종목 직접 언급 기사 미확인. 그 외 하락 상위 종목 공통 사건 기사 미확인"
+  },
+  "US_up": {
+   "result": "조건을 충족한 상승 테마 없음",
+   "candidates": "암호화폐(COIN·BLSH·BGIN): COIN만 비트코인 반등·CEO 발언·투자의견 상향 등 혼재된 설명, 다른 종목을 같은 사건으로 설명한 기사 2곳 미확인. 의료기기(MMSI·IRTC·TNDM·SENS): 공통 사건 기사 미확인"
+  },
+  "US_down": {
+   "result": "조건을 충족한 하락 테마 없음",
+   "candidates": "사이버보안(SAIL 30위·ARQQ 11위): Unusual Whales가 IBD 인용 '암호화 예산 확대 의문'을 언급했으나 구체적 사건·시각 불명, GuruFocus는 '랠리 후퇴·개별 뉴스 없음'으로 설명(심리·되돌림 → 하락 근거 불인정). 메모리(SNDK·NLST·AEHR): SNDK만 언급, 공통 사건 미확인. TSLA는 SpaceX 합병 협상 종료 개별 사건"
+  }
+ },
+ "korean": {
+  "glance": "기업·기관의 네트워크와 단말, 데이터를 해킹으로부터 지키는 솔루션·서비스 산업이다.",
+  "s1": "파이오링크 — 기업 웹서비스를 겨냥한 공격을 막는 웹방화벽·네트워크 보안 장비를 공급한다.",
+  "s2": "지니언스 — 랜섬웨어 같은 단말 침투를 탐지·대응하는 EDR과 네트워크 접근제어(NAC)를 공급한다.",
+  "s3": "이글루 — 보안 장비 기록을 모아 공격 징후를 감시하는 보안관제·통합보안관리(SIEM)를 제공한다.",
+  "w1": "LG에너지솔루션 공격은 랜섬웨어로 추정될 뿐 피해 규모는 아직 조사 중이다.",
+  "w2": "일부 기사는 미국의 양자내성암호 전환 권고도 상승 배경으로 함께 꼽았다.",
+  "r1": "주말 LG에너지솔루션이 랜섬웨어 추정 사이버 공격을 받는 등 국내 기업 해킹 사고가 잇따랐다.",
+  "r2": "11번가 개인정보 유출까지 겹치며 보안 솔루션 수요 확대 기대에 정보보안주가 올랐다."
+ },
+ "english": {
+  "glance": "An industry providing solutions and services that protect corporate and public networks, devices and data from hacking.",
+  "s1": "PIOLINK — Supplies web application firewalls and network security appliances that block attacks on corporate web services.",
+  "s2": "Genians — Supplies EDR, which detects and responds to ransomware-type intrusions on endpoints, and network access control (NAC).",
+  "s3": "Igloo Corporation — Provides security monitoring and SIEM, which collect logs from security systems to watch for signs of attack.",
+  "w1": "The attack on LG Energy Solution is only suspected to be ransomware, and the extent of the damage is still under investigation.",
+  "w2": "Some reports also cited the US recommendation to switch to post-quantum cryptography as a driver of the rally.",
+  "r1": "Hacking incidents hit Korean companies over the weekend, including a suspected ransomware attack on LG Energy Solution.",
+  "r2": "With a data breach at 11st adding to the list, cybersecurity stocks rose on hopes of wider demand for security solutions."
+ },
+ "keyExpressions": [
+  [
+   "web application firewalls",
+   "웹방화벽"
+  ],
+  [
+   "endpoints",
+   "엔드포인트(PC·서버 등 단말)"
+  ],
+  [
+   "under investigation",
+   "조사 중인"
+  ]
+ ],
+ "messages": {
+  "theme_parent": "📊 **Daily Theme Brief** | 2026-12-08 (화)\n_최근 24시간 마감 정규장·뉴스 · 12/07 07:00 ~ 12/08 07:00 KST_\n\n🇰🇷 **한국**\n_대상 정규장: 2026-12-07 (현지 거래일)_\n📈 **상승 · 정보보안**\n• 주말 LG에너지솔루션이 랜섬웨어 추정 사이버 공격을 받는 등 국내 기업 해킹 사고가 잇따랐다.\n• 11번가 개인정보 유출까지 겹치며 보안 솔루션 수요 확대 기대에 정보보안주가 올랐다.\n📉 **하락** · 조건을 충족한 하락 테마 없음\n\n🇺🇸 **미국**\n_대상 정규장: 2026-12-07 (현지 거래일)_\n📈 **상승** · 조건을 충족한 상승 테마 없음\n📉 **하락** · 조건을 충족한 하락 테마 없음\n\n🧵 자세한 내용은 스레드에서 확인",
+  "theme_reply_KR_up": "🇰🇷 **한국 · 정보보안** 📈 상승\n_대상 정규장: 2026-12-07 (현지 거래일)_\n\n**테마 한눈에**\n• 기업·기관의 네트워크와 단말, 데이터를 해킹으로부터 지키는 솔루션·서비스 산업이다.\n\n**관련 종목**\n• 파이오링크 — 기업 웹서비스를 겨냥한 공격을 막는 웹방화벽·네트워크 보안 장비를 공급한다.\n• 지니언스 — 랜섬웨어 같은 단말 침투를 탐지·대응하는 EDR과 네트워크 접근제어(NAC)를 공급한다.\n• 이글루 — 보안 장비 기록을 모아 공격 징후를 감시하는 보안관제·통합보안관리(SIEM)를 제공한다.\n\n**함께 볼 점**\n• LG에너지솔루션 공격은 랜섬웨어로 추정될 뿐 피해 규모는 아직 조사 중이다.\n• 일부 기사는 미국의 양자내성암호 전환 권고도 상승 배경으로 함께 꼽았다.",
+  "english_parent": "📚 **Daily Theme English Brief** | 2026-12-08 (화)\n_최근 24시간 마감 정규장·뉴스 · 12/07 07:00 ~ 12/08 07:00 KST_\n\n🇰🇷 **Korea / 한국**\n_대상 정규장: 2026-12-07 (현지 거래일)_\n📈 **Up · Cybersecurity / 상승 · 정보보안**\n• Hacking incidents hit Korean companies over the weekend, including a suspected ransomware attack on LG Energy Solution.\n  _주말 LG에너지솔루션이 랜섬웨어 추정 사이버 공격을 받는 등 국내 기업 해킹 사고가 잇따랐다._\n• With a data breach at 11st adding to the list, cybersecurity stocks rose on hopes of wider demand for security solutions.\n  _11번가 개인정보 유출까지 겹치며 보안 솔루션 수요 확대 기대에 정보보안주가 올랐다._\n📉 **Down / 하락** · No falling theme met the criteria / 조건을 충족한 하락 테마 없음\n\n🇺🇸 **US / 미국**\n_대상 정규장: 2026-12-07 (현지 거래일)_\n📈 **Up / 상승** · No rising theme met the criteria / 조건을 충족한 상승 테마 없음\n📉 **Down / 하락** · No falling theme met the criteria / 조건을 충족한 하락 테마 없음\n\n🧵 Theme details in threads / 자세한 내용은 스레드에서 확인",
+  "english_reply_KR_up": "🇰🇷 **Korea · Cybersecurity / 한국 · 정보보안** 📈 Up / 상승\n_대상 정규장: 2026-12-07 (현지 거래일)_\n\n**Theme at a glance / 테마 한눈에**\n• An industry providing solutions and services that protect corporate and public networks, devices and data from hacking.\n  _기업·기관의 네트워크와 단말, 데이터를 해킹으로부터 지키는 솔루션·서비스 산업이다._\n\n**Related stocks / 관련 종목**\n• PIOLINK — Supplies web application firewalls and network security appliances that block attacks on corporate web services.\n  _파이오링크 — 기업 웹서비스를 겨냥한 공격을 막는 웹방화벽·네트워크 보안 장비를 공급한다._\n• Genians — Supplies EDR, which detects and responds to ransomware-type intrusions on endpoints, and network access control (NAC).\n  _지니언스 — 랜섬웨어 같은 단말 침투를 탐지·대응하는 EDR과 네트워크 접근제어(NAC)를 공급한다._\n• Igloo Corporation — Provides security monitoring and SIEM, which collect logs from security systems to watch for signs of attack.\n  _이글루 — 보안 장비 기록을 모아 공격 징후를 감시하는 보안관제·통합보안관리(SIEM)를 제공한다._\n\n**Points to watch / 함께 볼 점**\n• The attack on LG Energy Solution is only suspected to be ransomware, and the extent of the damage is still under investigation.\n  _LG에너지솔루션 공격은 랜섬웨어로 추정될 뿐 피해 규모는 아직 조사 중이다._\n• Some reports also cited the US recommendation to switch to post-quantum cryptography as a driver of the rally.\n  _일부 기사는 미국의 양자내성암호 전환 권고도 상승 배경으로 함께 꼽았다._\n\n📝 `web application firewalls` 웹방화벽 · `endpoints` 엔드포인트(PC·서버 등 단말) · `under investigation` 조사 중인"
+ },
+ "verification": {
+  "charLimitOk": true,
+  "noNumbersLinksOutlets": true,
+  "koreanIdenticalAcrossChannels": true,
+  "expressionsInBody": true,
+  "verified": true
+ },
+ "posted": {
+  "theme": {
+   "parent_ts": "1796681956.479369",
+   "KR_up_ts": "1796681961.808169"
+  },
+  "english": {
+   "parent_ts": "1796681969.109319",
+   "KR_up_ts": "1796681977.352589"
+  }
+ }
+}
