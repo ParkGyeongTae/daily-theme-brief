@@ -1,0 +1,59 @@
+{
+  "brief_date": "2026-12-13",
+  "weekday": "일",
+  "run_started_kst": "2026-12-13T07:08:15+09:00",
+  "collection_window_kst": {
+    "start": "2026-12-12T07:00:00+09:00",
+    "end_exclusive": "2026-12-13T07:00:00+09:00"
+  },
+  "markets": {
+    "KR": {
+      "status": "거래 없음",
+      "reason": "2026-12-12(토) 한국 정규장 휴장. 직전 정규장 2026-12-11(금) 종료 15:30 KST는 수집 기간 시작 전.",
+      "trading_date": null,
+      "rankings": null
+    },
+    "US": {
+      "status": "거래 없음",
+      "reason": "직전 정규장 2026-12-11(금) 종료 16:00 EST(UTC-5, 서머타임 아님) = 2026-12-12 06:00 KST로 수집 기간 시작(07:00 KST) 전. 2026-12-12(토)는 휴장.",
+      "trading_date": null,
+      "rankings": null
+    }
+  },
+  "themes": {
+    "KR_up": null,
+    "KR_down": null,
+    "US_up": null,
+    "US_down": null
+  },
+  "candidates": [],
+  "articles": [],
+  "messages": {
+    "theme": {
+      "channel": "C0CDFHG8PL7",
+      "parent": "📊 **Daily Theme Brief** | 2026-12-13 (일)\n_최근 24시간 마감 정규장·뉴스 · 12/12 07:00 ~ 12/13 07:00 KST_\n\n🇰🇷 **한국**\n• 거래 없음\n\n🇺🇸 **미국**\n• 거래 없음",
+      "replies": {}
+    },
+    "english": {
+      "channel": "C0CMAQC3C0N",
+      "parent": "📊 **Daily Theme English Brief** | 2026-12-13 (일)\n_최근 24시간 마감 정규장·뉴스 · 12/12 07:00 ~ 12/13 07:00 KST_\n\n🇰🇷 **Korea / 한국**\n• No trading session in this period / 거래 없음\n\n🇺🇸 **US / 미국**\n• No trading session in this period / 거래 없음",
+      "replies": {}
+    }
+  },
+  "validation": {
+    "theme_parent_chars": 130,
+    "english_parent_chars": 223,
+    "under_3000": true,
+    "no_sources_or_figures": true,
+    "thread_notice_omitted": true,
+    "verified": true
+  },
+  "posted": {
+    "theme": {
+      "parent_ts": "1797113313.454969"
+    },
+    "english": {
+      "parent_ts": "1797113316.166329"
+    }
+  }
+}
