@@ -1,0 +1,41 @@
+{
+  "brief_date": "2026-12-14",
+  "collection_window_kst": [
+    "2026-12-13T07:00:00+09:00",
+    "2026-12-14T07:00:00+09:00"
+  ],
+  "markets": {
+    "KR": {
+      "status": "거래 없음",
+      "evidence": "NAVER daily-prices API (items/v2/domestic/005930/daily-prices?size=3): latest tradingDateKst 2026-12-11 (Fri, close 15:30 KST 12/11, before window). 12/13 is Sunday; no KRX session closed within window."
+    },
+    "US": {
+      "status": "거래 없음",
+      "evidence": "Yahoo chart API SPY range=5d: latest session 2026-12-11 (close 16:00 EST = 2026-12-12 06:00 KST, before window). Next regular session starts 2026-12-14 09:30 EST (23:30 KST). No NYSE/Nasdaq session closed within window."
+    }
+  },
+  "themes": [],
+  "messages": {
+    "theme": {
+      "parent": "📊 **Daily Theme Brief** | 2026-12-14 (월)\n_최근 24시간 마감 정규장·뉴스 · 12/13 07:00 ~ 12/14 07:00 KST_\n\n🇰🇷 **한국**\n• 거래 없음\n\n🇺🇸 **미국**\n• 거래 없음",
+      "replies": []
+    },
+    "english": {
+      "parent": "📊 **Daily Theme English Brief** | 2026-12-14 (월)\n_최근 24시간 마감 정규장·뉴스 · 12/13 07:00 ~ 12/14 07:00 KST_\n\n🇰🇷 **Korea / 한국**\n• No trading session in this period / 거래 없음\n\n🇺🇸 **US / 미국**\n• No trading session in this period / 거래 없음",
+      "replies": []
+    }
+  },
+  "char_counts": {
+    "theme_parent": 130,
+    "english_parent": 223
+  },
+  "verified": true,
+  "posted": {
+    "theme": {
+      "parent_ts": "1797199716.972199"
+    },
+    "english": {
+      "parent_ts": "1797199720.127219"
+    }
+  }
+}
