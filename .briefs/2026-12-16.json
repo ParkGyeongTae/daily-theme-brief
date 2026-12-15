@@ -1,0 +1,1752 @@
+{
+ "briefDate": "2026-12-16",
+ "runStartKst": "2026-12-16 07:08 KST",
+ "collectionWindow": {
+  "start": "2026-12-15T07:00:00+09:00",
+  "end": "2026-12-16T07:00:00+09:00",
+  "rule": "start inclusive, end exclusive"
+ },
+ "markets": {
+  "KR": {
+   "traded": true,
+   "tradingDate": "2026-12-15",
+   "sessionCloseKst": "2026-12-15T15:30:00+09:00",
+   "priceSource": {
+    "list": "https://stock.naver.com/api/stockSecurity/individual-stocks/v3/domestic?listingType=marketCapDesc&exchangeType=krx&index={0..27}&size=100",
+    "listTotalCount": 2773,
+    "listUnique": 2773,
+    "pages": 28,
+    "daily": "https://stock.naver.com/api/stockSecurity/items/v2/domestic/{code}/daily-prices?size=5",
+    "field": "regularMarketClosingPrice",
+    "compare": "2026-12-15 vs 2026-12-14 (직전 거래일, 전 종목 동일)",
+    "fetchErrors": 0,
+    "missingDates": 0
+   },
+   "universe": 2594,
+   "exclusions": {
+    "spac": "종목명 스팩 패턴 68개 제외",
+    "preferred": "우선주 패턴 111개 제외",
+    "etf_etn": "목록 stockEndType 전부 stock",
+    "liquidation": "상위·하위 30 종목 krx.tradableStatusCode 모두 ok, 정리매매 확인 종목 없음"
+   },
+   "basePriceAdjusted": [],
+   "nPositive": 939,
+   "nNegative": 1450,
+   "top30Up": [
+    {
+     "code": "294570",
+     "name": "쿠콘",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 27200.0,
+     "basePrice": 27200.0,
+     "compareBase": 27200.0,
+     "close": 35350.0,
+     "chg": 29.96,
+     "status": "ok"
+    },
+    {
+     "code": "053580",
+     "name": "웹케시",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 6510.0,
+     "basePrice": 6510.0,
+     "compareBase": 6510.0,
+     "close": 8460.0,
+     "chg": 29.95,
+     "status": "ok"
+    },
+    {
+     "code": "002630",
+     "name": "오리엔트바이오",
+     "mkt": "KOSPI",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 1206.0,
+     "basePrice": 1206.0,
+     "compareBase": 1206.0,
+     "close": 1567.0,
+     "chg": 29.93,
+     "status": "ok"
+    },
+    {
+     "code": "000700",
+     "name": "유수홀딩스",
+     "mkt": "KOSPI",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 8190.0,
+     "basePrice": 8190.0,
+     "compareBase": 8190.0,
+     "close": 10640.0,
+     "chg": 29.91,
+     "status": "ok"
+    },
+    {
+     "code": "462860",
+     "name": "더즌",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 2240.0,
+     "basePrice": 2240.0,
+     "compareBase": 2240.0,
+     "close": 2910.0,
+     "chg": 29.91,
+     "status": "ok"
+    },
+    {
+     "code": "0161M0",
+     "name": "네오사피엔스",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 5050.0,
+     "basePrice": 5050.0,
+     "compareBase": 5050.0,
+     "close": 6560.0,
+     "chg": 29.9,
+     "status": "ok"
+    },
+    {
+     "code": "078860",
+     "name": "아이오케이이엔엠",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 3905.0,
+     "basePrice": 3905.0,
+     "compareBase": 3905.0,
+     "close": 5070.0,
+     "chg": 29.83,
+     "status": "ok"
+    },
+    {
+     "code": "498150",
+     "name": "엠비디",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 3050.0,
+     "basePrice": 3050.0,
+     "compareBase": 3050.0,
+     "close": 3745.0,
+     "chg": 22.79,
+     "status": "ok"
+    },
+    {
+     "code": "052400",
+     "name": "코나아이",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 28500.0,
+     "basePrice": 28500.0,
+     "compareBase": 28500.0,
+     "close": 34700.0,
+     "chg": 21.75,
+     "status": "ok"
+    },
+    {
+     "code": "123840",
+     "name": "뉴온",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 1097.0,
+     "basePrice": 1097.0,
+     "compareBase": 1097.0,
+     "close": 1335.0,
+     "chg": 21.7,
+     "status": "ok"
+    },
+    {
+     "code": "420610",
+     "name": "인텔리빅스",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 10650.0,
+     "basePrice": 10650.0,
+     "compareBase": 10650.0,
+     "close": 12870.0,
+     "chg": 20.85,
+     "status": "ok"
+    },
+    {
+     "code": "0147B0",
+     "name": "래블업",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 12020.0,
+     "basePrice": 12020.0,
+     "compareBase": 12020.0,
+     "close": 14500.0,
+     "chg": 20.63,
+     "status": "ok"
+    },
+    {
+     "code": "0039P0",
+     "name": "매드업",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 12530.0,
+     "basePrice": 12530.0,
+     "compareBase": 12530.0,
+     "close": 15060.0,
+     "chg": 20.19,
+     "status": "ok"
+    },
+    {
+     "code": "0011A0",
+     "name": "액스비스",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 8880.0,
+     "basePrice": 8880.0,
+     "compareBase": 8880.0,
+     "close": 10610.0,
+     "chg": 19.48,
+     "status": "ok"
+    },
+    {
+     "code": "054220",
+     "name": "비츠로시스",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 1065.0,
+     "basePrice": 1065.0,
+     "compareBase": 1065.0,
+     "close": 1255.0,
+     "chg": 17.84,
+     "status": "ok"
+    },
+    {
+     "code": "094480",
+     "name": "갤럭시아머니트리",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 5040.0,
+     "basePrice": 5040.0,
+     "compareBase": 5040.0,
+     "close": 5920.0,
+     "chg": 17.46,
+     "status": "ok"
+    },
+    {
+     "code": "476830",
+     "name": "알지노믹스",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 29100.0,
+     "basePrice": 29100.0,
+     "compareBase": 29100.0,
+     "close": 34000.0,
+     "chg": 16.84,
+     "status": "ok"
+    },
+    {
+     "code": "004540",
+     "name": "깨끗한나라",
+     "mkt": "KOSPI",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 1534.0,
+     "basePrice": 1534.0,
+     "compareBase": 1534.0,
+     "close": 1792.0,
+     "chg": 16.82,
+     "status": "ok"
+    },
+    {
+     "code": "051630",
+     "name": "진양화학",
+     "mkt": "KOSPI",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 6630.0,
+     "basePrice": 6630.0,
+     "compareBase": 6630.0,
+     "close": 7690.0,
+     "chg": 15.99,
+     "status": "ok"
+    },
+    {
+     "code": "471800",
+     "name": "에이엘로봇",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 20400.0,
+     "basePrice": 20400.0,
+     "compareBase": 20400.0,
+     "close": 23600.0,
+     "chg": 15.69,
+     "status": "ok"
+    },
+    {
+     "code": "273060",
+     "name": "와이즈버즈",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 6090.0,
+     "basePrice": 6090.0,
+     "compareBase": 6090.0,
+     "close": 7000.0,
+     "chg": 14.94,
+     "status": "ok"
+    },
+    {
+     "code": "065660",
+     "name": "안트로젠",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 14350.0,
+     "basePrice": 14350.0,
+     "compareBase": 14350.0,
+     "close": 16440.0,
+     "chg": 14.56,
+     "status": "ok"
+    },
+    {
+     "code": "458870",
+     "name": "씨어스",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 16280.0,
+     "basePrice": 16280.0,
+     "compareBase": 16280.0,
+     "close": 18550.0,
+     "chg": 13.94,
+     "status": "ok"
+    },
+    {
+     "code": "039980",
+     "name": "폴라리스AI",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 4670.0,
+     "basePrice": 4670.0,
+     "compareBase": 4670.0,
+     "close": 5320.0,
+     "chg": 13.92,
+     "status": "ok"
+    },
+    {
+     "code": "460470",
+     "name": "아이빔테크놀로지",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 2065.0,
+     "basePrice": 2065.0,
+     "compareBase": 2065.0,
+     "close": 2350.0,
+     "chg": 13.8,
+     "status": "ok"
+    },
+    {
+     "code": "214370",
+     "name": "케어젠",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 27700.0,
+     "basePrice": 27700.0,
+     "compareBase": 27700.0,
+     "close": 31300.0,
+     "chg": 13.0,
+     "status": "ok"
+    },
+    {
+     "code": "101730",
+     "name": "위메이드맥스",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 3790.0,
+     "basePrice": 3790.0,
+     "compareBase": 3790.0,
+     "close": 4280.0,
+     "chg": 12.93,
+     "status": "ok"
+    },
+    {
+     "code": "106240",
+     "name": "파인테크닉스",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 1126.0,
+     "basePrice": 1126.0,
+     "compareBase": 1126.0,
+     "close": 1270.0,
+     "chg": 12.79,
+     "status": "ok"
+    },
+    {
+     "code": "281820",
+     "name": "케이씨텍",
+     "mkt": "KOSPI",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 99200.0,
+     "basePrice": 99200.0,
+     "compareBase": 99200.0,
+     "close": 111800.0,
+     "chg": 12.7,
+     "status": "ok"
+    },
+    {
+     "code": "129920",
+     "name": "대성하이텍",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 10980.0,
+     "basePrice": 10980.0,
+     "compareBase": 10980.0,
+     "close": 12370.0,
+     "chg": 12.66,
+     "status": "ok"
+    }
+   ],
+   "top30Down": [
+    {
+     "code": "110020",
+     "name": "전진바이오팜",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 2215.0,
+     "basePrice": 2215.0,
+     "compareBase": 2215.0,
+     "close": 1825.0,
+     "chg": -17.61,
+     "status": "ok"
+    },
+    {
+     "code": "462510",
+     "name": "라메디텍",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 1778.0,
+     "basePrice": 1778.0,
+     "compareBase": 1778.0,
+     "close": 1513.0,
+     "chg": -14.9,
+     "status": "ok"
+    },
+    {
+     "code": "377030",
+     "name": "비트맥스",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 1275.0,
+     "basePrice": 1275.0,
+     "compareBase": 1275.0,
+     "close": 1112.0,
+     "chg": -12.78,
+     "status": "ok"
+    },
+    {
+     "code": "443670",
+     "name": "에스피소프트",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 8320.0,
+     "basePrice": 8320.0,
+     "compareBase": 8320.0,
+     "close": 7290.0,
+     "chg": -12.38,
+     "status": "ok"
+    },
+    {
+     "code": "010280",
+     "name": "아이티센엔텍",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 10000.0,
+     "basePrice": 10000.0,
+     "compareBase": 10000.0,
+     "close": 8810.0,
+     "chg": -11.9,
+     "status": "ok"
+    },
+    {
+     "code": "067920",
+     "name": "이글루",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 13200.0,
+     "basePrice": 13200.0,
+     "compareBase": 13200.0,
+     "close": 11730.0,
+     "chg": -11.14,
+     "status": "ok"
+    },
+    {
+     "code": "014990",
+     "name": "인디에프",
+     "mkt": "KOSPI",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 3295.0,
+     "basePrice": 3295.0,
+     "compareBase": 3295.0,
+     "close": 2930.0,
+     "chg": -11.08,
+     "status": "ok"
+    },
+    {
+     "code": "023150",
+     "name": "MH에탄올",
+     "mkt": "KOSPI",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 1872.0,
+     "basePrice": 1872.0,
+     "compareBase": 1872.0,
+     "close": 1668.0,
+     "chg": -10.9,
+     "status": "ok"
+    },
+    {
+     "code": "023530",
+     "name": "롯데쇼핑",
+     "mkt": "KOSPI",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 80400.0,
+     "basePrice": 80400.0,
+     "compareBase": 80400.0,
+     "close": 72100.0,
+     "chg": -10.32,
+     "status": "ok"
+    },
+    {
+     "code": "093520",
+     "name": "매커스",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 33800.0,
+     "basePrice": 33800.0,
+     "compareBase": 33800.0,
+     "close": 30650.0,
+     "chg": -9.32,
+     "status": "ok"
+    },
+    {
+     "code": "289220",
+     "name": "자이언트스텝",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 2050.0,
+     "basePrice": 2050.0,
+     "compareBase": 2050.0,
+     "close": 1863.0,
+     "chg": -9.12,
+     "status": "ok"
+    },
+    {
+     "code": "086960",
+     "name": "MDS테크",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 2375.0,
+     "basePrice": 2375.0,
+     "compareBase": 2375.0,
+     "close": 2165.0,
+     "chg": -8.84,
+     "status": "ok"
+    },
+    {
+     "code": "070300",
+     "name": "퀀텀레일",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 325.0,
+     "basePrice": 325.0,
+     "compareBase": 325.0,
+     "close": 297.0,
+     "chg": -8.62,
+     "status": "ok"
+    },
+    {
+     "code": "069920",
+     "name": "엑시온그룹",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 1153.0,
+     "basePrice": 1153.0,
+     "compareBase": 1153.0,
+     "close": 1055.0,
+     "chg": -8.5,
+     "status": "ok"
+    },
+    {
+     "code": "219750",
+     "name": "한국비티비",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 2305.0,
+     "basePrice": 2305.0,
+     "compareBase": 2305.0,
+     "close": 2110.0,
+     "chg": -8.46,
+     "status": "ok"
+    },
+    {
+     "code": "275630",
+     "name": "에스에스알",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 3300.0,
+     "basePrice": 3300.0,
+     "compareBase": 3300.0,
+     "close": 3025.0,
+     "chg": -8.33,
+     "status": "ok"
+    },
+    {
+     "code": "203650",
+     "name": "드림시큐리티",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 3625.0,
+     "basePrice": 3625.0,
+     "compareBase": 3625.0,
+     "close": 3325.0,
+     "chg": -8.28,
+     "status": "ok"
+    },
+    {
+     "code": "033340",
+     "name": "좋은사람들",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 2295.0,
+     "basePrice": 2295.0,
+     "compareBase": 2295.0,
+     "close": 2105.0,
+     "chg": -8.28,
+     "status": "ok"
+    },
+    {
+     "code": "0220W0",
+     "name": "한화머시너리앤서비스홀딩스",
+     "mkt": "KOSPI",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 7090.0,
+     "basePrice": 7090.0,
+     "compareBase": 7090.0,
+     "close": 6510.0,
+     "chg": -8.18,
+     "status": "ok"
+    },
+    {
+     "code": "047560",
+     "name": "이스트소프트",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 9440.0,
+     "basePrice": 9440.0,
+     "compareBase": 9440.0,
+     "close": 8680.0,
+     "chg": -8.05,
+     "status": "ok"
+    },
+    {
+     "code": "267850",
+     "name": "아시아나IDT",
+     "mkt": "KOSPI",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 12260.0,
+     "basePrice": 12260.0,
+     "compareBase": 12260.0,
+     "close": 11290.0,
+     "chg": -7.91,
+     "status": "ok"
+    },
+    {
+     "code": "005850",
+     "name": "에스엘",
+     "mkt": "KOSPI",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 52500.0,
+     "basePrice": 52500.0,
+     "compareBase": 52500.0,
+     "close": 48350.0,
+     "chg": -7.9,
+     "status": "ok"
+    },
+    {
+     "code": "086790",
+     "name": "하나금융지주",
+     "mkt": "KOSPI",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 114500.0,
+     "basePrice": 114500.0,
+     "compareBase": 114500.0,
+     "close": 105600.0,
+     "chg": -7.77,
+     "status": "ok"
+    },
+    {
+     "code": "158430",
+     "name": "아톤",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 9030.0,
+     "basePrice": 9030.0,
+     "compareBase": 9030.0,
+     "close": 8340.0,
+     "chg": -7.64,
+     "status": "ok"
+    },
+    {
+     "code": "078930",
+     "name": "GS",
+     "mkt": "KOSPI",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 82700.0,
+     "basePrice": 82700.0,
+     "compareBase": 82700.0,
+     "close": 76400.0,
+     "chg": -7.62,
+     "status": "ok"
+    },
+    {
+     "code": "061970",
+     "name": "LB세미콘",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 2320.0,
+     "basePrice": 2320.0,
+     "compareBase": 2320.0,
+     "close": 2145.0,
+     "chg": -7.54,
+     "status": "ok"
+    },
+    {
+     "code": "055550",
+     "name": "신한지주",
+     "mkt": "KOSPI",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 86500.0,
+     "basePrice": 86500.0,
+     "compareBase": 86500.0,
+     "close": 80100.0,
+     "chg": -7.4,
+     "status": "ok"
+    },
+    {
+     "code": "021240",
+     "name": "코웨이",
+     "mkt": "KOSPI",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 108000.0,
+     "basePrice": 108000.0,
+     "compareBase": 108000.0,
+     "close": 100100.0,
+     "chg": -7.31,
+     "status": "ok"
+    },
+    {
+     "code": "003490",
+     "name": "대한항공",
+     "mkt": "KOSPI",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 32900.0,
+     "basePrice": 32900.0,
+     "compareBase": 32900.0,
+     "close": 30500.0,
+     "chg": -7.29,
+     "status": "ok"
+    },
+    {
+     "code": "019660",
+     "name": "글로본",
+     "mkt": "KOSDAQ",
+     "prevDate": "2026-12-14",
+     "prevRegularClose": 1285.0,
+     "basePrice": 1285.0,
+     "compareBase": 1285.0,
+     "close": 1192.0,
+     "chg": -7.24,
+     "status": "ok"
+    }
+   ]
+  },
+  "US": {
+   "traded": true,
+   "tradingDate": "2026-12-15",
+   "sessionCloseLocal": "2026-12-15T16:00:00-05:00",
+   "sessionCloseKst": "2026-12-16T06:00:00+09:00",
+   "priceSource": {
+    "method": "yfinance.screen 사용자 정의 쿼리(exchange in NMS/NGM/NCM/NYQ, intradaymarketcap>=1억 달러, intradayprice>=3)로 등락률 내림차순·오름차순 각 750개(전체 약 4,087/4,111개 중; 첫 시도 401/429 후 재시도 성공). 후보 마지막 표시 등락률 +0.42%/-2.76%로 상위 30 경계보다 낮음. 별도로 Nasdaq Trader nasdaqlisted/otherlisted(NYSE) 전체 보통주·ADR 5,258개를 yf.download(auto_adjust=False) 일봉 Close로 2026-12-15 vs 2026-12-14 재계산해 전체 순위 검증. 상위·하위 30 전원 스크리너 후보에 포함 확인. 발행주식수는 yfinance fast_info.shares"
+   },
+   "floor": "직전 거래일(12/14) 종가>=5달러, 12/14 종가×Yahoo shares>=3억 달러",
+   "below5Count": 1604,
+   "belowMarketCap300MCount": 39,
+   "sharesUnavailable": [
+    "MNSBP"
+   ],
+   "splitExcluded": [
+    "BGL",
+    "CENN",
+    "DGNX",
+    "FMND",
+    "GMHS",
+    "PCSA",
+    "ZCMD"
+   ],
+   "noDailyData": 130,
+   "droppedByListOrName": {
+    "OPI": "Office Properties Income Trust - Common shares of beneficial interest",
+    "LAB": "absent in NasdaqTrader",
+    "HOVNP": "Hovnanian Enterprises Inc - Depositary Share representing 1/1000th of 7.625% Series A Preferred Stock",
+    "RFAIU": "RF Acquisition Corp II - Unit",
+    "IACQU": "Irenic Acquisition Corp. - Unit",
+    "NGL": "NGL ENERGY PARTNERS LP Common Units representing Limited Partner Interests",
+    "NMM": "Navios Maritime Partners LP Common Units Representing Limited Partner Interests",
+    "SRG-PA": "absent in NasdaqTrader",
+    "CDR-PC": "absent in NasdaqTrader",
+    "EDF": "Virtus Stone Harbor Emerging Markets Income Fund Common Shares of Beneficial Interest",
+    "BPRE": "Bluerock Private Real Estate Fund Common Shares of Beneficial Interest",
+    "GLP": "Global Partners LP Common Units representing Limited Partner Interests",
+    "SPG-PJ": "absent in NasdaqTrader",
+    "CMS-PB": "absent in NasdaqTrader",
+    "KNOP": "KNOT Offshore Partners LP Common Units representing Limited Partner Interests",
+    "AIRTP": "Air T, Inc. - Trust Preferred Securities",
+    "AVAL": "Grupo Aval Acciones y Valores S.A. ADR (Each representing 20 preferred shares)",
+    "GLOP-PA": "absent in NasdaqTrader",
+    "AKO-B": "absent in NasdaqTrader",
+    "KOF": "Coca Cola Femsa S.A.B. de C.V.  American Depositary Shares, each representing 10 Units (each Unit consists of 3 Series B Shares and 5 Series L Shares)",
+    "CDR-PB": "absent in NasdaqTrader",
+    "SB-PD": "absent in NasdaqTrader",
+    "NCV": "Virtus Convertible & Income Fund Common Shares of Beneficial Interest",
+    "TAP-A": "absent in NasdaqTrader",
+    "DHC": "Diversified Healthcare Trust  - Common Shares of Beneficial Interest",
+    "GAB-PH": "absent in NasdaqTrader",
+    "HQL": "abrdn Life Sciences Investors Shares of Beneficial Interest",
+    "GLOP-PC": "absent in NasdaqTrader",
+    "VNO-PL": "absent in NasdaqTrader",
+    "BHR-PD": "absent in NasdaqTrader",
+    "AMH-PG": "absent in NasdaqTrader",
+    "DLR-PJ": "absent in NasdaqTrader",
+    "MIN": "Aberdeen Intermediate Income Fund Common Shares of Beneficial Interest",
+    "HPI": "John Hancock Preferred Income Fund Common Shares of Beneficial Interest",
+    "ASB-PE": "absent in NasdaqTrader",
+    "WEA": "Western Asset Bond Fund Share of Beneficial Interest",
+    "GDV-PH": "absent in NasdaqTrader",
+    "UMH-PD": "absent in NasdaqTrader",
+    "BFS-PD": "absent in NasdaqTrader",
+    "DSX-PB": "absent in NasdaqTrader",
+    "SLG-PI": "absent in NasdaqTrader",
+    "THW": "abrdn World Healthcare Fund Shares of Beneficial Interest",
+    "GTN-A": "absent in NasdaqTrader",
+    "NBB": "Nuveen Taxable Municipal Income Fund Common Shares of Beneficial Interest",
+    "CHAD": "DeFi Development Corp. - Variable Rate Series C Perpetual Preferred Stock",
+    "HIO": "Western Asset High Income Opportunity Fund, Inc. Common Stock",
+    "SCHW-PD": "absent in NasdaqTrader",
+    "WFC-PY": "absent in NasdaqTrader",
+    "NGL-PC": "absent in NasdaqTrader",
+    "CDP": "COPT Defense Properties Common Shares of Beneficial Interest",
+    "JGH": "Nuveen Global Credit Income Fund Common Shares of Beneficial Interest",
+    "INN-PE": "absent in NasdaqTrader",
+    "TSI": "TCW Strategic Income Fund, Inc. Common Stock",
+    "NMT": "Nuveen Massachusetts Quality Municipal Income Fund Common Stock",
+    "OPP": "RiverNorth/DoubleLine Strategic Opportunity Fund, Inc. Common Stock",
+    "THQ": "abrdn Healthcare Opportunities Fund Shares of Beneficial Interest",
+    "NLY-PF": "absent in NasdaqTrader",
+    "FSSL": "FS Specialty Lending Fund Common Shares of Beneficial Interest",
+    "CAF": "Morgan Stanley China A Share Fund Inc. Common Stock",
+    "ACP": "abrdn Income Credit Strategies Fund Common Shares",
+    "REXR-PB": "absent in NasdaqTrader",
+    "HCACU": "Hall Chadwick Acquisition Corp. - Unit",
+    "UHAL-B": "absent in NasdaqTrader",
+    "NXG": "NXG NextGen Infrastructure Income Fund Common Shares of Beneficial Interest",
+    "HFRO": "Highland Opportunities and Income Fund Common Shares of Beneficial Interest",
+    "CLDT": "Chatham Lodging Trust (REIT) Common Shares of Beneficial Interest",
+    "PMT": "PennyMac Mortgage Investment Trust Common Shares of Beneficial Interest",
+    "KF": "Korea Fund, Inc. (The) New Common Stock",
+    "BSRT": "BSR Real Estate Investment Trust Units",
+    "HEQ": "John Hancock Diversified Income Fund Common Shares of Beneficial Interest",
+    "AKO-A": "absent in NasdaqTrader",
+    "ILPT": "Industrial Logistics Properties Trust - Common Shares of Beneficial Interest",
+    "UAN": "CVR Partners, LP Common Units representing Limited Partner Interests",
+    "EXG": "Eaton Vance Tax-Managed Global Diversified Equity Income Fund Common Shares of Beneficial Interest",
+    "PFBC": "Preferred Bank - Common Stock",
+    "KEY-PJ": "absent in NasdaqTrader",
+    "GBDC": "Golub Capital BDC, Inc. - Closed End Fund",
+    "EMO": "ClearBridge Energy Midstream Opportunity Fund Inc. Common Stock",
+    "SVC": "Service Properties Trust - Common Shares of Beneficial Interest",
+    "RLJ": "RLJ Lodging Trust Common Shares of Beneficial Interest $0.01 par value",
+    "BH-A": "absent in NasdaqTrader",
+    "TRTN-PA": "absent in NasdaqTrader",
+    "KRP": "Kimbell Royalty Partners Common Units Representing Limited Partner Interests",
+    "GEL": "Genesis Energy, L.P. Common Units",
+    "JRI": "Nuveen Real Asset Income and Growth Fund Common Shares of Beneficial Interest"
+   },
+   "nameFilterFix": "OPI(REIT 보통 수익증권)가 이름 필터로 빠져 재포함(상승 5위), BCIC는 Closed End Fund로 제외",
+   "spacCheck": "상위·하위 30 종목명에 SPAC·유닛·권리·워런트 없음(Nasdaq Trader 대조)",
+   "top30Up": [
+    {
+     "sym": "RLAY",
+     "name": "Relay Therapeutics, Inc. - Common Stock",
+     "exch": "Q",
+     "prev": 19.58,
+     "close": 22.81,
+     "chg": 16.5,
+     "capM": 4326,
+     "inScreener": true,
+     "scr": 16.496424
+    },
+    {
+     "sym": "MANE",
+     "name": "Veradermics, Incorporated Common Stock",
+     "exch": "N",
+     "prev": 128.75,
+     "close": 147.17,
+     "chg": 14.31,
+     "capM": 5433,
+     "inScreener": true,
+     "scr": 14.3068
+    },
+    {
+     "sym": "WOLF",
+     "name": "Wolfspeed, Inc. Common Stock New",
+     "exch": "N",
+     "prev": 18.04,
+     "close": 20.4,
+     "chg": 13.08,
+     "capM": 967,
+     "inScreener": true,
+     "scr": 13.082
+    },
+    {
+     "sym": "BBNX",
+     "name": "Beta Bionics, Inc. - Common Stock",
+     "exch": "Q",
+     "prev": 21.76,
+     "close": 24.18,
+     "chg": 11.12,
+     "capM": 1183,
+     "inScreener": true,
+     "scr": 11.121324
+    },
+    {
+     "sym": "ELMT",
+     "name": "The Elmet Group Co. - Common Stock",
+     "exch": "Q",
+     "prev": 17.26,
+     "close": 19.16,
+     "chg": 11.01,
+     "capM": 529,
+     "inScreener": true,
+     "scr": 11.008109
+    },
+    {
+     "sym": "OPI",
+     "name": "Office Properties Income Trust - Common shares of beneficial interest",
+     "exch": "Q",
+     "prev": 14.53,
+     "close": 16.12,
+     "chg": 10.94,
+     "capM": 319,
+     "inScreener": true,
+     "scr": 10.94
+    },
+    {
+     "sym": "NET",
+     "name": "Cloudflare, Inc. Class A Common Stock",
+     "exch": "N",
+     "prev": 311.54,
+     "close": 343.54,
+     "chg": 10.27,
+     "capM": 111654,
+     "inScreener": true,
+     "scr": 10.2716
+    },
+    {
+     "sym": "MITK",
+     "name": "Mitek Systems, Inc. - Common Stock",
+     "exch": "Q",
+     "prev": 16.34,
+     "close": 17.98,
+     "chg": 10.04,
+     "capM": 743,
+     "inScreener": true,
+     "scr": 10.0367155
+    },
+    {
+     "sym": "ORCL",
+     "name": "Oracle Corporation Common Stock",
+     "exch": "N",
+     "prev": 98.6,
+     "close": 108.32,
+     "chg": 9.86,
+     "capM": 307406,
+     "inScreener": true,
+     "scr": 9.85801
+    },
+    {
+     "sym": "IQMX",
+     "name": "IQM Quantum Computers Oyj - American Depositary Shares",
+     "exch": "Q",
+     "prev": 11.25,
+     "close": 12.3,
+     "chg": 9.33,
+     "capM": 2256,
+     "inScreener": true,
+     "scr": 9.333335
+    },
+    {
+     "sym": "OCUL",
+     "name": "Ocular Therapeutix, Inc. - Common Stock",
+     "exch": "Q",
+     "prev": 5.23,
+     "close": 5.69,
+     "chg": 8.8,
+     "capM": 1151,
+     "inScreener": true,
+     "scr": 8.795412
+    },
+    {
+     "sym": "GENI",
+     "name": "Genius Sports Limited Ordinary Shares",
+     "exch": "N",
+     "prev": 5.47,
+     "close": 5.95,
+     "chg": 8.78,
+     "capM": 1466,
+     "inScreener": true,
+     "scr": 8.77514
+    },
+    {
+     "sym": "FSLY",
+     "name": "Fastly, Inc. - Class A Common Stock",
+     "exch": "Q",
+     "prev": 17.31,
+     "close": 18.81,
+     "chg": 8.67,
+     "capM": 2790,
+     "inScreener": true,
+     "scr": 8.665512
+    },
+    {
+     "sym": "LYEL",
+     "name": "Lyell Immunopharma, Inc. - Common Stock",
+     "exch": "Q",
+     "prev": 13.12,
+     "close": 14.25,
+     "chg": 8.61,
+     "capM": 420,
+     "inScreener": true,
+     "scr": 8.612805
+    },
+    {
+     "sym": "LMND",
+     "name": "Lemonade, Inc. Common Stock",
+     "exch": "N",
+     "prev": 34.84,
+     "close": 37.81,
+     "chg": 8.52,
+     "capM": 2715,
+     "inScreener": true,
+     "scr": 8.52469
+    },
+    {
+     "sym": "ABVX",
+     "name": "Abivax SA - American Depositary Shares",
+     "exch": "Q",
+     "prev": 71.27,
+     "close": 77.31,
+     "chg": 8.47,
+     "capM": 6240,
+     "inScreener": true,
+     "scr": 8.474815
+    },
+    {
+     "sym": "HSAI",
+     "name": "Hesai Group - American Depositary Share",
+     "exch": "Q",
+     "prev": 13.64,
+     "close": 14.76,
+     "chg": 8.21,
+     "capM": 2128,
+     "inScreener": true,
+     "scr": 8.211143
+    },
+    {
+     "sym": "IRD",
+     "name": "Opus Genetics, Inc. - Common Stock",
+     "exch": "Q",
+     "prev": 5.74,
+     "close": 6.21,
+     "chg": 8.19,
+     "capM": 555,
+     "inScreener": true,
+     "scr": 8.188158
+    },
+    {
+     "sym": "LIFE",
+     "name": "Ethos Technologies Inc. - Class A Common Stock",
+     "exch": "Q",
+     "prev": 38.47,
+     "close": 41.35,
+     "chg": 7.49,
+     "capM": 2501,
+     "inScreener": true,
+     "scr": 7.486346
+    },
+    {
+     "sym": "INFQ",
+     "name": "Infleqtion, Inc. Common Stock",
+     "exch": "N",
+     "prev": 8.48,
+     "close": 9.1,
+     "chg": 7.31,
+     "capM": 1919,
+     "inScreener": true,
+     "scr": 7.31133
+    },
+    {
+     "sym": "RBRK",
+     "name": "Rubrik, Inc. Class A Common Stock",
+     "exch": "N",
+     "prev": 99.55,
+     "close": 106.78,
+     "chg": 7.26,
+     "capM": 20823,
+     "inScreener": true,
+     "scr": 7.26268
+    },
+    {
+     "sym": "FENC",
+     "name": "Fennec Pharmaceuticals Inc. - Common Stock",
+     "exch": "Q",
+     "prev": 15.58,
+     "close": 16.71,
+     "chg": 7.25,
+     "capM": 550,
+     "inScreener": true,
+     "scr": 7.252883
+    },
+    {
+     "sym": "QNT",
+     "name": "Quantinuum Inc. - Class A Common Stock",
+     "exch": "Q",
+     "prev": 50.79,
+     "close": 54.4,
+     "chg": 7.11,
+     "capM": 2314,
+     "inScreener": true,
+     "scr": 7.1077
+    },
+    {
+     "sym": "RGTI",
+     "name": "Rigetti Computing, Inc.  - Common stock",
+     "exch": "Q",
+     "prev": 9.98,
+     "close": 10.69,
+     "chg": 7.11,
+     "capM": 3421,
+     "inScreener": true,
+     "scr": 7.114229
+    },
+    {
+     "sym": "CELC",
+     "name": "Celcuity Inc. - Common Stock",
+     "exch": "Q",
+     "prev": 61.24,
+     "close": 65.57,
+     "chg": 7.07,
+     "capM": 3008,
+     "inScreener": true,
+     "scr": 7.0705385
+    },
+    {
+     "sym": "PRAX",
+     "name": "Praxis Precision Medicines, Inc. - Common Stock",
+     "exch": "Q",
+     "prev": 363.1,
+     "close": 388.65,
+     "chg": 7.04,
+     "capM": 10149,
+     "inScreener": true,
+     "scr": 7.0366254
+    },
+    {
+     "sym": "FLNC",
+     "name": "Fluence Energy, Inc. - Class A Common Stock",
+     "exch": "Q",
+     "prev": 5.04,
+     "close": 5.39,
+     "chg": 6.94,
+     "capM": 722,
+     "inScreener": true,
+     "scr": 6.9444427
+    },
+    {
+     "sym": "YDES",
+     "name": "YD Bio Limited - Ordinary Shares",
+     "exch": "Q",
+     "prev": 6.69,
+     "close": 7.15,
+     "chg": 6.88,
+     "capM": 474,
+     "inScreener": true,
+     "scr": 6.8759346
+    },
+    {
+     "sym": "CBRS",
+     "name": "Cerebras Systems Inc. - Class A Common Stock",
+     "exch": "Q",
+     "prev": 102.03,
+     "close": 108.97,
+     "chg": 6.8,
+     "capM": 24794,
+     "inScreener": true,
+     "scr": 6.8019233
+    },
+    {
+     "sym": "IRLA",
+     "name": "IRulya Therapeutics Inc. - Common Stock",
+     "exch": "Q",
+     "prev": 59.01,
+     "close": 63.01,
+     "chg": 6.78,
+     "capM": 640,
+     "inScreener": true,
+     "scr": 6.778512
+    }
+   ],
+   "top30Down": [
+    {
+     "sym": "ABSI",
+     "name": "Absci Corporation - Common Stock",
+     "exch": "Q",
+     "prev": 10.28,
+     "close": 6.855,
+     "chg": -33.32,
+     "capM": 1776,
+     "inScreener": true,
+     "scr": -33.31712
+    },
+    {
+     "sym": "BGIN",
+     "name": "Bgin Blockchain Limited - Class A Ordinary Shares",
+     "exch": "Q",
+     "prev": 5.81,
+     "close": 4.49,
+     "chg": -22.72,
+     "capM": 657,
+     "inScreener": true,
+     "scr": -22.719452
+    },
+    {
+     "sym": "SLS",
+     "name": "SELLAS Life Sciences Group, Inc.  - Common Stock",
+     "exch": "Q",
+     "prev": 14.16,
+     "close": 11.38,
+     "chg": -19.63,
+     "capM": 3075,
+     "inScreener": true,
+     "scr": -19.604378
+    },
+    {
+     "sym": "AGXI",
+     "name": "Ace Green Holdings, Inc. - Common stock",
+     "exch": "Q",
+     "prev": 14.5,
+     "close": 12.14,
+     "chg": -16.28,
+     "capM": 472,
+     "inScreener": true,
+     "scr": -16.27586
+    },
+    {
+     "sym": "KMTS",
+     "name": "Kestra Medical Technologies, Ltd. - Common Stock",
+     "exch": "Q",
+     "prev": 28.61,
+     "close": 24.54,
+     "chg": -14.23,
+     "capM": 1704,
+     "inScreener": true,
+     "scr": -14.225795
+    },
+    {
+     "sym": "USAR",
+     "name": "USA Rare Earth, Inc. - Common Stock",
+     "exch": "Q",
+     "prev": 5.41,
+     "close": 4.69,
+     "chg": -13.31,
+     "capM": 2030,
+     "inScreener": true,
+     "scr": -13.308684
+    },
+    {
+     "sym": "TOP",
+     "name": "TOP Financial Group Limited - Class A Ordinary Shares",
+     "exch": "Q",
+     "prev": 17.31,
+     "close": 15.09,
+     "chg": -12.82,
+     "capM": 2141,
+     "inScreener": true,
+     "scr": -12.824953
+    },
+    {
+     "sym": "IAM",
+     "name": "Iambic Therapeutics, Inc. - Common Stock",
+     "exch": "Q",
+     "prev": 21.09,
+     "close": 18.52,
+     "chg": -12.19,
+     "capM": 1032,
+     "inScreener": true,
+     "scr": -12.185868
+    },
+    {
+     "sym": "SGP",
+     "name": "SpyGlass Pharma, Inc. - Common Stock",
+     "exch": "Q",
+     "prev": 32.38,
+     "close": 28.49,
+     "chg": -12.01,
+     "capM": 1083,
+     "inScreener": true,
+     "scr": -12.013593
+    },
+    {
+     "sym": "ACI",
+     "name": "Albertsons Companies, Inc. Class A Common Stock",
+     "exch": "N",
+     "prev": 11.92,
+     "close": 10.58,
+     "chg": -11.24,
+     "capM": 5608,
+     "inScreener": true,
+     "scr": -11.2416
+    },
+    {
+     "sym": "GRAL",
+     "name": "GRAIL, Inc. - Common Stock",
+     "exch": "Q",
+     "prev": 97.96,
+     "close": 87.0,
+     "chg": -11.19,
+     "capM": 4404,
+     "inScreener": true,
+     "scr": -11.18824
+    },
+    {
+     "sym": "WRBY",
+     "name": "Warby Parker Inc. Class A Common Stock",
+     "exch": "N",
+     "prev": 22.34,
+     "close": 19.92,
+     "chg": -10.83,
+     "capM": 2777,
+     "inScreener": true,
+     "scr": -10.8326
+    },
+    {
+     "sym": "VIRT",
+     "name": "Virtu Financial, Inc. Class A Common Stock",
+     "exch": "N",
+     "prev": 55.51,
+     "close": 49.65,
+     "chg": -10.56,
+     "capM": 4918,
+     "inScreener": true,
+     "scr": -10.5567
+    },
+    {
+     "sym": "FUN",
+     "name": "Six Flags Entertainment Corporation Common Stock New",
+     "exch": "N",
+     "prev": 9.53,
+     "close": 8.6,
+     "chg": -9.76,
+     "capM": 975,
+     "inScreener": true,
+     "scr": -9.75865
+    },
+    {
+     "sym": "BLMN",
+     "name": "Bloomin' Brands, Inc. - Common Stock",
+     "exch": "Q",
+     "prev": 10.61,
+     "close": 9.625,
+     "chg": -9.28,
+     "capM": 910,
+     "inScreener": true,
+     "scr": -9.283691
+    },
+    {
+     "sym": "ASPE",
+     "name": "Aspen Neuroscience, Inc. - Common Stock",
+     "exch": "Q",
+     "prev": 15.43,
+     "close": 14.03,
+     "chg": -9.07,
+     "capM": 457,
+     "inScreener": true,
+     "scr": -9.073237
+    },
+    {
+     "sym": "BALY",
+     "name": "Bally's Corporation Common Stock",
+     "exch": "N",
+     "prev": 6.43,
+     "close": 5.85,
+     "chg": -9.02,
+     "capM": 325,
+     "inScreener": true,
+     "scr": -9.02022
+    },
+    {
+     "sym": "TWFG",
+     "name": "TWFG, Inc. - Common Stock",
+     "exch": "Q",
+     "prev": 23.5,
+     "close": 21.39,
+     "chg": -8.98,
+     "capM": 303,
+     "inScreener": true,
+     "scr": -8.978726
+    },
+    {
+     "sym": "EYE",
+     "name": "National Vision Holdings, Inc. - Common Stock",
+     "exch": "Q",
+     "prev": 19.04,
+     "close": 17.35,
+     "chg": -8.88,
+     "capM": 1486,
+     "inScreener": true,
+     "scr": -8.876053
+    },
+    {
+     "sym": "CTEV",
+     "name": "Claritev Corporation Class A Common Stock",
+     "exch": "N",
+     "prev": 20.72,
+     "close": 18.91,
+     "chg": -8.74,
+     "capM": 354,
+     "inScreener": true,
+     "scr": -8.73552
+    },
+    {
+     "sym": "STRZ",
+     "name": "Starz Entertainment Corp. - Common Shares",
+     "exch": "Q",
+     "prev": 24.37,
+     "close": 22.25,
+     "chg": -8.7,
+     "capM": 421,
+     "inScreener": true,
+     "scr": -8.6992235
+    },
+    {
+     "sym": "DIN",
+     "name": "Dine Brands Global, Inc. Common Stock",
+     "exch": "N",
+     "prev": 37.41,
+     "close": 34.18,
+     "chg": -8.63,
+     "capM": 460,
+     "inScreener": true,
+     "scr": -8.63405
+    },
+    {
+     "sym": "DFH",
+     "name": "Dream Finders Homes, Inc. Class A Common Stock",
+     "exch": "N",
+     "prev": 7.8,
+     "close": 7.13,
+     "chg": -8.59,
+     "capM": 706,
+     "inScreener": true,
+     "scr": -8.58974
+    },
+    {
+     "sym": "ETRA",
+     "name": "Electra Therapeutics, Inc. - Common stock",
+     "exch": "Q",
+     "prev": 9.42,
+     "close": 8.62,
+     "chg": -8.49,
+     "capM": 592,
+     "inScreener": true,
+     "scr": -8.492571
+    },
+    {
+     "sym": "CTRN",
+     "name": "Citi Trends, Inc. - Common Stock",
+     "exch": "Q",
+     "prev": 36.6,
+     "close": 33.54,
+     "chg": -8.36,
+     "capM": 305,
+     "inScreener": true,
+     "scr": -8.36065
+    },
+    {
+     "sym": "WWB",
+     "name": "Windward Bio Group AG - Common shares",
+     "exch": "Q",
+     "prev": 26.74,
+     "close": 24.54,
+     "chg": -8.23,
+     "capM": 1593,
+     "inScreener": true,
+     "scr": -7.18608
+    },
+    {
+     "sym": "ZGN",
+     "name": "Ermenegildo Zegna N.V. Ordinary Shares",
+     "exch": "N",
+     "prev": 12.08,
+     "close": 11.09,
+     "chg": -8.2,
+     "capM": 3248,
+     "inScreener": true,
+     "scr": -8.19536
+    },
+    {
+     "sym": "WGO",
+     "name": "Winnebago Industries, Inc. Common Stock",
+     "exch": "N",
+     "prev": 25.65,
+     "close": 23.56,
+     "chg": -8.15,
+     "capM": 730,
+     "inScreener": true,
+     "scr": -8.14815
+    },
+    {
+     "sym": "ODD",
+     "name": "ODDITY Tech Ltd. - Class A Ordinary Shares",
+     "exch": "Q",
+     "prev": 12.06,
+     "close": 11.08,
+     "chg": -8.13,
+     "capM": 556,
+     "inScreener": true,
+     "scr": -8.12604
+    },
+    {
+     "sym": "VYX",
+     "name": "NCR Voyix Corporation Common Stock",
+     "exch": "N",
+     "prev": 8.73,
+     "close": 8.02,
+     "chg": -8.13,
+     "capM": 1186,
+     "inScreener": true,
+     "scr": -8.13286
+    }
+   ],
+   "cutFromUpAfterOPI": [
+    {
+     "sym": "WYFI",
+     "name": "WhiteFiber, Inc. - Ordinary Shares",
+     "exch": "Q",
+     "prev": 8.56,
+     "close": 9.14,
+     "chg": 6.78,
+     "capM": 388,
+     "inScreener": true,
+     "scr": 6.7756996
+    }
+   ]
+  }
+ },
+ "selection": {
+  "KR_up": {
+   "result": "selected",
+   "theme": "지역화폐 결제",
+   "relatedInTop30": [
+    {
+     "code": "294570",
+     "name": "쿠콘",
+     "rank": 1
+    },
+    {
+     "code": "052400",
+     "name": "코나아이",
+     "rank": 9
+    },
+    {
+     "code": "053580",
+     "name": "웹케시",
+     "rank": 2,
+     "note": "기사 4곳이 지역화폐 테마로 함께 거론해 종목 수에는 포함(3개)했으나 지역화폐 수요와의 구체적 연결을 기사로 확인하지 못해 답글에서는 제외"
+    }
+   ],
+   "relatedCount": 3,
+   "listedInReply": [
+    "코나아이",
+    "쿠콘"
+   ],
+   "outletCount": 4,
+   "event": {
+    "desc": "국회 본회의, 2027년도 예산안 수정안 가결 — 지역사랑상품권 발행 지원 예산 1조1500억원→2조5600억원",
+    "local": "2026-12-02 (KST, 본회의 가결; 시각 미상)",
+    "kst": "2026-12-02 (시각 미상)",
+    "sessionCloseKst": "2026-12-15T15:30:00+09:00",
+    "comparison": "날짜 기준으로 대상 정규장 종료 13일 전 발생 → 충족",
+    "eventSources": [
+     "https://www.newdaily.co.kr/site/data/html/2026/12/08/2026120850270.html (12/08, 기간 밖: 사건 시각 확인용)",
+     "https://www.newspim.com/news/view/20261203000253 (12/03, 기간 밖: 사건 시각 확인용)"
+    ]
+   },
+   "articles": [
+    {
+     "url": "https://www.widedaily.com/news/articleView.html?idxno=306457",
+     "outlet": "와이드경제",
+     "published": "2026-12-15T10:33+09:00",
+     "evidence": "쿠콘 강세; 지역화폐 테마 1위, 웹케시·코나아이 동반 상승; 배경으로 내년도 지역사랑상품권 발행 규모 확대·지원 예산 증액 기대, 결제 데이터·정산 인프라 수요; 신중론(실제 발행액·수수료 수익 확인 필요)"
+    },
+    {
+     "url": "https://www.widedaily.com/news/articleView.html?idxno=306456",
+     "outlet": "와이드경제",
+     "published": "2026-12-15T10:32+09:00",
+     "evidence": "웹케시 급등; 같은 매체로 1곳 계산"
+    },
+    {
+     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16301349",
+     "outlet": "톱스타뉴스",
+     "published": "2026-12-15T14:40+09:00",
+     "evidence": "지역화폐 지원 예산 확대에 따른 결제시장 성장 기대 + 쿠콘 14일 신사업 전략; 쿠콘=금융 데이터·결제 인프라 공급; 갤럭시아머니트리·코나아이 상승 언급"
+    },
+    {
+     "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9609",
+     "outlet": "머니스톰",
+     "published": "2026-12-15T15:37+09:00",
+     "evidence": "코나아이 급등; 지역화폐 플랫폼 운영사, 국회 지원 예산 두 배 이상 확대로 플랫폼 결제액 증가 기대; 한준호 행안부 장관 관련 정치 테마도 거론"
+    },
+    {
+     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514420",
+     "outlet": "핀포인트뉴스",
+     "published": "2026-12-15T16:47+09:00",
+     "evidence": "쿠콘·웹케시 강세는 지역화폐 사업 확대 기대와 맞물림; 정부 지역사랑상품권 지원 확대가 결제·정산 시스템 수요로 이어질 수 있다는 전망"
+    }
+   ],
+   "caveatSources": [
+    "widedaily 306457 (신중론)",
+    "topstarnews 16301349/widedaily 306457 (쿠콘 자체 전략)",
+    "moneystorm 9609 (신임 행안부 장관 관련 기대)"
+   ],
+   "rejectedAlternatives": "핀포인트 514518은 같은 상승을 스테이블코인 제도화 기대로 설명(쿠콘·더즌) — 공통 사건 명시 부족으로 후보 불채택"
+  },
+  "KR_down": {
+   "result": "none",
+   "candidates": [
+    {
+     "theme": "은행·금융지주",
+     "stocks": [
+      "하나금융지주(23)",
+      "신한지주(27)"
+     ],
+     "reason": "파이낸셜뉴스는 엔스케일발 AI 자금난 우려·외국인 매도·증안펀드 출자 부담, 한국경제는 장단기 금리차 축소를 원인으로 제시. 애널리스트도 직접 관련 없는 수급 요인이라 설명 → 공통 구체 사건 부재·수급/심리 설명으로 불인정",
+     "urls": [
+      "https://www.fnnews.com/news/202612151811243632",
+      "https://www.hankyung.com/article/2026121519271"
+     ]
+    },
+    {
+     "theme": "정보보안",
+     "stocks": [
+      "이글루",
+      "드림시큐리티",
+      "이스트소프트",
+      "에스에스알",
+      "아톤"
+     ],
+     "reason": "당일 하락의 구체적 사건 기사 없음"
+    }
+   ]
+  },
+  "US_up": {
+   "result": "none",
+   "candidates": [
+    {
+     "theme": "양자컴퓨팅",
+     "stocks": [
+      "IQMX(9)",
+      "INFQ(20)",
+      "QNT(23)",
+      "RGTI(24)"
+     ],
+     "reason": "Motley Fool·MarketBeat 등 기사에 당일 상승 원인 사건 없음"
+    },
+    {
+     "theme": "클라우드/CDN",
+     "stocks": [
+      "NET",
+      "FSLY"
+     ],
+     "reason": "NET은 AI 인프라 계약, FSLY는 Gartner 선정·반등 — 서로 다른 개별 재료"
+    }
+   ]
+  },
+  "US_down": {
+   "result": "none",
+   "candidates": [
+    {
+     "theme": "안경 소매",
+     "stocks": [
+      "WRBY",
+      "EYE"
+     ],
+     "reason": "Seeking Alpha: 회사 발표 없이 시장 약세 동반 하락 — 구체 사건 없음"
+    },
+    {
+     "theme": "외식",
+     "stocks": [
+      "BLMN",
+      "DIN"
+     ],
+     "reason": "당일 원인 기사 없음"
+    }
+   ]
+  }
+ },
+ "korean": {
+  "parent": "📊 **Daily Theme Brief** | 2026-12-16 (수)\n_최근 24시간 마감 정규장·뉴스 · 12/15 07:00 ~ 12/16 07:00 KST_\n\n🇰🇷 **한국**\n_대상 정규장: 2026-12-15 (현지 거래일)_\n📈 **상승 · 지역화폐 결제**\n• 국회가 내년 지역사랑상품권 발행 지원 예산을 두 배 이상 늘려 확정했다.\n• 결제·정산 수요 확대 기대가 다시 부각되며 지역화폐 플랫폼·결제 데이터주가 함께 올랐다.\n\n📉 **하락** · 조건을 충족한 하락 테마 없음\n\n🇺🇸 **미국**\n_대상 정규장: 2026-12-15 (현지 거래일)_\n📈 **상승** · 조건을 충족한 상승 테마 없음\n\n📉 **하락** · 조건을 충족한 하락 테마 없음\n\n🧵 자세한 내용은 스레드에서 확인",
+  "replies": {
+   "KR_up": "🇰🇷 **한국 · 지역화폐 결제** 📈 상승\n_대상 정규장: 2026-12-15 (현지 거래일)_\n\n**테마 한눈에**\n• 지자체가 발행하는 지역사랑상품권의 발행·결제·정산 시스템을 운영하는 사업이다.\n\n**관련 종목**\n• 코나아이 — 지역화폐 플랫폼을 운영해 발행 규모가 늘면 플랫폼 결제액이 함께 늘어나는 구조다.\n• 쿠콘 — 금융 데이터와 결제 인프라를 공급해 지역화폐 결제·정산 데이터 처리 수요와 연결된다.\n\n**함께 볼 점**\n• 쿠콘은 전날 발표한 자체 신사업 전략, 코나아이는 신임 행안부 장관 관련 기대도 함께 거론됐다.\n• 예산 확대가 실제 지자체 발행액과 기업 수수료 수익으로 이어지는지 확인이 필요하다는 지적이 나왔다."
+  }
+ },
+ "english": {
+  "parent": "📚 **Daily Theme English Brief** | 2026-12-16 (수)\n_최근 24시간 마감 정규장·뉴스 · 12/15 07:00 ~ 12/16 07:00 KST_\n\n🇰🇷 **Korea / 한국**\n_대상 정규장: 2026-12-15 (현지 거래일)_\n📈 **Up · Local currency payments / 상승 · 지역화폐 결제**\n• The National Assembly finalized next year's budget to support local gift vouchers, more than doubling it.\n  _국회가 내년 지역사랑상품권 발행 지원 예산을 두 배 이상 늘려 확정했다._\n• As hopes for more payment and settlement demand resurfaced, local currency platform and payment data stocks rose together.\n  _결제·정산 수요 확대 기대가 다시 부각되며 지역화폐 플랫폼·결제 데이터주가 함께 올랐다._\n\n📉 **Down / 하락** · No falling theme met the criteria / 조건을 충족한 하락 테마 없음\n\n🇺🇸 **US / 미국**\n_대상 정규장: 2026-12-15 (현지 거래일)_\n📈 **Up / 상승** · No rising theme met the criteria / 조건을 충족한 상승 테마 없음\n\n📉 **Down / 하락** · No falling theme met the criteria / 조건을 충족한 하락 테마 없음\n\n🧵 Theme details in threads / 자세한 내용은 스레드에서 확인",
+  "replies": {
+   "KR_up": "🇰🇷 **Korea · Local currency payments / 한국 · 지역화폐 결제** 📈 Up / 상승\n_대상 정규장: 2026-12-15 (현지 거래일)_\n\n**Theme at a glance / 테마 한눈에**\n• Businesses that run issuance, payment and settlement systems for local gift vouchers issued by local governments.\n  _지자체가 발행하는 지역사랑상품권의 발행·결제·정산 시스템을 운영하는 사업이다._\n\n**Related stocks / 관련 종목**\n• KONA I — It runs a local currency platform, so its payment volume grows as voucher issuance expands.\n  _코나아이 — 지역화폐 플랫폼을 운영해 발행 규모가 늘면 플랫폼 결제액이 함께 늘어나는 구조다._\n• Coocon — It supplies financial data and payment infrastructure, linking it to demand for processing local currency payments and settlements.\n  _쿠콘 — 금융 데이터와 결제 인프라를 공급해 지역화폐 결제·정산 데이터 처리 수요와 연결된다._\n\n**Points to watch / 함께 볼 점**\n• Coocon's own new business strategy unveiled the previous day, and hopes tied to the new interior minister for KONA I, were also cited.\n  _쿠콘은 전날 발표한 자체 신사업 전략, 코나아이는 신임 행안부 장관 관련 기대도 함께 거론됐다._\n• Some pointed out the need to check whether the bigger budget leads to actual local issuance and corporate fee income.\n  _예산 확대가 실제 지자체 발행액과 기업 수수료 수익으로 이어지는지 확인이 필요하다는 지적이 나왔다._\n\n📝 `payment volume` 결제액 · `pointed out` (point out) 지적했다 · `fee income` 수수료 수익"
+  }
+ },
+ "keyExpressions": {
+  "KR_up": [
+   "payment volume",
+   "pointed out (point out)",
+   "fee income"
+  ]
+ },
+ "messages": {
+  "theme": {
+   "parent": "📊 **Daily Theme Brief** | 2026-12-16 (수)\n_최근 24시간 마감 정규장·뉴스 · 12/15 07:00 ~ 12/16 07:00 KST_\n\n🇰🇷 **한국**\n_대상 정규장: 2026-12-15 (현지 거래일)_\n📈 **상승 · 지역화폐 결제**\n• 국회가 내년 지역사랑상품권 발행 지원 예산을 두 배 이상 늘려 확정했다.\n• 결제·정산 수요 확대 기대가 다시 부각되며 지역화폐 플랫폼·결제 데이터주가 함께 올랐다.\n\n📉 **하락** · 조건을 충족한 하락 테마 없음\n\n🇺🇸 **미국**\n_대상 정규장: 2026-12-15 (현지 거래일)_\n📈 **상승** · 조건을 충족한 상승 테마 없음\n\n📉 **하락** · 조건을 충족한 하락 테마 없음\n\n🧵 자세한 내용은 스레드에서 확인",
+   "replies": {
+    "KR_up": "🇰🇷 **한국 · 지역화폐 결제** 📈 상승\n_대상 정규장: 2026-12-15 (현지 거래일)_\n\n**테마 한눈에**\n• 지자체가 발행하는 지역사랑상품권의 발행·결제·정산 시스템을 운영하는 사업이다.\n\n**관련 종목**\n• 코나아이 — 지역화폐 플랫폼을 운영해 발행 규모가 늘면 플랫폼 결제액이 함께 늘어나는 구조다.\n• 쿠콘 — 금융 데이터와 결제 인프라를 공급해 지역화폐 결제·정산 데이터 처리 수요와 연결된다.\n\n**함께 볼 점**\n• 쿠콘은 전날 발표한 자체 신사업 전략, 코나아이는 신임 행안부 장관 관련 기대도 함께 거론됐다.\n• 예산 확대가 실제 지자체 발행액과 기업 수수료 수익으로 이어지는지 확인이 필요하다는 지적이 나왔다."
+   }
+  },
+  "english": {
+   "parent": "📚 **Daily Theme English Brief** | 2026-12-16 (수)\n_최근 24시간 마감 정규장·뉴스 · 12/15 07:00 ~ 12/16 07:00 KST_\n\n🇰🇷 **Korea / 한국**\n_대상 정규장: 2026-12-15 (현지 거래일)_\n📈 **Up · Local currency payments / 상승 · 지역화폐 결제**\n• The National Assembly finalized next year's budget to support local gift vouchers, more than doubling it.\n  _국회가 내년 지역사랑상품권 발행 지원 예산을 두 배 이상 늘려 확정했다._\n• As hopes for more payment and settlement demand resurfaced, local currency platform and payment data stocks rose together.\n  _결제·정산 수요 확대 기대가 다시 부각되며 지역화폐 플랫폼·결제 데이터주가 함께 올랐다._\n\n📉 **Down / 하락** · No falling theme met the criteria / 조건을 충족한 하락 테마 없음\n\n🇺🇸 **US / 미국**\n_대상 정규장: 2026-12-15 (현지 거래일)_\n📈 **Up / 상승** · No rising theme met the criteria / 조건을 충족한 상승 테마 없음\n\n📉 **Down / 하락** · No falling theme met the criteria / 조건을 충족한 하락 테마 없음\n\n🧵 Theme details in threads / 자세한 내용은 스레드에서 확인",
+   "replies": {
+    "KR_up": "🇰🇷 **Korea · Local currency payments / 한국 · 지역화폐 결제** 📈 Up / 상승\n_대상 정규장: 2026-12-15 (현지 거래일)_\n\n**Theme at a glance / 테마 한눈에**\n• Businesses that run issuance, payment and settlement systems for local gift vouchers issued by local governments.\n  _지자체가 발행하는 지역사랑상품권의 발행·결제·정산 시스템을 운영하는 사업이다._\n\n**Related stocks / 관련 종목**\n• KONA I — It runs a local currency platform, so its payment volume grows as voucher issuance expands.\n  _코나아이 — 지역화폐 플랫폼을 운영해 발행 규모가 늘면 플랫폼 결제액이 함께 늘어나는 구조다._\n• Coocon — It supplies financial data and payment infrastructure, linking it to demand for processing local currency payments and settlements.\n  _쿠콘 — 금융 데이터와 결제 인프라를 공급해 지역화폐 결제·정산 데이터 처리 수요와 연결된다._\n\n**Points to watch / 함께 볼 점**\n• Coocon's own new business strategy unveiled the previous day, and hopes tied to the new interior minister for KONA I, were also cited.\n  _쿠콘은 전날 발표한 자체 신사업 전략, 코나아이는 신임 행안부 장관 관련 기대도 함께 거론됐다._\n• Some pointed out the need to check whether the bigger budget leads to actual local issuance and corporate fee income.\n  _예산 확대가 실제 지자체 발행액과 기업 수수료 수익으로 이어지는지 확인이 필요하다는 지적이 나왔다._\n\n📝 `payment volume` 결제액 · `pointed out` (point out) 지적했다 · `fee income` 수수료 수익"
+   }
+  }
+ },
+ "verification": {
+  "lengths": {
+   "theme.parent": 394,
+   "theme.KR_up": 359,
+   "english.parent": 836,
+   "english.KR_up": 1161
+  },
+  "koreanLinesMatchEnglishChannel": true,
+  "expressionsInBody": true,
+  "noLinksOrPriceNumbers": true,
+  "verified": true
+ },
+ "posted": {
+  "theme": {},
+  "english": {}
+ }
+}
