@@ -2484,8 +2484,18 @@
   "verified": true
  },
  "posted": {
-  "theme": {},
-  "english": {}
+  "theme": {
+   "channel": "C0CDFHG8PL7",
+   "parent_ts": "1797459115.196079",
+   "KR_up_ts": "1797459118.637159",
+   "US_up_ts": "1797459121.860159"
+  },
+  "english": {
+   "channel": "C0CMAQC3C0N",
+   "parent_ts": "1797459127.332379",
+   "KR_up_ts": "1797459132.630159",
+   "US_up_ts": "1797459137.517889"
+  }
  },
  "errors": []
 }
