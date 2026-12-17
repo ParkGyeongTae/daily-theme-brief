@@ -1,0 +1,1708 @@
+{
+ "briefing_date": "2026-12-18",
+ "period_kst": [
+  "2026-12-17T07:00+09:00",
+  "2026-12-18T07:00+09:00"
+ ],
+ "markets": {
+  "KR": {
+   "traded": true,
+   "trading_date": "2026-12-17",
+   "session_close_kst": "2026-12-17T15:30+09:00",
+   "source": {
+    "list_api": "https://stock.naver.com/api/stockSecurity/individual-stocks/v3/domestic?listingType=marketCapDesc&exchangeType=krx&index={0..27}&size=100",
+    "daily_api": "https://stock.naver.com/api/stockSecurity/items/v2/domestic/{code}/daily-prices?size=5",
+    "price_field": "regularMarketClosingPrice (2026-12-17 vs 직전 거래일 2026-12-16)",
+    "totalCount": 2773,
+    "unique_items": 2773,
+    "markets": "KOSPI 936 + KOSDAQ 1837 (stockEndType 모두 stock)"
+   },
+   "exclusions": {
+    "preferred": 111,
+    "spac_by_name": 67,
+    "spac_note": "종목명 스팩 기준으로 후보 제외, 종목 정보 개별 확인은 미실시 — 상·하위 30 내 스팩 없음",
+    "basis_mismatch_excluded": {
+     "021040": "basePrice(1760)≠직전 정규장 종가(880), 거래정지 후 재개·기준가 조정 사유 미확인",
+     "014130": "basePrice(1874)≠직전 정규장 종가(2420), 기준가 조정 사유 미확인",
+     "024850": "basePrice(16480)≠직전 정규장 종가(17300), 기준가 조정 사유 미확인"
+    },
+    "trading_halted_zero_change": [
+     [
+      "011810",
+      "STX"
+     ],
+     [
+      "182400",
+      "엔케이젠바이오텍코리아"
+     ],
+     [
+      "377460",
+      "큐에이드"
+     ],
+     [
+      "001470",
+      "삼부토건"
+     ],
+     [
+      "000300",
+      "DH오토넥스"
+     ],
+     [
+      "245620",
+      "EDGC"
+     ],
+     [
+      "041590",
+      "플래스크"
+     ],
+     [
+      "119650",
+      "KC코트렐"
+     ],
+     [
+      "066790",
+      "씨씨에스"
+     ],
+     [
+      "080720",
+      "한국유니온제약"
+     ],
+     [
+      "001840",
+      "이화공영"
+     ],
+     [
+      "217480",
+      "에스디생명공학"
+     ],
+     [
+      "011000",
+      "진원생명과학"
+     ],
+     [
+      "074610",
+      "이엔플러스"
+     ],
+     [
+      "043220",
+      "티에스넥스젠"
+     ],
+     [
+      "009310",
+      "참엔지니어링"
+     ],
+     [
+      "241820",
+      "피씨엘"
+     ],
+     [
+      "352770",
+      "셀레스트라"
+     ],
+     [
+      "054180",
+      "중앙오션"
+     ],
+     [
+      "106080",
+      "케이이엠텍"
+     ],
+     [
+      "145210",
+      "다이나믹디자인"
+     ]
+    ],
+    "delisting_liquidation": "상·하위 30 종목 모두 tradableStatusCode=ok, 정리매매 종목 미발견"
+   },
+   "ranked_count": 2592,
+   "top30_up": [
+    {
+     "code": "123840",
+     "name": "뉴온",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 1170.0,
+     "close": 1521.0,
+     "pct": 30.0,
+     "tradable": "ok",
+     "rank": 1
+    },
+    {
+     "code": "122350",
+     "name": "삼기",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 1667.0,
+     "close": 2165.0,
+     "pct": 29.87,
+     "tradable": "ok",
+     "rank": 2
+    },
+    {
+     "code": "033240",
+     "name": "자화전자",
+     "market": "KOSPI",
+     "prev_date": "2026-12-16",
+     "prev_close": 16560.0,
+     "close": 21500.0,
+     "pct": 29.83,
+     "tradable": "ok",
+     "rank": 3
+    },
+    {
+     "code": "418620",
+     "name": "E8",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 1629.0,
+     "close": 2115.0,
+     "pct": 29.83,
+     "tradable": "ok",
+     "rank": 4
+    },
+    {
+     "code": "136540",
+     "name": "윈스테크넷",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 18720.0,
+     "close": 23700.0,
+     "pct": 26.6,
+     "tradable": "ok",
+     "rank": 5
+    },
+    {
+     "code": "273060",
+     "name": "와이즈버즈",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 6930.0,
+     "close": 8770.0,
+     "pct": 26.55,
+     "tradable": "ok",
+     "rank": 6
+    },
+    {
+     "code": "053800",
+     "name": "안랩",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 245000.0,
+     "close": 308000.0,
+     "pct": 25.71,
+     "tradable": "ok",
+     "rank": 7
+    },
+    {
+     "code": "016800",
+     "name": "퍼시스",
+     "market": "KOSPI",
+     "prev_date": "2026-12-16",
+     "prev_close": 23500.0,
+     "close": 29000.0,
+     "pct": 23.4,
+     "tradable": "ok",
+     "rank": 8
+    },
+    {
+     "code": "0091L0",
+     "name": "엔키화이트햇",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 64700.0,
+     "close": 79800.0,
+     "pct": 23.34,
+     "tradable": "ok",
+     "rank": 9
+    },
+    {
+     "code": "196700",
+     "name": "웹스",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 1332.0,
+     "close": 1622.0,
+     "pct": 21.77,
+     "tradable": "ok",
+     "rank": 10
+    },
+    {
+     "code": "257370",
+     "name": "피엔티엠에스",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 1400.0,
+     "close": 1685.0,
+     "pct": 20.36,
+     "tradable": "ok",
+     "rank": 11
+    },
+    {
+     "code": "122640",
+     "name": "예스티",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 25650.0,
+     "close": 30650.0,
+     "pct": 19.49,
+     "tradable": "ok",
+     "rank": 12
+    },
+    {
+     "code": "059090",
+     "name": "미코",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 21350.0,
+     "close": 25400.0,
+     "pct": 18.97,
+     "tradable": "ok",
+     "rank": 13
+    },
+    {
+     "code": "0147B0",
+     "name": "래블업",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 15160.0,
+     "close": 17870.0,
+     "pct": 17.88,
+     "tradable": "ok",
+     "rank": 14
+    },
+    {
+     "code": "118000",
+     "name": "메타케어",
+     "market": "KOSPI",
+     "prev_date": "2026-12-16",
+     "prev_close": 907.0,
+     "close": 1069.0,
+     "pct": 17.86,
+     "tradable": "ok",
+     "rank": 15
+    },
+    {
+     "code": "170790",
+     "name": "파이오링크",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 19490.0,
+     "close": 22750.0,
+     "pct": 16.73,
+     "tradable": "ok",
+     "rank": 16
+    },
+    {
+     "code": "101000",
+     "name": "KS인더스트리",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 718.0,
+     "close": 836.0,
+     "pct": 16.43,
+     "tradable": "ok",
+     "rank": 17
+    },
+    {
+     "code": "085910",
+     "name": "네오티스",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 9980.0,
+     "close": 11600.0,
+     "pct": 16.23,
+     "tradable": "ok",
+     "rank": 18
+    },
+    {
+     "code": "025770",
+     "name": "한국정보통신",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 10240.0,
+     "close": 11840.0,
+     "pct": 15.62,
+     "tradable": "ok",
+     "rank": 19
+    },
+    {
+     "code": "001450",
+     "name": "현대해상",
+     "market": "KOSPI",
+     "prev_date": "2026-12-16",
+     "prev_close": 38650.0,
+     "close": 44500.0,
+     "pct": 15.14,
+     "tradable": "ok",
+     "rank": 20
+    },
+    {
+     "code": "179530",
+     "name": "애드바이오텍",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 876.0,
+     "close": 1002.0,
+     "pct": 14.38,
+     "tradable": "ok",
+     "rank": 21
+    },
+    {
+     "code": "950130",
+     "name": "엑세스바이오",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 2475.0,
+     "close": 2820.0,
+     "pct": 13.94,
+     "tradable": "ok",
+     "rank": 22
+    },
+    {
+     "code": "032620",
+     "name": "GC메디아이",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 3570.0,
+     "close": 4065.0,
+     "pct": 13.87,
+     "tradable": "ok",
+     "rank": 23
+    },
+    {
+     "code": "115180",
+     "name": "큐리언트",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 18510.0,
+     "close": 21050.0,
+     "pct": 13.72,
+     "tradable": "ok",
+     "rank": 24
+    },
+    {
+     "code": "095610",
+     "name": "테스",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 88500.0,
+     "close": 100200.0,
+     "pct": 13.22,
+     "tradable": "ok",
+     "rank": 25
+    },
+    {
+     "code": "078860",
+     "name": "아이오케이이엔엠",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 5220.0,
+     "close": 5910.0,
+     "pct": 13.22,
+     "tradable": "ok",
+     "rank": 26
+    },
+    {
+     "code": "053610",
+     "name": "프로텍",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 72000.0,
+     "close": 81500.0,
+     "pct": 13.19,
+     "tradable": "ok",
+     "rank": 27
+    },
+    {
+     "code": "0053F0",
+     "name": "티앤이코리아",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 22100.0,
+     "close": 25000.0,
+     "pct": 13.12,
+     "tradable": "ok",
+     "rank": 28
+    },
+    {
+     "code": "042510",
+     "name": "라온시큐어",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 24150.0,
+     "close": 27300.0,
+     "pct": 13.04,
+     "tradable": "ok",
+     "rank": 29
+    },
+    {
+     "code": "060480",
+     "name": "국일신동",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 799.0,
+     "close": 903.0,
+     "pct": 13.02,
+     "tradable": "ok",
+     "rank": 30
+    }
+   ],
+   "top30_down": [
+    {
+     "code": "060900",
+     "name": "에이전트AI",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 3020.0,
+     "close": 2400.0,
+     "pct": -20.53,
+     "tradable": "ok",
+     "rank": 1
+    },
+    {
+     "code": "038060",
+     "name": "루멘스바이오스",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 4695.0,
+     "close": 3840.0,
+     "pct": -18.21,
+     "tradable": "ok",
+     "rank": 2
+    },
+    {
+     "code": "252500",
+     "name": "세화피앤씨",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 2180.0,
+     "close": 1819.0,
+     "pct": -16.56,
+     "tradable": "ok",
+     "rank": 3
+    },
+    {
+     "code": "493330",
+     "name": "지에프아이",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 12570.0,
+     "close": 10560.0,
+     "pct": -15.99,
+     "tradable": "ok",
+     "rank": 4
+    },
+    {
+     "code": "220100",
+     "name": "퓨쳐켐",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 7100.0,
+     "close": 6020.0,
+     "pct": -15.21,
+     "tradable": "ok",
+     "rank": 5
+    },
+    {
+     "code": "263750",
+     "name": "펄어비스",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 33300.0,
+     "close": 28400.0,
+     "pct": -14.71,
+     "tradable": "ok",
+     "rank": 6
+    },
+    {
+     "code": "469750",
+     "name": "아이비젼웍스",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 4205.0,
+     "close": 3600.0,
+     "pct": -14.39,
+     "tradable": "ok",
+     "rank": 7
+    },
+    {
+     "code": "088340",
+     "name": "유라클",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 7810.0,
+     "close": 6770.0,
+     "pct": -13.32,
+     "tradable": "ok",
+     "rank": 8
+    },
+    {
+     "code": "187790",
+     "name": "나노",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 2185.0,
+     "close": 1930.0,
+     "pct": -11.67,
+     "tradable": "ok",
+     "rank": 9
+    },
+    {
+     "code": "445680",
+     "name": "큐리옥스바이오시스템즈",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 47300.0,
+     "close": 41900.0,
+     "pct": -11.42,
+     "tradable": "ok",
+     "rank": 10
+    },
+    {
+     "code": "079160",
+     "name": "CJ CGV",
+     "market": "KOSPI",
+     "prev_date": "2026-12-16",
+     "prev_close": 5330.0,
+     "close": 4760.0,
+     "pct": -10.69,
+     "tradable": "ok",
+     "rank": 11
+    },
+    {
+     "code": "340360",
+     "name": "다보링크",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 256.0,
+     "close": 230.0,
+     "pct": -10.16,
+     "tradable": "ok",
+     "rank": 12
+    },
+    {
+     "code": "370090",
+     "name": "퓨런티어",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 6070.0,
+     "close": 5470.0,
+     "pct": -9.88,
+     "tradable": "ok",
+     "rank": 13
+    },
+    {
+     "code": "448900",
+     "name": "한국피아이엠",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 102800.0,
+     "close": 92700.0,
+     "pct": -9.82,
+     "tradable": "ok",
+     "rank": 14
+    },
+    {
+     "code": "032580",
+     "name": "피델릭스",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 4205.0,
+     "close": 3795.0,
+     "pct": -9.75,
+     "tradable": "ok",
+     "rank": 15
+    },
+    {
+     "code": "127120",
+     "name": "제이에스링크",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 22300.0,
+     "close": 20200.0,
+     "pct": -9.42,
+     "tradable": "ok",
+     "rank": 16
+    },
+    {
+     "code": "403850",
+     "name": "더핑크퐁컴퍼니",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 14230.0,
+     "close": 13010.0,
+     "pct": -8.57,
+     "tradable": "ok",
+     "rank": 17
+    },
+    {
+     "code": "082920",
+     "name": "비츠로셀",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 25050.0,
+     "close": 22950.0,
+     "pct": -8.38,
+     "tradable": "ok",
+     "rank": 18
+    },
+    {
+     "code": "060250",
+     "name": "NHN KCP",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 16050.0,
+     "close": 14720.0,
+     "pct": -8.29,
+     "tradable": "ok",
+     "rank": 19
+    },
+    {
+     "code": "115530",
+     "name": "씨엔플러스",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 1964.0,
+     "close": 1804.0,
+     "pct": -8.15,
+     "tradable": "ok",
+     "rank": 20
+    },
+    {
+     "code": "272450",
+     "name": "진에어",
+     "market": "KOSPI",
+     "prev_date": "2026-12-16",
+     "prev_close": 9000.0,
+     "close": 8290.0,
+     "pct": -7.89,
+     "tradable": "ok",
+     "rank": 21
+    },
+    {
+     "code": "377300",
+     "name": "카카오페이",
+     "market": "KOSPI",
+     "prev_date": "2026-12-16",
+     "prev_close": 35850.0,
+     "close": 33100.0,
+     "pct": -7.67,
+     "tradable": "ok",
+     "rank": 22
+    },
+    {
+     "code": "458350",
+     "name": "에스팀",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 2635.0,
+     "close": 2440.0,
+     "pct": -7.4,
+     "tradable": "ok",
+     "rank": 23
+    },
+    {
+     "code": "032860",
+     "name": "더라미",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 2840.0,
+     "close": 2635.0,
+     "pct": -7.22,
+     "tradable": "ok",
+     "rank": 24
+    },
+    {
+     "code": "438700",
+     "name": "버넥트",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 2200.0,
+     "close": 2045.0,
+     "pct": -7.05,
+     "tradable": "ok",
+     "rank": 25
+    },
+    {
+     "code": "464080",
+     "name": "에스오에스랩",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 10150.0,
+     "close": 9440.0,
+     "pct": -7.0,
+     "tradable": "ok",
+     "rank": 26
+    },
+    {
+     "code": "950250",
+     "name": "테라뷰",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 2100.0,
+     "close": 1953.0,
+     "pct": -7.0,
+     "tradable": "ok",
+     "rank": 27
+    },
+    {
+     "code": "085810",
+     "name": "알티캐스트",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 1250.0,
+     "close": 1163.0,
+     "pct": -6.96,
+     "tradable": "ok",
+     "rank": 28
+    },
+    {
+     "code": "201490",
+     "name": "미투온",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 2575.0,
+     "close": 2400.0,
+     "pct": -6.8,
+     "tradable": "ok",
+     "rank": 29
+    },
+    {
+     "code": "046390",
+     "name": "삼화네트웍스",
+     "market": "KOSDAQ",
+     "prev_date": "2026-12-16",
+     "prev_close": 1733.0,
+     "close": 1617.0,
+     "pct": -6.69,
+     "tradable": "ok",
+     "rank": 30
+    }
+   ]
+  },
+  "US": {
+   "traded": true,
+   "trading_date": "2026-12-17",
+   "session_close_et": "2026-12-17T16:00-05:00",
+   "session_close_kst": "2026-12-18T06:00+09:00",
+   "source": {
+    "screener": "yfinance.screen EquityQuery(exchange in NMS,NYQ,NGM,NCM; intradaymarketcap>=2e8; intradayprice>=3), sortField=percentchange, 500 per direction (total 3806)",
+    "price_field": "Yahoo daily Close (auto_adjust=False) 2026-12-17 vs 2026-12-16",
+    "symbol_check": "nasdaqtraded.txt (Nasdaq Trader)"
+   },
+   "floor": "직전 종가>=5 USD, 직전 종가×sharesOutstanding>=3억 USD",
+   "floor_results": {
+    "up_below_floor_in_scanned": 108,
+    "down_below_floor_in_scanned": 53,
+    "no_shares": [
+     "BHR-PD",
+     "BPYPP",
+     "OAK-PB",
+     "SRG-PA",
+     "SLG-PI",
+     "GOODO",
+     "KIM-PM"
+    ],
+    "excluded": [
+     [
+      "WSO-B",
+      "not in nasdaqtrader / etf",
+      null
+     ],
+     [
+      "LEN-B",
+      "not in nasdaqtrader / etf",
+      null
+     ],
+     [
+      "CAPL",
+      "unit/warrant/right",
+      "CrossAmerica Partners LP Common Units representing limited partner interests"
+     ],
+     [
+      "RFAIU",
+      "unit/warrant/right",
+      "RF Acquisition Corp II - Unit"
+     ],
+     [
+      "SOR",
+      "Source Capital — 폐쇄형 펀드"
+     ]
+    ]
+   },
+   "top30_up": [
+    {
+     "sym": "WOLF",
+     "name": "Wolfspeed, Inc.",
+     "exch": "NYQ",
+     "ntname": "Wolfspeed, Inc. Common Stock New",
+     "prev_date": "2026-12-16",
+     "prev_close": 21.64,
+     "close": 29.58,
+     "pct": 36.69,
+     "mcap_prev": 1160,
+     "rank": 1
+    },
+    {
+     "sym": "BLSM",
+     "name": "BlossomHill Therapeutics, Inc.",
+     "exch": "NMS",
+     "ntname": "BlossomHill Therapeutics, Inc. - Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 9.99,
+     "close": 13.0,
+     "pct": 30.13,
+     "mcap_prev": 318,
+     "rank": 2
+    },
+    {
+     "sym": "IAM",
+     "name": "Iambic Therapeutics, Inc.",
+     "exch": "NMS",
+     "ntname": "Iambic Therapeutics, Inc. - Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 18.83,
+     "close": 24.46,
+     "pct": 29.9,
+     "mcap_prev": 921,
+     "rank": 3
+    },
+    {
+     "sym": "IA",
+     "name": "Innovative Aerosystems, Inc.",
+     "exch": "NMS",
+     "ntname": "Innovative Solutions and Support, Inc. - Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 20.08,
+     "close": 25.98,
+     "pct": 29.38,
+     "mcap_prev": 359,
+     "rank": 4
+    },
+    {
+     "sym": "LIS",
+     "name": "LIS Technologies Inc. Common Stock",
+     "exch": "NGM",
+     "ntname": "LIS Technologies Inc. - Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 7.03,
+     "close": 9.03,
+     "pct": 28.45,
+     "mcap_prev": 526,
+     "rank": 5
+    },
+    {
+     "sym": "BOT",
+     "name": "Robostrategy, Inc.",
+     "exch": "NGM",
+     "ntname": "RoboStrategy, Inc. - Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 19.47,
+     "close": 24.54,
+     "pct": 26.04,
+     "mcap_prev": 477,
+     "rank": 6
+    },
+    {
+     "sym": "AGLT",
+     "name": "Agility Robotics, Inc.",
+     "exch": "NGM",
+     "ntname": "Agility Robotics, Inc. - Ordinary Shares",
+     "prev_date": "2026-12-16",
+     "prev_close": 10.28,
+     "close": 12.73,
+     "pct": 23.83,
+     "mcap_prev": 2489,
+     "rank": 7
+    },
+    {
+     "sym": "QMCO",
+     "name": "Quantum Corporation",
+     "exch": "NGM",
+     "ntname": "Quantum Corporation - Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 15.94,
+     "close": 18.71,
+     "pct": 17.38,
+     "mcap_prev": 631,
+     "rank": 8
+    },
+    {
+     "sym": "BMNR",
+     "name": "Bitmine Immersion Technologies, Inc.",
+     "exch": "NYQ",
+     "ntname": "BitMine Immersion Technologies, Inc. Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 10.66,
+     "close": 12.51,
+     "pct": 17.35,
+     "mcap_prev": 6678,
+     "rank": 9
+    },
+    {
+     "sym": "GENB",
+     "name": "Generate Biomedicines, Inc.",
+     "exch": "NMS",
+     "ntname": "Generate Biomedicines, Inc. - Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 11.53,
+     "close": 13.53,
+     "pct": 17.35,
+     "mcap_prev": 1488,
+     "rank": 10
+    },
+    {
+     "sym": "CMPS",
+     "name": "COMPASS Pathways plc",
+     "exch": "NMS",
+     "ntname": "COMPASS Pathways Plc - American Depository Shares",
+     "prev_date": "2026-12-16",
+     "prev_close": 9.61,
+     "close": 11.21,
+     "pct": 16.65,
+     "mcap_prev": 1362,
+     "rank": 11
+    },
+    {
+     "sym": "DMAC",
+     "name": "DiaMedica Therapeutics Inc.",
+     "exch": "NCM",
+     "ntname": "DiaMedica Therapeutics Inc. - Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 8.17,
+     "close": 9.52,
+     "pct": 16.52,
+     "mcap_prev": 529,
+     "rank": 12
+    },
+    {
+     "sym": "HPP",
+     "name": "Hudson Pacific Properties, Inc.",
+     "exch": "NYQ",
+     "ntname": "Hudson Pacific Properties, Inc. Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 6.82,
+     "close": 7.94,
+     "pct": 16.42,
+     "mcap_prev": 370,
+     "rank": 13
+    },
+    {
+     "sym": "GLXY",
+     "name": "Galaxy Digital",
+     "exch": "NMS",
+     "ntname": "Galaxy Digital Inc. - Class A common stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 9.02,
+     "close": 10.48,
+     "pct": 16.19,
+     "mcap_prev": 1706,
+     "rank": 14
+    },
+    {
+     "sym": "ADRX",
+     "name": "ADARx Pharmaceuticals, Inc.",
+     "exch": "NMS",
+     "ntname": "ADARx Pharmaceuticals, Inc. - Common stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 15.26,
+     "close": 17.72,
+     "pct": 16.12,
+     "mcap_prev": 1697,
+     "rank": 15
+    },
+    {
+     "sym": "APMD",
+     "name": "Apnimed, Inc.",
+     "exch": "NMS",
+     "ntname": "Apnimed, Inc. - Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 17.48,
+     "close": 20.24,
+     "pct": 15.79,
+     "mcap_prev": 728,
+     "rank": 16
+    },
+    {
+     "sym": "MPLT",
+     "name": "MapLight Therapeutics, Inc.",
+     "exch": "NMS",
+     "ntname": "MapLight Therapeutics, Inc. - Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 6.17,
+     "close": 7.14,
+     "pct": 15.72,
+     "mcap_prev": 326,
+     "rank": 17
+    },
+    {
+     "sym": "CRDO",
+     "name": "Credo Technology Group Holding Ltd",
+     "exch": "NMS",
+     "ntname": "Credo Technology Group Holding Ltd - Ordinary Shares",
+     "prev_date": "2026-12-16",
+     "prev_close": 92.63,
+     "close": 107.14,
+     "pct": 15.66,
+     "mcap_prev": 17516,
+     "rank": 18
+    },
+    {
+     "sym": "ALAB",
+     "name": "Astera Labs, Inc.",
+     "exch": "NMS",
+     "ntname": "Astera Labs, Inc. - Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 207.41,
+     "close": 237.81,
+     "pct": 14.66,
+     "mcap_prev": 36252,
+     "rank": 19
+    },
+    {
+     "sym": "SPTX",
+     "name": "Seaport Therapeutics, Inc.",
+     "exch": "NMS",
+     "ntname": "Seaport Therapeutics, Inc. - Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 19.59,
+     "close": 22.37,
+     "pct": 14.19,
+     "mcap_prev": 1049,
+     "rank": 20
+    },
+    {
+     "sym": "PENG",
+     "name": "Penguin Solutions, Inc.",
+     "exch": "NMS",
+     "ntname": "Penguin Solutions, Inc. - Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 37.95,
+     "close": 43.29,
+     "pct": 14.07,
+     "mcap_prev": 2300,
+     "rank": 21
+    },
+    {
+     "sym": "STDN",
+     "name": "Standard Nuclear, Inc.",
+     "exch": "NYQ",
+     "ntname": "Standard Nuclear, Inc. Class A Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 7.15,
+     "close": 8.15,
+     "pct": 13.99,
+     "mcap_prev": 1046,
+     "rank": 22
+    },
+    {
+     "sym": "KMX",
+     "name": "CarMax, Inc.",
+     "exch": "NYQ",
+     "ntname": "CarMax Inc",
+     "prev_date": "2026-12-16",
+     "prev_close": 49.42,
+     "close": 56.29,
+     "pct": 13.9,
+     "mcap_prev": 7015,
+     "rank": 23
+    },
+    {
+     "sym": "SITM",
+     "name": "SiTime Corporation",
+     "exch": "NGM",
+     "ntname": "SiTime Corporation - Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 155.24,
+     "close": 176.8,
+     "pct": 13.89,
+     "mcap_prev": 14069,
+     "rank": 24
+    },
+    {
+     "sym": "INFQ",
+     "name": "Infleqtion, Inc.",
+     "exch": "NYQ",
+     "ntname": "Infleqtion, Inc. Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 8.74,
+     "close": 9.95,
+     "pct": 13.84,
+     "mcap_prev": 1977,
+     "rank": 25
+    },
+    {
+     "sym": "AMBQ",
+     "name": "",
+     "exch": "NYQ",
+     "ntname": "Ambiq Micro, Inc. Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 45.21,
+     "close": 51.41,
+     "pct": 13.71,
+     "mcap_prev": 1125,
+     "rank": 26
+    },
+    {
+     "sym": "MXL",
+     "name": "MaxLinear, Inc.",
+     "exch": "NMS",
+     "ntname": "MaxLinear, Inc - Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 48.25,
+     "close": 54.82,
+     "pct": 13.62,
+     "mcap_prev": 4391,
+     "rank": 27
+    },
+    {
+     "sym": "RGNX",
+     "name": "REGENXBIO Inc.",
+     "exch": "NMS",
+     "ntname": "REGENXBIO Inc. - Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 6.43,
+     "close": 7.3,
+     "pct": 13.53,
+     "mcap_prev": 425,
+     "rank": 28
+    },
+    {
+     "sym": "BRVE",
+     "name": "Braveheart Bio, Inc.",
+     "exch": "NGM",
+     "ntname": "Braveheart Bio, Inc. - Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 35.24,
+     "close": 39.92,
+     "pct": 13.28,
+     "mcap_prev": 2892,
+     "rank": 29
+    },
+    {
+     "sym": "ALGM",
+     "name": "Allegro MicroSystems, Inc.",
+     "exch": "NMS",
+     "ntname": "Allegro MicroSystems, Inc. - Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 30.54,
+     "close": 34.59,
+     "pct": 13.26,
+     "mcap_prev": 5695,
+     "rank": 30
+    }
+   ],
+   "top30_down": [
+    {
+     "sym": "MLKN",
+     "name": "MillerKnoll, Inc.",
+     "exch": "NMS",
+     "ntname": "MillerKnoll, Inc. - Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 16.55,
+     "close": 13.0,
+     "pct": -21.45,
+     "mcap_prev": 1139,
+     "rank": 1
+    },
+    {
+     "sym": "GLIBK",
+     "name": "Liberty Capital Corporation",
+     "exch": "NMS",
+     "ntname": "Liberty Capital Corporation - Series C GCI Group Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 26.63,
+     "close": 22.82,
+     "pct": -14.31,
+     "mcap_prev": 955,
+     "rank": 2
+    },
+    {
+     "sym": "CD",
+     "name": "Chaince Digital Holdings Inc.",
+     "exch": "NGM",
+     "ntname": "Chaince Digital Holdings Inc. - American Ordinary Shares",
+     "prev_date": "2026-12-16",
+     "prev_close": 5.28,
+     "close": 4.75,
+     "pct": -10.04,
+     "mcap_prev": 581,
+     "rank": 3
+    },
+    {
+     "sym": "GRAL",
+     "name": "GRAIL, Inc.",
+     "exch": "NMS",
+     "ntname": "GRAIL, Inc. - Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 99.33,
+     "close": 90.87,
+     "pct": -8.52,
+     "mcap_prev": 4466,
+     "rank": 4
+    },
+    {
+     "sym": "VHI",
+     "name": "Valhi, Inc.",
+     "exch": "NYQ",
+     "ntname": "Valhi, Inc. Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 18.36,
+     "close": 16.82,
+     "pct": -8.39,
+     "mcap_prev": 520,
+     "rank": 5
+    },
+    {
+     "sym": "AGCC",
+     "name": "Agencia Comercial Spirits Ltd",
+     "exch": "NCM",
+     "ntname": "Agencia Comercial Spirits Ltd - Class A Ordinary Share",
+     "prev_date": "2026-12-16",
+     "prev_close": 9.99,
+     "close": 9.3,
+     "pct": -6.91,
+     "mcap_prev": 427,
+     "rank": 6
+    },
+    {
+     "sym": "FCEL",
+     "name": "FuelCell Energy, Inc.",
+     "exch": "NGM",
+     "ntname": "FuelCell Energy, Inc. - Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 8.02,
+     "close": 7.495,
+     "pct": -6.55,
+     "mcap_prev": 641,
+     "rank": 7
+    },
+    {
+     "sym": "PWP",
+     "name": "Perella Weinberg Partners",
+     "exch": "NMS",
+     "ntname": "Perella Weinberg Partners - Class A Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 10.16,
+     "close": 9.5,
+     "pct": -6.5,
+     "mcap_prev": 823,
+     "rank": 8
+    },
+    {
+     "sym": "FA",
+     "name": "First Advantage Corporation",
+     "exch": "NMS",
+     "ntname": "First Advantage Corporation - Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 21.285,
+     "close": 19.97,
+     "pct": -6.18,
+     "mcap_prev": 3660,
+     "rank": 9
+    },
+    {
+     "sym": "FORTY",
+     "name": "Formula Systems (1985) Ltd.",
+     "exch": "NMS",
+     "ntname": "Formula Systems (1985) Ltd. - American Depositary Shares",
+     "prev_date": "2026-12-16",
+     "prev_close": 135.7,
+     "close": 127.5,
+     "pct": -6.04,
+     "mcap_prev": 2081,
+     "rank": 10
+    },
+    {
+     "sym": "VVVV",
+     "name": "vVARDIS Holding AG",
+     "exch": "NYQ",
+     "ntname": "vVARDIS Holding AG Class A Ordinary Shares",
+     "prev_date": "2026-12-16",
+     "prev_close": 17.82,
+     "close": 16.79,
+     "pct": -5.78,
+     "mcap_prev": 822,
+     "rank": 11
+    },
+    {
+     "sym": "LEN",
+     "name": "Lennar Corporation",
+     "exch": "NYQ",
+     "ntname": "Lennar Corporation Class A Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 69.93,
+     "close": 66.09,
+     "pct": -5.49,
+     "mcap_prev": 14537,
+     "rank": 12
+    },
+    {
+     "sym": "AVZO",
+     "name": "Avenzo Therapeutics, Inc.",
+     "exch": "NCM",
+     "ntname": "Avenzo Therapeutics, Inc. - Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 6.51,
+     "close": 6.16,
+     "pct": -5.38,
+     "mcap_prev": 679,
+     "rank": 13
+    },
+    {
+     "sym": "YB",
+     "name": "Yuanbao Inc.",
+     "exch": "NGM",
+     "ntname": "Yuanbao Inc. - American Depositary Shares",
+     "prev_date": "2026-12-16",
+     "prev_close": 12.765,
+     "close": 12.08,
+     "pct": -5.37,
+     "mcap_prev": 413,
+     "rank": 14
+    },
+    {
+     "sym": "ESTA",
+     "name": "Establishment Labs Holdings Inc.",
+     "exch": "NCM",
+     "ntname": "Establishment Labs Holdings Inc. - Common Shares",
+     "prev_date": "2026-12-16",
+     "prev_close": 67.34,
+     "close": 63.73,
+     "pct": -5.36,
+     "mcap_prev": 2008,
+     "rank": 15
+    },
+    {
+     "sym": "PPC",
+     "name": "Pilgrim's Pride Corporation",
+     "exch": "NMS",
+     "ntname": "Pilgrim's Pride Corporation - Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 29.85,
+     "close": 28.31,
+     "pct": -5.16,
+     "mcap_prev": 7108,
+     "rank": 16
+    },
+    {
+     "sym": "SPOT",
+     "name": "Spotify Technology S.A.",
+     "exch": "NYQ",
+     "ntname": "Spotify Technology S.A. Ordinary Shares",
+     "prev_date": "2026-12-16",
+     "prev_close": 612.5,
+     "close": 582.15,
+     "pct": -4.96,
+     "mcap_prev": 125884,
+     "rank": 17
+    },
+    {
+     "sym": "JBS",
+     "name": "JBS N.V.",
+     "exch": "NYQ",
+     "ntname": "JBS N.V. Class A Common Shares",
+     "prev_date": "2026-12-16",
+     "prev_close": 13.74,
+     "close": 13.06,
+     "pct": -4.95,
+     "mcap_prev": 10668,
+     "rank": 18
+    },
+    {
+     "sym": "SPHR",
+     "name": "Sphere Entertainment Co.",
+     "exch": "NYQ",
+     "ntname": "Sphere Entertainment Co. Class A Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 146.2,
+     "close": 139.03,
+     "pct": -4.9,
+     "mcap_prev": 4301,
+     "rank": 19
+    },
+    {
+     "sym": "TKO",
+     "name": "TKO Group Holdings, Inc.",
+     "exch": "NYQ",
+     "ntname": "TKO Group Holdings, Inc. Class A Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 221.29,
+     "close": 210.54,
+     "pct": -4.86,
+     "mcap_prev": 16030,
+     "rank": 20
+    },
+    {
+     "sym": "MSGE",
+     "name": "Madison Square Garden Entertainment Corp.",
+     "exch": "NYQ",
+     "ntname": "Madison Square Garden Entertainment Corp. Class A Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 83.08,
+     "close": 79.36,
+     "pct": -4.48,
+     "mcap_prev": 3370,
+     "rank": 21
+    },
+    {
+     "sym": "EMBC",
+     "name": "Embecta Corp.",
+     "exch": "NMS",
+     "ntname": "Embecta Corp. - Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 7.39,
+     "close": 7.06,
+     "pct": -4.47,
+     "mcap_prev": 411,
+     "rank": 22
+    },
+    {
+     "sym": "ORKA",
+     "name": "Oruka Therapeutics, Inc.",
+     "exch": "NGM",
+     "ntname": "Oruka Therapeutics, Inc. - Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 121.75,
+     "close": 116.51,
+     "pct": -4.3,
+     "mcap_prev": 8435,
+     "rank": 23
+    },
+    {
+     "sym": "ATAT",
+     "name": "Atour Lifestyle Holdings Limited",
+     "exch": "NMS",
+     "ntname": "Atour Lifestyle Holdings Limited - American Depositary Shares",
+     "prev_date": "2026-12-16",
+     "prev_close": 38.98,
+     "close": 37.37,
+     "pct": -4.13,
+     "mcap_prev": 4346,
+     "rank": 24
+    },
+    {
+     "sym": "CAR",
+     "name": "Avis Budget Group, Inc.",
+     "exch": "NMS",
+     "ntname": "Avis Budget Group, Inc. - Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 137.21,
+     "close": 131.56,
+     "pct": -4.12,
+     "mcap_prev": 4849,
+     "rank": 25
+    },
+    {
+     "sym": "WGO",
+     "name": "Winnebago Industries, Inc.",
+     "exch": "NYQ",
+     "ntname": "Winnebago Industries, Inc. Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 23.95,
+     "close": 22.99,
+     "pct": -4.01,
+     "mcap_prev": 682,
+     "rank": 26
+    },
+    {
+     "sym": "ADSE",
+     "name": "ADS-TEC Energy PLC",
+     "exch": "NCM",
+     "ntname": "ADS-TEC ENERGY PLC - Ordinary Shares",
+     "prev_date": "2026-12-16",
+     "prev_close": 11.45,
+     "close": 11.0,
+     "pct": -3.93,
+     "mcap_prev": 861,
+     "rank": 27
+    },
+    {
+     "sym": "HTHT",
+     "name": "H World Group Limited",
+     "exch": "NMS",
+     "ntname": "H World Group Limited - American Depositary Shares",
+     "prev_date": "2026-12-16",
+     "prev_close": 53.91,
+     "close": 51.805,
+     "pct": -3.9,
+     "mcap_prev": 17004,
+     "rank": 28
+    },
+    {
+     "sym": "FICO",
+     "name": "Fair Isaac Corporation",
+     "exch": "NYQ",
+     "ntname": "Fair Isaac Corporation Common Stock",
+     "prev_date": "2026-12-16",
+     "prev_close": 658.01,
+     "close": 633.13,
+     "pct": -3.78,
+     "mcap_prev": 14069,
+     "rank": 29
+    },
+    {
+     "sym": "ESTC",
+     "name": "Elastic N.V.",
+     "exch": "NYQ",
+     "ntname": "Elastic N.V. Ordinary Shares",
+     "prev_date": "2026-12-16",
+     "prev_close": 79.61,
+     "close": 76.61,
+     "pct": -3.77,
+     "mcap_prev": 8415,
+     "rank": 30
+    }
+   ]
+  }
+ },
+ "candidates": {
+  "KR_up": [
+   {
+    "theme": "사이버보안",
+    "related_in_top30": [
+     [
+      "안랩",
+      7
+     ],
+     [
+      "엔키화이트햇",
+      9
+     ],
+     [
+      "라온시큐어",
+      29
+     ]
+    ],
+    "other_top30_mentioned": [
+     "윈스테크넷(5)",
+     "파이오링크(16)"
+    ],
+    "media": [
+     "아주경제",
+     "서울경제",
+     "핀포인트뉴스"
+    ],
+    "selected": true
+   }
+  ],
+  "KR_down": [
+   {
+    "theme": "전자결제(카카오페이·NHN KCP)",
+    "result": "기사 설명이 급등 후 되돌림뿐 — 하락 근거 불인정"
+   },
+   {
+    "theme": "항공(진에어)",
+    "result": "대상 거래일 하락 원인 기사 미확인, 에어부산은 30위 밖"
+   }
+  ],
+  "US_up": [
+   {
+    "theme": "반도체(CRDO·ALAB·SITM·MXL·PENG·ALGM·WOLF·AMBQ)",
+    "result": "원인이 러트닉 상원 청문회(엔비디아), 앤트로픽 칩 구매 차입 협상 보도, 마이크론 실적 대기, MXL 자체 수주 등으로 섞임. 같은 사건으로 상위30 종목 2개 이상을 설명한 매체 2곳 미확인 — 미선정"
+   },
+   {
+    "theme": "암호화폐(BMNR·GLXY)",
+    "result": "대상 거래일 기사 미확인"
+   },
+   {
+    "theme": "로봇(BOT·AGLT)",
+    "result": "대상 거래일 기사 미확인"
+   }
+  ],
+  "US_down": [
+   {
+    "theme": "육가공(PPC·JBS)",
+    "result": "대상 거래일 기사 미확인"
+   },
+   {
+    "theme": "라이브 엔터(SPHR·TKO·MSGE)",
+    "result": "대상 거래일 기사 미확인"
+   },
+   {
+    "theme": "MLKN·LEN",
+    "result": "개별 실적 — 테마 불가"
+   }
+  ]
+ },
+ "selected": {
+  "KR_up": {
+   "theme": "사이버보안",
+   "stocks": [
+    "안랩",
+    "엔키화이트햇",
+    "라온시큐어"
+   ],
+   "event": "LG CNS·LG에너지솔루션·LG전자·LG화학 임직원 포털 계정 아이디 유출 정황 확인 및 개인정보위 신고, 금융권(우리은행·SC제일은행) 해킹 사고",
+   "event_time": {
+    "local_kst": "2026-12-15~16 유출 정황 확인·신고 (KST)",
+    "session_close_kst": "2026-12-17 15:30",
+    "comparison": "사건이 정규장 종료 전 발생"
+   },
+   "articles": [
+    {
+     "outlet": "서울경제",
+     "url": "https://m.sedaily.com/article/20127829",
+     "published_kst": "2026-12-17 10:43",
+     "note": "잇단 해킹 사고에 보안주 급등; 안랩·엔키화이트햇·라온시큐어·윈스테크넷 언급, LG 4개 계열사 ID 유출"
+    },
+    {
+     "outlet": "아주경제",
+     "url": "https://www.ajunews.com/view/20261217141025246",
+     "published_kst": "2026-12-17 14:14",
+     "note": "해킹 피해 속출에 보안주; 안랩·라온시큐어·엔키화이트햇, 우리은행·SC제일은행·LG 계열사 사고"
+    },
+    {
+     "outlet": "핀포인트뉴스",
+     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515115",
+     "published_kst": "2026-12-17 10:25",
+     "note": "엔키화이트햇=취약점 분석·모의해킹, 라온시큐어=인증·접근통제 분류"
+    },
+    {
+     "outlet": "블로터",
+     "url": "https://www.bloter.net/news/articleView.html?idxno=681730",
+     "published_kst": "2026-12-17 17:41",
+     "note": "LG 4개사 15~16일 유출 정황 확인·개인정보위 신고, 경로·규모 조사 중 (함께 볼 점 근거)"
+    }
+   ]
+  }
+ },
+ "messages": {
+  "theme": {
+   "parent": "📊 **Daily Theme Brief** | 2026-12-18 (금)\n_최근 24시간 마감 정규장·뉴스 · 12/17 07:00 ~ 12/18 07:00 KST_\n\n🇰🇷 **한국**\n_대상 정규장: 2026-12-17 (현지 거래일)_\n📈 **상승 · 사이버보안**\n• LG 4개 계열사가 임직원 포털 아이디 유출 정황을 확인해 당국에 신고했다.\n• 금융·산업계 해킹 사고가 잇따르자 보안 수요 확대 기대에 보안주가 함께 올랐다.\n\n📉 **하락** · 조건을 충족한 하락 테마 없음\n\n🇺🇸 **미국**\n_대상 정규장: 2026-12-17 (현지 거래일)_\n📈 **상승** · 조건을 충족한 상승 테마 없음\n\n📉 **하락** · 조건을 충족한 하락 테마 없음\n\n🧵 자세한 내용은 스레드에서 확인",
+   "replies": {
+    "KR_up": "🇰🇷 **한국 · 사이버보안** 📈 상승\n_대상 정규장: 2026-12-17 (현지 거래일)_\n\n**테마 한눈에**\n• 백신·네트워크 보안·인증·취약점 진단으로 기업과 기관의 정보 자산을 지킨다.\n\n**관련 종목**\n• 안랩 — 기업 PC·서버의 악성코드 침입을 막는 백신·보안관제를 공급한다.\n• 엔키화이트햇 — 해킹 전에 시스템 약점을 찾는 모의해킹·취약점 분석을 한다.\n• 라온시큐어 — 유출된 계정의 도용을 막는 인증·접근통제 솔루션을 공급한다.\n\n**함께 볼 점**\n• LG 계열사 유출의 구체적 경로와 피해 규모는 아직 조사 중이다."
+   }
+  },
+  "english": {
+   "parent": "📚 **Daily Theme English Brief** | 2026-12-18 (금)\n_최근 24시간 마감 정규장·뉴스 · 12/17 07:00 ~ 12/18 07:00 KST_\n\n🇰🇷 **Korea / 한국**\n_대상 정규장: 2026-12-17 (현지 거래일)_\n📈 **Up · Cybersecurity / 상승 · 사이버보안**\n• Four LG affiliates found signs of an employee portal ID leak and reported it to authorities.\n  _LG 4개 계열사가 임직원 포털 아이디 유출 정황을 확인해 당국에 신고했다._\n• As hacking incidents piled up in finance and industry, security stocks rose together on hopes for more security demand.\n  _금융·산업계 해킹 사고가 잇따르자 보안 수요 확대 기대에 보안주가 함께 올랐다._\n\n📉 **Down / 하락** · No falling theme met the criteria / 조건을 충족한 하락 테마 없음\n\n🇺🇸 **US / 미국**\n_대상 정규장: 2026-12-17 (현지 거래일)_\n📈 **Up / 상승** · No rising theme met the criteria / 조건을 충족한 상승 테마 없음\n\n📉 **Down / 하락** · No falling theme met the criteria / 조건을 충족한 하락 테마 없음\n\n🧵 Theme details in threads / 자세한 내용은 스레드에서 확인",
+   "replies": {
+    "KR_up": "🇰🇷 **Korea · Cybersecurity / 한국 · 사이버보안** 📈 Up / 상승\n_대상 정규장: 2026-12-17 (현지 거래일)_\n\n**Theme at a glance / 테마 한눈에**\n• Antivirus, network security, authentication and vulnerability testing protect the data of companies and institutions.\n  _백신·네트워크 보안·인증·취약점 진단으로 기업과 기관의 정보 자산을 지킨다._\n\n**Related stocks / 관련 종목**\n• AhnLab — Supplies antivirus and security monitoring that keep malware off corporate PCs and servers.\n  _안랩 — 기업 PC·서버의 악성코드 침입을 막는 백신·보안관제를 공급한다._\n• Enki Whitehat — Performs penetration testing and vulnerability analysis to find system weaknesses before hackers do.\n  _엔키화이트햇 — 해킹 전에 시스템 약점을 찾는 모의해킹·취약점 분석을 한다._\n• RaonSecure — Supplies authentication and access control solutions that stop leaked accounts from being misused.\n  _라온시큐어 — 유출된 계정의 도용을 막는 인증·접근통제 솔루션을 공급한다._\n\n**Points to watch / 함께 볼 점**\n• The exact route and scale of the LG affiliates' leak are still under investigation.\n  _LG 계열사 유출의 구체적 경로와 피해 규모는 아직 조사 중이다._\n\n📝 `penetration testing` 모의해킹 · `access control` 접근통제 · `under investigation` 조사 중인"
+   }
+  },
+  "key_expressions": {
+   "KR_up": [
+    "penetration testing",
+    "access control",
+    "under investigation"
+   ]
+  },
+  "lengths": [
+   389,
+   304,
+   805,
+   1024
+  ],
+  "verified": true
+ },
+ "posted": {
+  "theme": {
+   "parent_ts": "1797545481.944349",
+   "KR_up_ts": "1797545486.891189"
+  },
+  "english": {
+   "parent_ts": "1797545492.087529",
+   "KR_up_ts": "1797545497.461399"
+  }
+ }
+}
