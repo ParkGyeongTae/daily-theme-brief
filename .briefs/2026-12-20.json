@@ -1,0 +1,57 @@
+{
+  "briefing_date": "2026-12-20",
+  "collection_period_kst": {
+    "start": "2026-12-19T07:00:00+09:00",
+    "end": "2026-12-20T07:00:00+09:00 (exclusive)"
+  },
+  "markets": {
+    "KR": {
+      "status": "거래 없음",
+      "last_session_local": "2026-12-18",
+      "last_session_close_kst": "2026-12-18T15:30:00+09:00",
+      "in_window": false,
+      "evidence": "NAVER daily-prices API (https://stock.naver.com/api/stockSecurity/items/v2/domestic/005930/daily-prices?size=5) latest tradingDateKst=2026-12-18; 2026-12-19 is Saturday, no KRX session"
+    },
+    "US": {
+      "status": "거래 없음",
+      "last_session_local": "2026-12-18",
+      "last_session_close_local": "2026-12-18T16:00:00-05:00",
+      "last_session_close_kst": "2026-12-19T06:00:00+09:00",
+      "in_window": false,
+      "evidence": "Yahoo Finance chart API SPY range=5d latest daily bar 2026-12-18; close 06:00 KST 12/19 is before window start 07:00 KST 12/19; 2026-12-19 is Saturday, no NYSE/Nasdaq session"
+    }
+  },
+  "rankings": null,
+  "candidates": [],
+  "selected_themes": [],
+  "articles": [],
+  "messages": {
+    "theme": {
+      "parent": "📊 **Daily Theme Brief** | 2026-12-20 (일)\n_최근 24시간 마감 정규장·뉴스 · 12/19 07:00 ~ 12/20 07:00 KST_\n\n🇰🇷 **한국**\n거래 없음\n\n🇺🇸 **미국**\n거래 없음",
+      "replies": []
+    },
+    "english": {
+      "parent": "📊 **Daily Theme English Brief** | 2026-12-20 (일)\n_최근 24시간 마감 정규장·뉴스 · 12/19 07:00 ~ 12/20 07:00 KST_\n\n🇰🇷 **Korea / 한국**\nNo trading session in this period / 거래 없음\n\n🇺🇸 **US / 미국**\nNo trading session in this period / 거래 없음",
+      "replies": []
+    }
+  },
+  "verification": {
+    "theme_parent_chars": 126,
+    "english_parent_chars": 219,
+    "under_3000": true,
+    "no_themes_thread_notice_omitted": true,
+    "verified": true
+  },
+  "posted": {
+    "theme": {
+      "parent_ts": "1797717821.878319",
+      "link": "https://w1791107191-jny771144.slack.com/archives/C0CDFHG8PL7/p1797717821878319",
+      "replies": []
+    },
+    "english": {
+      "parent_ts": "1797717826.138169",
+      "link": "https://w1791107191-jny771144.slack.com/archives/C0CMAQC3C0N/p1797717826138169",
+      "replies": []
+    }
+  }
+}
