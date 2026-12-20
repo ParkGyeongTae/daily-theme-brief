@@ -1,0 +1,41 @@
+{
+  "brief_date": "2026-12-21",
+  "collection_period_kst": [
+    "2026-12-20T07:00:00+09:00",
+    "2026-12-21T07:00:00+09:00"
+  ],
+  "markets": {
+    "KR": {
+      "status": "거래 없음",
+      "reason": "수집 기간이 일요일 07:00~월요일 07:00 KST. 12/20(일) KRX 휴장, 12/21(월) 정규장은 15:30 KST 종료로 기간 밖."
+    },
+    "US": {
+      "status": "거래 없음",
+      "reason": "12/19~12/20 주말 휴장. 직전 정규장 12/18(금) 16:00 EST = 12/19 06:00 KST 종료로 기간 밖."
+    }
+  },
+  "themes": [],
+  "messages": {
+    "theme": {
+      "parent": "📊 **Daily Theme Brief** | 2026-12-21 (월)\n_최근 24시간 마감 정규장·뉴스 · 12/20 07:00 ~ 12/21 07:00 KST_\n\n🇰🇷 **한국**\n거래 없음\n\n🇺🇸 **미국**\n거래 없음",
+      "replies": []
+    },
+    "english": {
+      "parent": "📊 **Daily Theme English Brief** | 2026-12-21 (월)\n_최근 24시간 마감 정규장·뉴스 · 12/20 07:00 ~ 12/21 07:00 KST_\n\n🇰🇷 **Korea / 한국**\nNo trading session in this period / 거래 없음\n\n🇺🇸 **US / 미국**\nNo trading session in this period / 거래 없음",
+      "replies": []
+    }
+  },
+  "lengths": {
+    "theme": 126,
+    "english": 219
+  },
+  "verified": true,
+  "posted": {
+    "theme": {
+      "parent_ts": "1797804217.132549"
+    },
+    "english": {
+      "parent_ts": "1797804222.755699"
+    }
+  }
+}
