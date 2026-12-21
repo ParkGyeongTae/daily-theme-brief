@@ -2725,13 +2725,17 @@
  "slack": {
   "theme": {
    "channel": "C0CDFHG8PL7",
-   "parent_ts": null,
-   "replies": {}
+   "parent_ts": "1797891920.348509",
+   "replies": {
+    "KR_up": "1797891925.453889"
+   }
   },
   "english": {
    "channel": "C0CMAQC3C0N",
-   "parent_ts": null,
-   "replies": {}
+   "parent_ts": "1797891929.149719",
+   "replies": {
+    "KR_up": "1797891935.647269"
+   }
   }
  }
 }
