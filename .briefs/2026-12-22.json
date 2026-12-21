@@ -1,0 +1,2737 @@
+{
+ "briefing_date": "2026-12-22",
+ "collection_window": "2026-12-21 07:00 KST <= t < 2026-12-22 07:00 KST",
+ "run_started": "2026-12-22 07:12 KST",
+ "markets": {
+  "KR": {
+   "traded": true,
+   "trading_date": "2026-12-21",
+   "session_close": "2026-12-21 15:30 KST",
+   "prev_trading_date": "2026-12-18",
+   "source": {
+    "list_api": "https://stock.naver.com/api/stockSecurity/individual-stocks/v3/domestic?listingType=marketCapDesc&exchangeType=krx&index={0..27}&size=100",
+    "daily_api": "https://stock.naver.com/api/stockSecurity/items/v2/domestic/{code}/daily-prices?size=5",
+    "price_field": "regularMarketClosingPrice",
+    "totalCount": 2774,
+    "unique_items": 2774,
+    "market_types": "KOSPI 936 / KOSDAQ 1838",
+    "ranked_rows": 2594
+   },
+   "exclusions": {
+    "spac_or_preferred_by_name": [
+     [
+      "005935",
+      "삼성전자우",
+      "우선주/기타"
+     ],
+     [
+      "005387",
+      "현대차2우B",
+      "우선주/기타"
+     ],
+     [
+      "005385",
+      "현대차우",
+      "우선주/기타"
+     ],
+     [
+      "000815",
+      "삼성화재우",
+      "우선주/기타"
+     ],
+     [
+      "00680K",
+      "미래에셋증권2우B",
+      "우선주/기타"
+     ],
+     [
+      "009155",
+      "삼성전기우",
+      "우선주/기타"
+     ],
+     [
+      "066575",
+      "LG전자우",
+      "우선주/기타"
+     ],
+     [
+      "051915",
+      "LG화학우",
+      "우선주/기타"
+     ],
+     [
+      "000155",
+      "두산우",
+      "우선주/기타"
+     ],
+     [
+      "071055",
+      "한국금융지주우",
+      "우선주/기타"
+     ],
+     [
+      "00104K",
+      "CJ4우(전환)",
+      "우선주/기타"
+     ],
+     [
+      "003545",
+      "대신증권우",
+      "우선주/기타"
+     ],
+     [
+      "00088K",
+      "한화3우B",
+      "우선주/기타"
+     ],
+     [
+      "090435",
+      "아모레퍼시픽우",
+      "우선주/기타"
+     ],
+     [
+      "005945",
+      "NH투자증권우",
+      "우선주/기타"
+     ],
+     [
+      "005389",
+      "현대차3우B",
+      "우선주/기타"
+     ],
+     [
+      "02826K",
+      "삼성물산우B",
+      "우선주/기타"
+     ],
+     [
+      "006405",
+      "삼성SDI우",
+      "우선주/기타"
+     ],
+     [
+      "010955",
+      "S-Oil우",
+      "우선주/기타"
+     ],
+     [
+      "03473K",
+      "SK우",
+      "우선주/기타"
+     ],
+     [
+      "051905",
+      "LG생활건강우",
+      "우선주/기타"
+     ],
+     [
+      "003555",
+      "LG우",
+      "우선주/기타"
+     ],
+     [
+      "000157",
+      "두산2우B",
+      "우선주/기타"
+     ],
+     [
+      "003547",
+      "대신증권2우B",
+      "우선주/기타"
+     ],
+     [
+      "00279K",
+      "아모레퍼시픽홀딩스3우C",
+      "우선주/기타"
+     ],
+     [
+      "097955",
+      "CJ제일제당 우",
+      "우선주/기타"
+     ],
+     [
+      "001045",
+      "CJ우",
+      "우선주/기타"
+     ],
+     [
+      "006805",
+      "미래에셋증권우",
+      "우선주/기타"
+     ],
+     [
+      "011785",
+      "금호석유화학우",
+      "우선주/기타"
+     ],
+     [
+      "458650",
+      "성우",
+      "우선주/기타"
+     ],
+     [
+      "001275",
+      "부국증권우",
+      "우선주/기타"
+     ],
+     [
+      "078935",
+      "GS우",
+      "우선주/기타"
+     ],
+     [
+      "294090",
+      "이오플로우",
+      "우선주/기타"
+     ],
+     [
+      "000105",
+      "유한양행우",
+      "우선주/기타"
+     ],
+     [
+      "37550L",
+      "DL이앤씨2우(전환)",
+      "우선주/기타"
+     ],
+     [
+      "002795",
+      "아모레퍼시픽홀딩스우",
+      "우선주/기타"
+     ],
+     [
+      "096775",
+      "SK이노베이션우",
+      "우선주/기타"
+     ],
+     [
+      "120115",
+      "코오롱인더우",
+      "우선주/기타"
+     ],
+     [
+      "33626K",
+      "두산퓨얼셀1우",
+      "우선주/기타"
+     ],
+     [
+      "0220WL",
+      "한화머시너리앤서비스홀딩스3우B",
+      "우선주/기타"
+     ],
+     [
+      "28513K",
+      "SK케미칼우",
+      "우선주/기타"
+     ],
+     [
+      "006125",
+      "SK디스커버리우",
+      "우선주/기타"
+     ],
+     [
+      "003465",
+      "유화증권우",
+      "우선주/기타"
+     ],
+     [
+      "003475",
+      "유안타증권우",
+      "우선주/기타"
+     ],
+     [
+      "001465",
+      "BYC우",
+      "우선주/기타"
+     ],
+     [
+      "005305",
+      "롯데칠성우",
+      "우선주/기타"
+     ],
+     [
+      "003925",
+      "남양유업우",
+      "우선주/기타"
+     ],
+     [
+      "000725",
+      "현대건설우",
+      "우선주/기타"
+     ],
+     [
+      "37550K",
+      "DL이앤씨우",
+      "우선주/기타"
+     ],
+     [
+      "35320K",
+      "대덕전자1우",
+      "우선주/기타"
+     ],
+     [
+      "159910",
+      "에코글로우",
+      "우선주/기타"
+     ],
+     [
+      "000215",
+      "DL우",
+      "우선주/기타"
+     ],
+     [
+      "009835",
+      "한화솔루션우",
+      "우선주/기타"
+     ],
+     [
+      "007815",
+      "코리아써우",
+      "우선주/기타"
+     ],
+     [
+      "18064K",
+      "한진칼우",
+      "우선주/기타"
+     ],
+     [
+      "004365",
+      "세방우",
+      "우선주/기타"
+     ],
+     [
+      "003495",
+      "대한항공우",
+      "우선주/기타"
+     ],
+     [
+      "003535",
+      "한화투자증권우",
+      "우선주/기타"
+     ],
+     [
+      "019175",
+      "신풍제약우",
+      "우선주/기타"
+     ],
+     [
+      "006345",
+      "대원전선우",
+      "우선주/기타"
+     ],
+     [
+      "002355",
+      "넥센타이어1우B",
+      "우선주/기타"
+     ],
+     [
+      "33637K",
+      "솔루스첨단소재1우",
+      "우선주/기타"
+     ],
+     [
+      "00499K",
+      "롯데지주우",
+      "우선주/기타"
+     ],
+     [
+      "008775",
+      "호텔신라우",
+      "우선주/기타"
+     ],
+     [
+      "001685",
+      "대상우",
+      "우선주/기타"
+     ],
+     [
+      "33626L",
+      "두산퓨얼셀2우B",
+      "우선주/기타"
+     ],
+     [
+      "0197V0",
+      "엔에이치스팩34호",
+      "SPAC명"
+     ],
+     [
+      "477380",
+      "미래에셋비전스팩4호",
+      "SPAC명"
+     ],
+     [
+      "482680",
+      "미래에셋비전스팩7호",
+      "SPAC명"
+     ],
+     [
+      "0200G0",
+      "한국제17호스팩",
+      "SPAC명"
+     ],
+     [
+      "004105",
+      "태양금속우",
+      "우선주/기타"
+     ],
+     [
+      "005725",
+      "넥센우",
+      "우선주/기타"
+     ],
+     [
+      "477340",
+      "에이치엠씨제7호스팩",
+      "SPAC명"
+     ],
+     [
+      "0072Z0",
+      "KB제33호스팩",
+      "SPAC명"
+     ],
+     [
+      "0101C0",
+      "하나36호스팩",
+      "SPAC명"
+     ],
+     [
+      "108675",
+      "LX하우시스우",
+      "우선주/기타"
+     ],
+     [
+      "206400",
+      "아인스팩씨엔에스",
+      "SPAC명"
+     ],
+     [
+      "0130H0",
+      "엔에이치스팩33호",
+      "SPAC명"
+     ],
+     [
+      "0044K0",
+      "삼성스팩10호",
+      "SPAC명"
+     ],
+     [
+      "489480",
+      "키움제11호스팩",
+      "SPAC명"
+     ],
+     [
+      "0115H0",
+      "삼성스팩13호",
+      "SPAC명"
+     ],
+     [
+      "478440",
+      "미래에셋비전스팩6호",
+      "SPAC명"
+     ],
+     [
+      "479880",
+      "한국제15호스팩",
+      "SPAC명"
+     ],
+     [
+      "001795",
+      "대한제당우",
+      "우선주/기타"
+     ],
+     [
+      "0165X0",
+      "메리츠제2호스팩",
+      "SPAC명"
+     ],
+     [
+      "0099W0",
+      "미래에셋비전스팩11호",
+      "SPAC명"
+     ],
+     [
+      "000087",
+      "하이트진로2우B",
+      "우선주/기타"
+     ],
+     [
+      "0209J0",
+      "KB제34호스팩",
+      "SPAC명"
+     ],
+     [
+      "0134X0",
+      "대신밸런스제20호스팩",
+      "SPAC명"
+     ],
+     [
+      "005257",
+      "녹십자홀딩스2우",
+      "우선주/기타"
+     ],
+     [
+      "481890",
+      "엔에이치스팩31호",
+      "SPAC명"
+     ],
+     [
+      "002025",
+      "코오롱우",
+      "우선주/기타"
+     ],
+     [
+      "0096B0",
+      "삼성스팩12호",
+      "SPAC명"
+     ],
+     [
+      "084695",
+      "대상홀딩스우",
+      "우선주/기타"
+     ],
+     [
+      "0164H0",
+      "한국제16호스팩",
+      "SPAC명"
+     ],
+     [
+      "489730",
+      "디비금융제13호스팩",
+      "SPAC명"
+     ],
+     [
+      "478390",
+      "KB제29호스팩",
+      "SPAC명"
+     ],
+     [
+      "00806K",
+      "대덕1우",
+      "우선주/기타"
+     ],
+     [
+      "0097F0",
+      "미래에셋비전스팩10호",
+      "SPAC명"
+     ],
+     [
+      "0227D0",
+      "우리투자제1호스팩",
+      "SPAC명"
+     ],
+     [
+      "492220",
+      "KB제31호스팩",
+      "SPAC명"
+     ],
+     [
+      "0037T0",
+      "KB제32호스팩",
+      "SPAC명"
+     ],
+     [
+      "482520",
+      "교보16호스팩",
+      "SPAC명"
+     ],
+     [
+      "0205H0",
+      "에스케이증권제14호기업인수목적",
+      "SPAC명"
+     ],
+     [
+      "0054V0",
+      "엔에이치스팩32호",
+      "SPAC명"
+     ],
+     [
+      "0093G0",
+      "미래에셋비전스팩8호",
+      "SPAC명"
+     ],
+     [
+      "0131D0",
+      "키움히어로제2호스팩",
+      "SPAC명"
+     ],
+     [
+      "0091W0",
+      "신영스팩11호",
+      "SPAC명"
+     ],
+     [
+      "0127E0",
+      "한화플러스제6호스팩",
+      "SPAC명"
+     ],
+     [
+      "477760",
+      "DB금융스팩12호",
+      "SPAC명"
+     ],
+     [
+      "469480",
+      "IBKS제24호스팩",
+      "SPAC명"
+     ],
+     [
+      "0041L0",
+      "하나35호스팩",
+      "SPAC명"
+     ],
+     [
+      "0231Y0",
+      "신영스팩12호",
+      "SPAC명"
+     ],
+     [
+      "0132G0",
+      "교보20호스팩",
+      "SPAC명"
+     ],
+     [
+      "482690",
+      "대신밸런스제19호스팩",
+      "SPAC명"
+     ],
+     [
+      "0088D0",
+      "메리츠제1호스팩",
+      "SPAC명"
+     ],
+     [
+      "487360",
+      "신한제14호스팩",
+      "SPAC명"
+     ],
+     [
+      "0071M0",
+      "삼성스팩11호",
+      "SPAC명"
+     ],
+     [
+      "477470",
+      "미래에셋비전스팩5호",
+      "SPAC명"
+     ],
+     [
+      "145995",
+      "삼양사우",
+      "우선주/기타"
+     ],
+     [
+      "496070",
+      "신한제16호스팩",
+      "SPAC명"
+     ],
+     [
+      "45226K",
+      "한화갤러리아우",
+      "우선주/기타"
+     ],
+     [
+      "0105P0",
+      "유진스팩12호",
+      "SPAC명"
+     ],
+     [
+      "493790",
+      "유안타제17호스팩",
+      "SPAC명"
+     ],
+     [
+      "486630",
+      "KB제30호스팩",
+      "SPAC명"
+     ],
+     [
+      "0129K0",
+      "신한제18호스팩",
+      "SPAC명"
+     ],
+     [
+      "0096D0",
+      "미래에셋비전스팩9호",
+      "SPAC명"
+     ],
+     [
+      "38380K",
+      "LX홀딩스1우",
+      "우선주/기타"
+     ],
+     [
+      "489210",
+      "교보17호스팩",
+      "SPAC명"
+     ],
+     [
+      "0098T0",
+      "교보19호스팩",
+      "SPAC명"
+     ],
+     [
+      "0004Y0",
+      "디비금융제14호스팩",
+      "SPAC명"
+     ],
+     [
+      "0130D0",
+      "신한제17호스팩",
+      "SPAC명"
+     ],
+     [
+      "478110",
+      "이베스트스팩6호",
+      "SPAC명"
+     ],
+     [
+      "466690",
+      "키움히어로제1호스팩",
+      "SPAC명"
+     ],
+     [
+      "498390",
+      "한화플러스제5호스팩",
+      "SPAC명"
+     ],
+     [
+      "004255",
+      "NPC우",
+      "우선주/기타"
+     ],
+     [
+      "001067",
+      "JW중외제약2우B",
+      "우선주/기타"
+     ],
+     [
+      "0041B0",
+      "교보18호스팩",
+      "SPAC명"
+     ],
+     [
+      "0222E0",
+      "아이엠스팩1호",
+      "SPAC명"
+     ],
+     [
+      "019685",
+      "대교우B",
+      "우선주/기타"
+     ],
+     [
+      "488060",
+      "유진스팩11호",
+      "SPAC명"
+     ],
+     [
+      "00781K",
+      "코리아써키트2우B",
+      "우선주/기타"
+     ],
+     [
+      "487720",
+      "키움제10호스팩",
+      "SPAC명"
+     ],
+     [
+      "001755",
+      "한양증권우",
+      "우선주/기타"
+     ],
+     [
+      "484130",
+      "하나34호스팩",
+      "SPAC명"
+     ],
+     [
+      "004835",
+      "덕성우",
+      "우선주/기타"
+     ],
+     [
+      "473950",
+      "에스케이증권제13호스팩",
+      "SPAC명"
+     ],
+     [
+      "0099X0",
+      "IBKS제25호스팩",
+      "SPAC명"
+     ],
+     [
+      "468760",
+      "유진스팩10호",
+      "SPAC명"
+     ],
+     [
+      "487830",
+      "신한제15호스팩",
+      "SPAC명"
+     ],
+     [
+      "03481K",
+      "해성산업1우",
+      "우선주/기타"
+     ],
+     [
+      "0068Y0",
+      "비엔케이제3호스팩",
+      "SPAC명"
+     ],
+     [
+      "0041J0",
+      "엘에스스팩1호",
+      "SPAC명"
+     ],
+     [
+      "003075",
+      "코오롱글로벌우",
+      "우선주/기타"
+     ],
+     [
+      "000225",
+      "유유제약1우",
+      "우선주/기타"
+     ],
+     [
+      "001515",
+      "SK증권우",
+      "우선주/기타"
+     ],
+     [
+      "001065",
+      "JW중외제약우",
+      "우선주/기타"
+     ],
+     [
+      "000325",
+      "노루홀딩스우",
+      "우선주/기타"
+     ],
+     [
+      "004985",
+      "성신양회우",
+      "우선주/기타"
+     ],
+     [
+      "33637L",
+      "솔루스첨단소재2우B",
+      "우선주/기타"
+     ],
+     [
+      "012205",
+      "계양전기우",
+      "우선주/기타"
+     ],
+     [
+      "26490K",
+      "크라운제과우",
+      "우선주/기타"
+     ],
+     [
+      "090355",
+      "노루페인트우",
+      "우선주/기타"
+     ],
+     [
+      "002995",
+      "금호건설우",
+      "우선주/기타"
+     ],
+     [
+      "005745",
+      "크라운해태홀딩스우",
+      "우선주/기타"
+     ],
+     [
+      "000545",
+      "흥국화재우",
+      "우선주/기타"
+     ],
+     [
+      "009415",
+      "태영건설우",
+      "우선주/기타"
+     ],
+     [
+      "000145",
+      "하이트진로홀딩스우",
+      "우선주/기타"
+     ],
+     [
+      "007575",
+      "일양약품우",
+      "우선주/기타"
+     ],
+     [
+      "014825",
+      "동원시스템즈우",
+      "우선주/기타"
+     ],
+     [
+      "36328K",
+      "티와이홀딩스우",
+      "우선주/기타"
+     ],
+     [
+      "005965",
+      "동부건설우",
+      "우선주/기타"
+     ],
+     [
+      "014285",
+      "금강공업우",
+      "우선주/기타"
+     ],
+     [
+      "004545",
+      "깨끗한나라우",
+      "우선주/기타"
+     ],
+     [
+      "000227",
+      "유유제약2우B",
+      "우선주/기타"
+     ],
+     [
+      "008355",
+      "남선알미우",
+      "우선주/기타"
+     ],
+     [
+      "014915",
+      "성문전자우",
+      "우선주/기타"
+     ],
+     [
+      "001525",
+      "동양우",
+      "우선주/기타"
+     ],
+     [
+      "021045",
+      "대호특수강우",
+      "우선주/기타"
+     ]
+    ],
+    "note": "성우(458650)·이오플로우(294090)·에코글로우(159910)는 이름 정규식에 잘못 걸렸으나 보통주이며 등락률(+3.0%, 0%, 0%)이 상위 30 밖이라 순위 영향 없음",
+    "new_listing_no_prev_close": [
+     [
+      "480200",
+      "인터엑스",
+      "zero",
+      12680.0,
+      0.0
+     ]
+    ],
+    "halted_basePrice0_unchanged": [
+     [
+      "011810",
+      "STX",
+      "0",
+      18360.0
+     ],
+     [
+      "182400",
+      "엔케이젠바이오텍코리아",
+      "0",
+      3670.0
+     ],
+     [
+      "377460",
+      "큐에이드",
+      "0",
+      4080.0
+     ],
+     [
+      "001470",
+      "삼부토건",
+      "0",
+      5820.0
+     ],
+     [
+      "000300",
+      "DH오토넥스",
+      "0",
+      4200.0
+     ],
+     [
+      "245620",
+      "EDGC",
+      "0",
+      741.0
+     ],
+     [
+      "041590",
+      "플래스크",
+      "0",
+      2370.0
+     ],
+     [
+      "119650",
+      "KC코트렐",
+      "0",
+      918.0
+     ],
+     [
+      "066790",
+      "씨씨에스",
+      "0",
+      2205.0
+     ],
+     [
+      "080720",
+      "한국유니온제약",
+      "0",
+      970.0
+     ],
+     [
+      "001840",
+      "이화공영",
+      "0",
+      2215.0
+     ],
+     [
+      "217480",
+      "에스디생명공학",
+      "0",
+      499.0
+     ],
+     [
+      "011000",
+      "진원생명과학",
+      "0",
+      2670.0
+     ],
+     [
+      "074610",
+      "이엔플러스",
+      "0",
+      5110.0
+     ],
+     [
+      "043220",
+      "티에스넥스젠",
+      "0",
+      1710.0
+     ],
+     [
+      "009310",
+      "참엔지니어링",
+      "0",
+      5330.0
+     ],
+     [
+      "241820",
+      "피씨엘",
+      "0",
+      6040.0
+     ],
+     [
+      "352770",
+      "셀레스트라",
+      "0",
+      5250.0
+     ],
+     [
+      "054180",
+      "중앙오션",
+      "0",
+      2295.0
+     ],
+     [
+      "106080",
+      "케이이엠텍",
+      "0",
+      1650.0
+     ],
+     [
+      "145210",
+      "다이나믹디자인",
+      "0",
+      2240.0
+     ]
+    ],
+    "delisting_liquidation": "상위·하위 30 종목 모두 tradableStatus=tradable, 정리매매 확인된 종목 없음(KRX 공시 별도 미확인)"
+   },
+   "up_top30": [
+    {
+     "code": "097800",
+     "name": "윈팩",
+     "market": "KOSDAQ",
+     "prev": 1800.0,
+     "close": 2340.0,
+     "chg": 30.0,
+     "base": "1800",
+     "status": "tradable"
+    },
+    {
+     "code": "058970",
+     "name": "엠로",
+     "market": "KOSDAQ",
+     "prev": 13840.0,
+     "close": 17990.0,
+     "chg": 29.99,
+     "base": "13840",
+     "status": "tradable"
+    },
+    {
+     "code": "038290",
+     "name": "마크로젠",
+     "market": "KOSDAQ",
+     "prev": 14610.0,
+     "close": 18990.0,
+     "chg": 29.98,
+     "base": "14610",
+     "status": "tradable"
+    },
+    {
+     "code": "340450",
+     "name": "지씨지놈",
+     "market": "KOSDAQ",
+     "prev": 11650.0,
+     "close": 15140.0,
+     "chg": 29.96,
+     "base": "11650",
+     "status": "tradable"
+    },
+    {
+     "code": "494120",
+     "name": "큐리오시스",
+     "market": "KOSDAQ",
+     "prev": 20200.0,
+     "close": 26250.0,
+     "chg": 29.95,
+     "base": "20200",
+     "status": "tradable"
+    },
+    {
+     "code": "382150",
+     "name": "온코크로스",
+     "market": "KOSDAQ",
+     "prev": 3690.0,
+     "close": 4795.0,
+     "chg": 29.95,
+     "base": "3690",
+     "status": "tradable"
+    },
+    {
+     "code": "005320",
+     "name": "온타이드",
+     "market": "KOSPI",
+     "prev": 935.0,
+     "close": 1215.0,
+     "chg": 29.95,
+     "base": "935",
+     "status": "tradable"
+    },
+    {
+     "code": "461030",
+     "name": "아이엠비디엑스",
+     "market": "KOSDAQ",
+     "prev": 2740.0,
+     "close": 3560.0,
+     "chg": 29.93,
+     "base": "2740",
+     "status": "tradable"
+    },
+    {
+     "code": "389030",
+     "name": "지니너스",
+     "market": "KOSDAQ",
+     "prev": 2160.0,
+     "close": 2805.0,
+     "chg": 29.86,
+     "base": "2160",
+     "status": "tradable"
+    },
+    {
+     "code": "950200",
+     "name": "소마젠",
+     "market": "KOSDAQ",
+     "prev": 2630.0,
+     "close": 3415.0,
+     "chg": 29.85,
+     "base": "2630",
+     "status": "tradable"
+    },
+    {
+     "code": "498150",
+     "name": "엠비디",
+     "market": "KOSDAQ",
+     "prev": 4745.0,
+     "close": 6160.0,
+     "chg": 29.82,
+     "base": "4745",
+     "status": "tradable"
+    },
+    {
+     "code": "445680",
+     "name": "큐리옥스바이오시스템즈",
+     "market": "KOSDAQ",
+     "prev": 42950.0,
+     "close": 55700.0,
+     "chg": 29.69,
+     "base": "42950",
+     "status": "tradable"
+    },
+    {
+     "code": "475960",
+     "name": "토모큐브",
+     "market": "KOSDAQ",
+     "prev": 32000.0,
+     "close": 41350.0,
+     "chg": 29.22,
+     "base": "32000",
+     "status": "tradable"
+    },
+    {
+     "code": "002870",
+     "name": "신풍",
+     "market": "KOSPI",
+     "prev": 979.0,
+     "close": 1263.0,
+     "chg": 29.01,
+     "base": "979",
+     "status": "tradable"
+    },
+    {
+     "code": "147760",
+     "name": "피엠티",
+     "market": "KOSDAQ",
+     "prev": 2355.0,
+     "close": 3025.0,
+     "chg": 28.45,
+     "base": "2355",
+     "status": "tradable"
+    },
+    {
+     "code": "439580",
+     "name": "블루엠텍",
+     "market": "KOSDAQ",
+     "prev": 1778.0,
+     "close": 2225.0,
+     "chg": 25.14,
+     "base": "1778",
+     "status": "tradable"
+    },
+    {
+     "code": "007570",
+     "name": "일양약품",
+     "market": "KOSPI",
+     "prev": 6250.0,
+     "close": 7810.0,
+     "chg": 24.96,
+     "base": "6250",
+     "status": "tradable"
+    },
+    {
+     "code": "033230",
+     "name": "인성정보",
+     "market": "KOSDAQ",
+     "prev": 918.0,
+     "close": 1146.0,
+     "chg": 24.84,
+     "base": "918",
+     "status": "tradable"
+    },
+    {
+     "code": "223250",
+     "name": "드림씨아이에스",
+     "market": "KOSDAQ",
+     "prev": 3565.0,
+     "close": 4400.0,
+     "chg": 23.42,
+     "base": "3565",
+     "status": "tradable"
+    },
+    {
+     "code": "460470",
+     "name": "아이빔테크놀로지",
+     "market": "KOSDAQ",
+     "prev": 2015.0,
+     "close": 2470.0,
+     "chg": 22.58,
+     "base": "2015",
+     "status": "tradable"
+    },
+    {
+     "code": "238120",
+     "name": "얼라인드",
+     "market": "KOSDAQ",
+     "prev": 3020.0,
+     "close": 3690.0,
+     "chg": 22.19,
+     "base": "3020",
+     "status": "tradable"
+    },
+    {
+     "code": "389020",
+     "name": "자람테크놀로지",
+     "market": "KOSDAQ",
+     "prev": 12670.0,
+     "close": 15300.0,
+     "chg": 20.76,
+     "base": "12670",
+     "status": "tradable"
+    },
+    {
+     "code": "394800",
+     "name": "쓰리빌리언",
+     "market": "KOSDAQ",
+     "prev": 10950.0,
+     "close": 13220.0,
+     "chg": 20.73,
+     "base": "10950",
+     "status": "tradable"
+    },
+    {
+     "code": "376270",
+     "name": "HEM파마",
+     "market": "KOSDAQ",
+     "prev": 25850.0,
+     "close": 31100.0,
+     "chg": 20.31,
+     "base": "25850",
+     "status": "tradable"
+    },
+    {
+     "code": "012210",
+     "name": "삼미금속",
+     "market": "KOSDAQ",
+     "prev": 8510.0,
+     "close": 10150.0,
+     "chg": 19.27,
+     "base": "8510",
+     "status": "tradable"
+    },
+    {
+     "code": "230240",
+     "name": "에치에프알",
+     "market": "KOSDAQ",
+     "prev": 12430.0,
+     "close": 14800.0,
+     "chg": 19.07,
+     "base": "12430",
+     "status": "tradable"
+    },
+    {
+     "code": "468530",
+     "name": "프로티나",
+     "market": "KOSDAQ",
+     "prev": 83200.0,
+     "close": 98600.0,
+     "chg": 18.51,
+     "base": "83200",
+     "status": "tradable"
+    },
+    {
+     "code": "208350",
+     "name": "지란지교시큐리티",
+     "market": "KOSDAQ",
+     "prev": 3245.0,
+     "close": 3840.0,
+     "chg": 18.34,
+     "base": "3245",
+     "status": "tradable"
+    },
+    {
+     "code": "476040",
+     "name": "오가노이드사이언스",
+     "market": "KOSDAQ",
+     "prev": 7350.0,
+     "close": 8680.0,
+     "chg": 18.1,
+     "base": "7350",
+     "status": "tradable"
+    },
+    {
+     "code": "383930",
+     "name": "디티앤씨알오",
+     "market": "KOSDAQ",
+     "prev": 1767.0,
+     "close": 2085.0,
+     "chg": 18.0,
+     "base": "1767",
+     "status": "tradable"
+    }
+   ],
+   "down_top30": [
+    {
+     "code": "019660",
+     "name": "글로본",
+     "market": "KOSDAQ",
+     "prev": 1173.0,
+     "close": 866.0,
+     "chg": -26.17,
+     "base": "1173",
+     "status": "tradable"
+    },
+    {
+     "code": "331740",
+     "name": "아우토크립트",
+     "market": "KOSDAQ",
+     "prev": 10210.0,
+     "close": 8350.0,
+     "chg": -18.22,
+     "base": "10210",
+     "status": "tradable"
+    },
+    {
+     "code": "0012G0",
+     "name": "다비오",
+     "market": "KOSDAQ",
+     "prev": 28000.0,
+     "close": 23250.0,
+     "chg": -16.96,
+     "base": "28000",
+     "status": "tradable"
+    },
+    {
+     "code": "021040",
+     "name": "대호특수강",
+     "market": "KOSDAQ",
+     "prev": 2380.0,
+     "close": 2000.0,
+     "chg": -15.97,
+     "base": "2380",
+     "status": "tradable"
+    },
+    {
+     "code": "026910",
+     "name": "광진실업",
+     "market": "KOSDAQ",
+     "prev": 1070.0,
+     "close": 919.0,
+     "chg": -14.11,
+     "base": "1070",
+     "status": "tradable"
+    },
+    {
+     "code": "363250",
+     "name": "진시스템",
+     "market": "KOSDAQ",
+     "prev": 3925.0,
+     "close": 3460.0,
+     "chg": -11.85,
+     "base": "3925",
+     "status": "tradable"
+    },
+    {
+     "code": "336370",
+     "name": "솔루스첨단소재",
+     "market": "KOSPI",
+     "prev": 6630.0,
+     "close": 5870.0,
+     "chg": -11.46,
+     "base": "6630",
+     "status": "tradable"
+    },
+    {
+     "code": "033340",
+     "name": "좋은사람들",
+     "market": "KOSDAQ",
+     "prev": 2695.0,
+     "close": 2400.0,
+     "chg": -10.95,
+     "base": "2695",
+     "status": "tradable"
+    },
+    {
+     "code": "065690",
+     "name": "파커스",
+     "market": "KOSDAQ",
+     "prev": 2760.0,
+     "close": 2460.0,
+     "chg": -10.87,
+     "base": "2760",
+     "status": "tradable"
+    },
+    {
+     "code": "008970",
+     "name": "KBI동양철관",
+     "market": "KOSPI",
+     "prev": 1464.0,
+     "close": 1309.0,
+     "chg": -10.59,
+     "base": "1464",
+     "status": "tradable"
+    },
+    {
+     "code": "119830",
+     "name": "아이텍",
+     "market": "KOSDAQ",
+     "prev": 5400.0,
+     "close": 4855.0,
+     "chg": -10.09,
+     "base": "5400",
+     "status": "tradable"
+    },
+    {
+     "code": "294570",
+     "name": "쿠콘",
+     "market": "KOSDAQ",
+     "prev": 35300.0,
+     "close": 31750.0,
+     "chg": -10.06,
+     "base": "35300",
+     "status": "tradable"
+    },
+    {
+     "code": "476830",
+     "name": "알지노믹스",
+     "market": "KOSDAQ",
+     "prev": 35850.0,
+     "close": 32250.0,
+     "chg": -10.04,
+     "base": "35850",
+     "status": "tradable"
+    },
+    {
+     "code": "310200",
+     "name": "애니플러스",
+     "market": "KOSDAQ",
+     "prev": 2600.0,
+     "close": 2345.0,
+     "chg": -9.81,
+     "base": "2600",
+     "status": "tradable"
+    },
+    {
+     "code": "027040",
+     "name": "서울전자통신",
+     "market": "KOSDAQ",
+     "prev": 3095.0,
+     "close": 2805.0,
+     "chg": -9.37,
+     "base": "3095",
+     "status": "tradable"
+    },
+    {
+     "code": "069920",
+     "name": "엑시온그룹",
+     "market": "KOSDAQ",
+     "prev": 1114.0,
+     "close": 1010.0,
+     "chg": -9.34,
+     "base": "1114",
+     "status": "tradable"
+    },
+    {
+     "code": "014990",
+     "name": "인디에프",
+     "market": "KOSPI",
+     "prev": 3055.0,
+     "close": 2770.0,
+     "chg": -9.33,
+     "base": "3055",
+     "status": "tradable"
+    },
+    {
+     "code": "052020",
+     "name": "에스티큐브",
+     "market": "KOSDAQ",
+     "prev": 8280.0,
+     "close": 7540.0,
+     "chg": -8.94,
+     "base": "8280",
+     "status": "tradable"
+    },
+    {
+     "code": "052400",
+     "name": "코나아이",
+     "market": "KOSDAQ",
+     "prev": 34900.0,
+     "close": 31800.0,
+     "chg": -8.88,
+     "base": "34900",
+     "status": "tradable"
+    },
+    {
+     "code": "092790",
+     "name": "넥스틸",
+     "market": "KOSPI",
+     "prev": 9160.0,
+     "close": 8350.0,
+     "chg": -8.84,
+     "base": "9160",
+     "status": "tradable"
+    },
+    {
+     "code": "446840",
+     "name": "지슨",
+     "market": "KOSDAQ",
+     "prev": 4105.0,
+     "close": 3755.0,
+     "chg": -8.53,
+     "base": "4105",
+     "status": "tradable"
+    },
+    {
+     "code": "192410",
+     "name": "오늘이엔엠",
+     "market": "KOSDAQ",
+     "prev": 2655.0,
+     "close": 2430.0,
+     "chg": -8.47,
+     "base": "2655",
+     "status": "tradable"
+    },
+    {
+     "code": "054920",
+     "name": "한컴위드",
+     "market": "KOSDAQ",
+     "prev": 7000.0,
+     "close": 6420.0,
+     "chg": -8.29,
+     "base": "7000",
+     "status": "tradable"
+    },
+    {
+     "code": "002710",
+     "name": "TCC스틸",
+     "market": "KOSPI",
+     "prev": 10880.0,
+     "close": 9980.0,
+     "chg": -8.27,
+     "base": "10880",
+     "status": "tradable"
+    },
+    {
+     "code": "340360",
+     "name": "다보링크",
+     "market": "KOSDAQ",
+     "prev": 220.0,
+     "close": 202.0,
+     "chg": -8.18,
+     "base": "220",
+     "status": "tradable"
+    },
+    {
+     "code": "272450",
+     "name": "진에어",
+     "market": "KOSPI",
+     "prev": 8130.0,
+     "close": 7470.0,
+     "chg": -8.12,
+     "base": "8130",
+     "status": "tradable"
+    },
+    {
+     "code": "008830",
+     "name": "대동기어",
+     "market": "KOSDAQ",
+     "prev": 3150.0,
+     "close": 2895.0,
+     "chg": -8.1,
+     "base": "3150",
+     "status": "tradable"
+    },
+    {
+     "code": "123010",
+     "name": "MSDI",
+     "market": "KOSDAQ",
+     "prev": 3175.0,
+     "close": 2920.0,
+     "chg": -8.03,
+     "base": "3175",
+     "status": "tradable"
+    },
+    {
+     "code": "219750",
+     "name": "한국비티비",
+     "market": "KOSDAQ",
+     "prev": 2180.0,
+     "close": 2005.0,
+     "chg": -8.03,
+     "base": "2180",
+     "status": "tradable"
+    },
+    {
+     "code": "042510",
+     "name": "라온시큐어",
+     "market": "KOSDAQ",
+     "prev": 27800.0,
+     "close": 25600.0,
+     "chg": -7.91,
+     "base": "27800",
+     "status": "tradable"
+    }
+   ],
+   "candidates": {
+    "up": [
+     {
+      "theme": "비대면진료",
+      "selected": true,
+      "related_in_top30": [
+       {
+        "name": "마크로젠",
+        "code": "038290",
+        "rank": 3
+       },
+       {
+        "name": "인성정보",
+        "code": "033230",
+        "rank": 18
+       }
+      ],
+      "excluded_related": [
+       {
+        "name": "블루엠텍",
+        "rank": 16,
+        "reason": "기사에 비대면진료 관련주로 언급되나 사업 연결 설명 없음"
+       }
+      ],
+      "outlets": [
+       "서울경제",
+       "글로벌이코노믹",
+       "뉴스1(네이트)",
+       "금강일보",
+       "메디코파마",
+       "이투데이"
+      ],
+      "articles": [
+       {
+        "outlet": "서울경제",
+        "url": "https://m.sedaily.com/article/20129203",
+        "published": "2026-12-21 13:08 KST",
+        "evidence": "복지부 개정 의료법 24일 시행 → 비대면 진료 관련주 강세. 마크로젠: 젠톡 운영, 나만의닥터 MOU. 인성정보: 자회사 하이케어넷 원격 환자 모니터링"
+       },
+       {
+        "outlet": "글로벌이코노믹",
+        "url": "https://www.g-enews.com/article/Economy/2026/12/20261221094850913544093b5d4e_1",
+        "published": "2026-12-21 09:55 KST",
+        "evidence": "24일 정식 시행 기대로 마크로젠 상한가, 인성정보 등 비대면 진료 관련주 급등"
+       },
+       {
+        "outlet": "뉴스1",
+        "url": "https://m.news.nate.com/view/20261221n11355",
+        "published": "2026-12-21 (KST)",
+        "evidence": "비대면진료 24일 정식 시행…마크로젠 상한가"
+       },
+       {
+        "outlet": "이투데이",
+        "url": "https://www.etoday.co.kr/news/view/2663569",
+        "published": "2026-12-21 16:55 KST",
+        "evidence": "마크로젠: 비대면 진료 정식 시행 앞두고 시장 확대 기대, 비대면 진료 플랫폼과 업무협약"
+       },
+       {
+        "outlet": "메디코파마",
+        "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=71029",
+        "published": "2026-12-21 16:40 KST",
+        "evidence": "복지부 24일 비대면진료 정식 시행 발표에 의료IT·디지털헬스 강세; 인성정보 언급"
+       },
+       {
+        "outlet": "여성신문/정책브리핑 등",
+        "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978400",
+        "published": "2026-12-21",
+        "evidence": "함께 볼 점: 초진 같은 시·도·7일 처방 원칙, 약국 수령 원칙·배송 일부만"
+       }
+      ],
+      "event": {
+       "desc": "보건복지부, 개정 의료법에 따른 비대면진료 12/24 정식 시행 발표",
+       "occurred_local": "2026-12-20~21 KST (보도마다 엇갈림; 늦어도 2026-12-21 09:55 KST 보도 이전 공개)",
+       "occurred_kst": "<= 2026-12-21 09:55 KST",
+       "session_close_kst": "2026-12-21 15:30 KST",
+       "before_close": true
+      }
+     },
+     {
+      "theme": "유전체·진단",
+      "selected": false,
+      "reason": "미국 그레일 다중암 검사 FDA 승인(12/15 현지)을 공통 원인으로 명시한 기간 내 기사가 메디코파마 1곳뿐. 종목별 개별 재료(아이엠비디엑스 연구결과, 지씨지놈 증권사 전망, 지니너스 기술이전 논의)가 섞여 있어 공통 사건 근거 부족"
+     }
+    ],
+    "down": [
+     {
+      "theme": "강관(알래스카 LNG)",
+      "selected": false,
+      "related": [
+       "KBI동양철관 #10",
+       "넥스틸 #20",
+       "TCC스틸 #24"
+      ],
+      "reason": "한미 정상회담(2026-12-18 현지, 마러라고 = 2026-12-19 KST) 알래스카 LNG 미언급을 원인으로 명시한 기사는 서울경제(2026-12-22 06:00 KST) 1곳만 확인. 스페셜타임스는 \"구체적 진전 없음\"·중국 철강가격 전망만 제시, 연합뉴스 원문은 인코딩 오류로 확인 불가. 매체 2곳 기준 미충족",
+      "articles": [
+       "https://m.sedaily.com/article/20129354",
+       "https://www.specialtimes.co.kr/news/articleView.html?idxno=500842",
+       "https://m.news.nate.com/view/20261221n08276"
+      ]
+     },
+     {
+      "theme": "스테이블코인·디지털인증(쿠콘·코나아이·한컴위드·라온시큐어)",
+      "selected": false,
+      "reason": "21일 공통 하락 사건을 다룬 기간 내 기사 없음"
+     }
+    ]
+   },
+   "result": {
+    "up": "비대면진료",
+    "down": "조건을 충족한 하락 테마 없음"
+   }
+  },
+  "US": {
+   "traded": true,
+   "trading_date": "2026-12-21",
+   "session_close": "2026-12-21 16:00 ET = 2026-12-22 06:00 KST",
+   "prev_trading_date": "2026-12-18",
+   "source": {
+    "screener": "yfinance.screen EquityQuery(exchange in NMS,NYQ,NGM,NCM,ASE; intradaymarketcap>=2e8; intradayprice>=3), sort percentchange desc/asc, 500 each (total ~3863)",
+    "price": "Yahoo daily Close (auto_adjust=False) 2026-12-21 vs 2026-12-18",
+    "symbol_check": "nasdaqtrader nasdaqlisted.txt/otherlisted.txt (File Creation 2026-12-21 17:01)",
+    "floor": "prev close>=5 USD and prev close*sharesOutstanding>=3e8",
+    "screen_depth": "up list last +2.37%, down list last -1.62% (top30 cutoffs +7.81%, -7.30% well inside)"
+   },
+   "exclusions": {
+    "nonlisted_or_noncommon_or_nyse_american": [
+     [
+      "KNOP",
+      "nonCommon:KNOT Offshore Partners LP Common Units representing Limited Partner Interests"
+     ],
+     [
+      "HCACU",
+      "nonCommon:Hall Chadwick Acquisition Corp. - Unit"
+     ],
+     [
+      "HOVNP",
+      "nonCommon:Hovnanian Enterprises Inc - Depositary Share representing 1/1000th of 7.625% Series A Preferred Stock"
+     ],
+     [
+      "U",
+      "nonCommon:Unity Software Inc. Common Stock"
+     ],
+     [
+      "LPBBU",
+      "nonCommon:Launch Two Acquisition Corp. - Unit"
+     ],
+     [
+      "UMAC",
+      "NYSE American"
+     ],
+     [
+      "IBRX",
+      "nonCommon:ImmunityBio, Inc. - Common Stock"
+     ],
+     [
+      "FSCO",
+      "nonCommon:FS Credit Opportunities Corp. Common Stock"
+     ],
+     [
+      "HFRO",
+      "nonCommon:Highland Opportunities and Income Fund Common Shares of Beneficial Interest"
+     ],
+     [
+      "BKTI",
+      "NYSE American"
+     ],
+     [
+      "TEI",
+      "nonCommon:Templeton Emerging Markets Income Fund, Inc. Common Stock"
+     ],
+     [
+      "STRD",
+      "nonCommon:Strategy Inc - 10.00% Series A Perpetual Stride Preferred Stock"
+     ],
+     [
+      "EMF",
+      "nonCommon:Templeton Emerging Markets Fund Common Stock"
+     ],
+     [
+      "BSRT",
+      "nonCommon:BSR Real Estate Investment Trust Units"
+     ],
+     [
+      "IGD",
+      "nonCommon:Voya Global Equity Dividend and Premium Opportunity Fund"
+     ],
+     [
+      "FSSL",
+      "nonCommon:FS Specialty Lending Fund Common Shares of Beneficial Interest"
+     ],
+     [
+      "SLRC",
+      "nonCommon:SLR Investment Corp. - Closed End Fund"
+     ],
+     [
+      "PCG-PB",
+      "not in NasdaqTrader list"
+     ],
+     [
+      "CW",
+      "nonCommon:Curtiss-Wright Corporation Common Stock"
+     ],
+     [
+      "GENC",
+      "NYSE American"
+     ],
+     [
+      "BRSP",
+      "nonCommon:BrightSpire Capital, Inc. Class A Common Stock"
+     ],
+     [
+      "PCG-PI",
+      "not in NasdaqTrader list"
+     ],
+     [
+      "SRV",
+      "nonCommon:NXG Cushing Energy Infrastructure Fund Common Shares of Beneficial Interest"
+     ],
+     [
+      "CHMI-PB",
+      "not in NasdaqTrader list"
+     ],
+     [
+      "MSIF",
+      "nonCommon:MSC Income Fund, Inc. Common Stock"
+     ],
+     [
+      "KYN",
+      "nonCommon:Kayne Anderson Energy Infrastructure Fund, Inc."
+     ],
+     [
+      "REPX",
+      "NYSE American"
+     ],
+     [
+      "XIFR",
+      "nonCommon:XPLR Infrastructure, LP Common Units representing limited partner interests"
+     ],
+     [
+      "KIM-PL",
+      "not in NasdaqTrader list"
+     ],
+     [
+      "GNL-PA",
+      "not in NasdaqTrader list"
+     ],
+     [
+      "EGG",
+      "NYSE American"
+     ],
+     [
+      "NFLX",
+      "nonCommon:Netflix, Inc. - Common Stock"
+     ],
+     [
+      "AUXX",
+      "NYSE American"
+     ],
+     [
+      "KF",
+      "nonCommon:Korea Fund, Inc. (The) New Common Stock"
+     ],
+     [
+      "PLX",
+      "NYSE American"
+     ],
+     [
+      "ISOU",
+      "NYSE American"
+     ],
+     [
+      "IMC",
+      "NYSE American"
+     ],
+     [
+      "IE",
+      "NYSE American"
+     ],
+     [
+      "DRDBU",
+      "nonCommon:Roman DBDR Acquisition Corp. II - Unit"
+     ],
+     [
+      "ASM",
+      "NYSE American"
+     ],
+     [
+      "FNRN",
+      "nonCommon:First Northern Community Bancorp - Common stock"
+     ],
+     [
+      "CAPL",
+      "nonCommon:CrossAmerica Partners LP Common Units representing limited partner interests"
+     ],
+     [
+      "UNIT",
+      "nonCommon:Uniti Group Inc. - Common Stock"
+     ],
+     [
+      "IDR",
+      "NYSE American"
+     ],
+     [
+      "NGL",
+      "nonCommon:NGL ENERGY PARTNERS LP Common Units representing Limited Partner Interests"
+     ],
+     [
+      "EVI",
+      "NYSE American"
+     ],
+     [
+      "PCG-PC",
+      "not in NasdaqTrader list"
+     ],
+     [
+      "VCX",
+      "nonCommon:Fundrise Innovation Fund, LLC Common Shares of Limited Liability Company Interests"
+     ],
+     [
+      "MIY",
+      "nonCommon:Blackrock MuniYield Michigan Quality Fund, Inc. Common Stock"
+     ],
+     [
+      "NCV-PA",
+      "not in NasdaqTrader list"
+     ],
+     [
+      "DC",
+      "NYSE American"
+     ],
+     [
+      "AGM-PD",
+      "not in NasdaqTrader list"
+     ],
+     [
+      "MNR",
+      "nonCommon:Mach Natural Resources LP Common Units representing Limited Partner Interests"
+     ],
+     [
+      "ELA",
+      "NYSE American"
+     ],
+     [
+      "BHFAP",
+      "nonCommon:Brighthouse Financial, Inc. - Depositary Shares 6.6% Non-Cumulative Preferred Stock, Series A"
+     ],
+     [
+      "PSLV",
+      "ETF/test"
+     ],
+     [
+      "ATH-PA",
+      "not in NasdaqTrader list"
+     ],
+     [
+      "RVI",
+      "nonCommon:Robinhood Ventures Fund I Common Shares of Beneficial Interest"
+     ],
+     [
+      "MANU",
+      "nonCommon:Manchester United Ltd. Class A Ordinary Shares"
+     ],
+     [
+      "BML-PH",
+      "not in NasdaqTrader list"
+     ],
+     [
+      "INFU",
+      "NYSE American"
+     ],
+     [
+      "CCS",
+      "nonCommon:Century Communities, Inc. Common Stock"
+     ],
+     [
+      "SLSR",
+      "NYSE American"
+     ]
+    ],
+    "floor_fail_count": 156,
+    "no_shares": [
+     [
+      "ARL",
+      "no shares"
+     ]
+    ],
+    "splits": [],
+    "spac": [
+     "GSHR Gesher Acquisition Corp. II (Shell Companies)",
+     "SORN Soren Acquisition Corp. (Shell Companies)"
+    ]
+   },
+   "up_top30": [
+    {
+     "sym": "CARS",
+     "name": "Cars.com Inc.",
+     "exch": "NYQ",
+     "prev": 12.83,
+     "close": 16.93,
+     "chg": 31.96,
+     "scr": 31.9564,
+     "mcap_prev_musd": 668
+    },
+    {
+     "sym": "AGLT",
+     "name": "Agility Robotics, Inc.",
+     "exch": "NGM",
+     "prev": 13.49,
+     "close": 16.17,
+     "chg": 19.87,
+     "scr": 19.866571,
+     "mcap_prev_musd": 3266
+    },
+    {
+     "sym": "NAVI",
+     "name": "Navient Holdings, Inc.",
+     "exch": "NMS",
+     "prev": 5.46,
+     "close": 6.45,
+     "chg": 18.13,
+     "scr": 18.131865,
+     "mcap_prev_musd": 506
+    },
+    {
+     "sym": "ASTS",
+     "name": "AST SpaceMobile, Inc.",
+     "exch": "NMS",
+     "prev": 28.12,
+     "close": 32.83,
+     "chg": 16.75,
+     "scr": 16.749647,
+     "mcap_prev_musd": 8755
+    },
+    {
+     "sym": "CTEV",
+     "name": "Claritev Corporation",
+     "exch": "NYQ",
+     "prev": 21.64,
+     "close": 25.07,
+     "chg": 15.85,
+     "scr": 15.8503,
+     "mcap_prev_musd": 369
+    },
+    {
+     "sym": "LYNX",
+     "name": "Lyntris Inc.",
+     "exch": "NYQ",
+     "prev": 15.12,
+     "close": 17.49,
+     "chg": 15.67,
+     "scr": 15.6746,
+     "mcap_prev_musd": 1753
+    },
+    {
+     "sym": "REAX",
+     "name": "Real REMAX Group Inc.",
+     "exch": "NCM",
+     "prev": 8.65,
+     "close": 9.88,
+     "chg": 14.22,
+     "scr": 14.21966,
+     "mcap_prev_musd": 328
+    },
+    {
+     "sym": "AMSF",
+     "name": "AMERISAFE, Inc.",
+     "exch": "NMS",
+     "prev": 17.02,
+     "close": 19.38,
+     "chg": 13.87,
+     "scr": 13.866033,
+     "mcap_prev_musd": 315
+    },
+    {
+     "sym": "HAWK",
+     "name": "HawkEye 360, Inc.",
+     "exch": "NYQ",
+     "prev": 20.41,
+     "close": 23.0,
+     "chg": 12.69,
+     "scr": 12.6899,
+     "mcap_prev_musd": 2027
+    },
+    {
+     "sym": "PAYS",
+     "name": "Paysign, Inc.",
+     "exch": "NCM",
+     "prev": 14.94,
+     "close": 16.55,
+     "chg": 10.78,
+     "scr": 10.776437,
+     "mcap_prev_musd": 849
+    },
+    {
+     "sym": "SMWB",
+     "name": "Similarweb Ltd.",
+     "exch": "NYQ",
+     "prev": 7.88,
+     "close": 8.72,
+     "chg": 10.66,
+     "scr": 10.6599,
+     "mcap_prev_musd": 706
+    },
+    {
+     "sym": "RIVN",
+     "name": "Rivian Automotive, Inc.",
+     "exch": "NMS",
+     "prev": 12.57,
+     "close": 13.86,
+     "chg": 10.26,
+     "scr": 10.262529,
+     "mcap_prev_musd": 18602
+    },
+    {
+     "sym": "VVVV",
+     "name": "vVARDIS Holding AG",
+     "exch": "NYQ",
+     "prev": 16.34,
+     "close": 17.9,
+     "chg": 9.55,
+     "scr": 9.54712,
+     "mcap_prev_musd": 753
+    },
+    {
+     "sym": "BLSM",
+     "name": "BlossomHill Therapeutics, Inc.",
+     "exch": "NMS",
+     "prev": 11.69,
+     "close": 12.8,
+     "chg": 9.5,
+     "scr": 9.495301,
+     "mcap_prev_musd": 372
+    },
+    {
+     "sym": "PBLS",
+     "name": "Parabilis Medicines, Inc.",
+     "exch": "NMS",
+     "prev": 35.41,
+     "close": 38.73,
+     "chg": 9.38,
+     "scr": 9.375881,
+     "mcap_prev_musd": 4379
+    },
+    {
+     "sym": "SDGR",
+     "name": "Schrodinger, Inc.",
+     "exch": "NMS",
+     "prev": 24.43,
+     "close": 26.72,
+     "chg": 9.37,
+     "scr": 9.373717,
+     "mcap_prev_musd": 1610
+    },
+    {
+     "sym": "XE",
+     "name": "X-Energy, Inc.",
+     "exch": "NMS",
+     "prev": 9.51,
+     "close": 10.39,
+     "chg": 9.25,
+     "scr": 9.253418,
+     "mcap_prev_musd": 2734
+    },
+    {
+     "sym": "EVC",
+     "name": "Entravision Communications Corp",
+     "exch": "NYQ",
+     "prev": 10.3,
+     "close": 11.25,
+     "chg": 9.22,
+     "scr": 9.2233,
+     "mcap_prev_musd": 854
+    },
+    {
+     "sym": "NOVT",
+     "name": "Novanta Inc.",
+     "exch": "NMS",
+     "prev": 131.16,
+     "close": 143.16,
+     "chg": 9.15,
+     "scr": 9.149131,
+     "mcap_prev_musd": 4961
+    },
+    {
+     "sym": "CSGP",
+     "name": "CoStar Group, Inc.",
+     "exch": "NMS",
+     "prev": 30.46,
+     "close": 33.13,
+     "chg": 8.77,
+     "scr": 8.765601,
+     "mcap_prev_musd": 12255
+    },
+    {
+     "sym": "CAR",
+     "name": "Avis Budget Group, Inc.",
+     "exch": "NMS",
+     "prev": 136.51,
+     "close": 148.46,
+     "chg": 8.75,
+     "scr": 8.753946,
+     "mcap_prev_musd": 4824
+    },
+    {
+     "sym": "HSAI",
+     "name": "Hesai Group",
+     "exch": "NMS",
+     "prev": 15.99,
+     "close": 17.385,
+     "chg": 8.72,
+     "scr": 8.724206,
+     "mcap_prev_musd": 2063
+    },
+    {
+     "sym": "RBLX",
+     "name": "Roblox Corporation",
+     "exch": "NYQ",
+     "prev": 71.85,
+     "close": 78.08,
+     "chg": 8.67,
+     "scr": 8.67085,
+     "mcap_prev_musd": 48235
+    },
+    {
+     "sym": "CHPT",
+     "name": "ChargePoint Holdings, Inc.",
+     "exch": "NYQ",
+     "prev": 11.86,
+     "close": 12.88,
+     "chg": 8.6,
+     "scr": 8.60034,
+     "mcap_prev_musd": 353
+    },
+    {
+     "sym": "MLYS",
+     "name": "Mineralys Therapeutics, Inc.",
+     "exch": "NMS",
+     "prev": 12.64,
+     "close": 13.68,
+     "chg": 8.23,
+     "scr": 8.227847,
+     "mcap_prev_musd": 1119
+    },
+    {
+     "sym": "PS",
+     "name": "Pershing Square Inc.",
+     "exch": "NYQ",
+     "prev": 34.72,
+     "close": 37.56,
+     "chg": 8.18,
+     "scr": 8.17972,
+     "mcap_prev_musd": 13888
+    },
+    {
+     "sym": "PRAX",
+     "name": "Praxis Precision Medicines, Inc",
+     "exch": "NMS",
+     "prev": 314.19,
+     "close": 339.62,
+     "chg": 8.09,
+     "scr": 8.093826,
+     "mcap_prev_musd": 8782
+    },
+    {
+     "sym": "CALX",
+     "name": "Calix, Inc",
+     "exch": "NYQ",
+     "prev": 33.39,
+     "close": 36.05,
+     "chg": 7.97,
+     "scr": 7.96646,
+     "mcap_prev_musd": 2064
+    },
+    {
+     "sym": "KRMN",
+     "name": "Karman Holdings Inc.",
+     "exch": "NYQ",
+     "prev": 38.44,
+     "close": 41.5,
+     "chg": 7.96,
+     "scr": 7.96046,
+     "mcap_prev_musd": 5095
+    },
+    {
+     "sym": "XPEV",
+     "name": "XPeng Inc.",
+     "exch": "NYQ",
+     "prev": 9.35,
+     "close": 10.08,
+     "chg": 7.81,
+     "scr": 7.80748,
+     "mcap_prev_musd": 7328
+    }
+   ],
+   "down_top30": [
+    {
+     "sym": "VKTX",
+     "name": "Viking Therapeutics, Inc.",
+     "exch": "NCM",
+     "prev": 38.78,
+     "close": 28.03,
+     "chg": -27.72,
+     "scr": -27.720469,
+     "mcap_prev_musd": 4945
+    },
+    {
+     "sym": "LIS",
+     "name": "LIS Technologies Inc.",
+     "exch": "NCM",
+     "prev": 13.98,
+     "close": 11.0,
+     "chg": -21.32,
+     "scr": -21.316164,
+     "mcap_prev_musd": 1046
+    },
+    {
+     "sym": "ZJYL",
+     "name": "JIN MEDICAL INTERNATIONAL LTD.",
+     "exch": "NCM",
+     "prev": 5.85,
+     "close": 4.75,
+     "chg": -18.8,
+     "scr": -18.803417,
+     "mcap_prev_musd": 898
+    },
+    {
+     "sym": "CTY",
+     "name": "City Therapeutics, Inc.",
+     "exch": "NGM",
+     "prev": 29.82,
+     "close": 24.42,
+     "chg": -18.11,
+     "scr": -18.10865,
+     "mcap_prev_musd": 1599
+    },
+    {
+     "sym": "NANO",
+     "name": "Forge Nano Holdings Inc.",
+     "exch": "NGM",
+     "prev": 6.15,
+     "close": 5.09,
+     "chg": -17.24,
+     "scr": -17.235771,
+     "mcap_prev_musd": 1380
+    },
+    {
+     "sym": "PSQL",
+     "name": "Pasqal Holding SA",
+     "exch": "NGM",
+     "prev": 7.41,
+     "close": 6.39,
+     "chg": -13.77,
+     "scr": -13.765182,
+     "mcap_prev_musd": 1573
+    },
+    {
+     "sym": "COCO",
+     "name": "The Vita Coco Company, Inc.",
+     "exch": "NMS",
+     "prev": 62.98,
+     "close": 55.22,
+     "chg": -12.32,
+     "scr": -12.321369,
+     "mcap_prev_musd": 3594
+    },
+    {
+     "sym": "REF",
+     "name": "Reformation Inc.",
+     "exch": "NYQ",
+     "prev": 18.15,
+     "close": 15.98,
+     "chg": -11.96,
+     "scr": -11.9559,
+     "mcap_prev_musd": 1072
+    },
+    {
+     "sym": "MBX",
+     "name": "MBX Biosciences, Inc.",
+     "exch": "NMS",
+     "prev": 78.92,
+     "close": 69.86,
+     "chg": -11.48,
+     "scr": -11.479977,
+     "mcap_prev_musd": 4397
+    },
+    {
+     "sym": "SIND",
+     "name": "Sinda Ltd.",
+     "exch": "NYQ",
+     "prev": 12.5,
+     "close": 11.13,
+     "chg": -10.96,
+     "scr": -10.96,
+     "mcap_prev_musd": 1985
+    },
+    {
+     "sym": "BBTX",
+     "name": "Bambusa Therapeutics, Inc.",
+     "exch": "NMS",
+     "prev": 16.74,
+     "close": 14.93,
+     "chg": -10.81,
+     "scr": -10.812423,
+     "mcap_prev_musd": 870
+    },
+    {
+     "sym": "BGIN",
+     "name": "Bgin Blockchain Limited",
+     "exch": "NGM",
+     "prev": 6.93,
+     "close": 6.26,
+     "chg": -9.67,
+     "scr": -9.668104,
+     "mcap_prev_musd": 628
+    },
+    {
+     "sym": "MOBI",
+     "name": "Mobia Medical, Inc.",
+     "exch": "NMS",
+     "prev": 20.57,
+     "close": 18.63,
+     "chg": -9.43,
+     "scr": -9.431213,
+     "mcap_prev_musd": 686
+    },
+    {
+     "sym": "ELF",
+     "name": "e.l.f. Beauty, Inc.",
+     "exch": "NYQ",
+     "prev": 111.8,
+     "close": 101.29,
+     "chg": -9.4,
+     "scr": -9.40072,
+     "mcap_prev_musd": 6613
+    },
+    {
+     "sym": "MARA",
+     "name": "MARA Holdings, Inc.",
+     "exch": "NCM",
+     "prev": 5.04,
+     "close": 4.57,
+     "chg": -9.33,
+     "scr": -9.325393,
+     "mcap_prev_musd": 1953
+    },
+    {
+     "sym": "KPLT",
+     "name": "Katapult Holdings, Inc.",
+     "exch": "NGM",
+     "prev": 11.39,
+     "close": 10.33,
+     "chg": -9.31,
+     "scr": -9.306412,
+     "mcap_prev_musd": 966
+    },
+    {
+     "sym": "NUAI",
+     "name": "New Era Energy & Digital, Inc.",
+     "exch": "NGM",
+     "prev": 5.51,
+     "close": 5.0,
+     "chg": -9.26,
+     "scr": -9.255902,
+     "mcap_prev_musd": 775
+    },
+    {
+     "sym": "TRXB",
+     "name": "TRex Bio, Inc.",
+     "exch": "NMS",
+     "prev": 23.46,
+     "close": 21.31,
+     "chg": -9.16,
+     "scr": -9.164534,
+     "mcap_prev_musd": 675
+    },
+    {
+     "sym": "WYFI",
+     "name": "WhiteFiber, Inc.",
+     "exch": "NCM",
+     "prev": 10.84,
+     "close": 9.89,
+     "chg": -8.76,
+     "scr": -8.763836,
+     "mcap_prev_musd": 491
+    },
+    {
+     "sym": "CHRN",
+     "name": "ChronoScale Holdings Corporatio",
+     "exch": "NCM",
+     "prev": 8.05,
+     "close": 7.37,
+     "chg": -8.45,
+     "scr": -8.447208,
+     "mcap_prev_musd": 1329
+    },
+    {
+     "sym": "HY",
+     "name": "Hyster-Yale, Inc.",
+     "exch": "NYQ",
+     "prev": 20.9,
+     "close": 19.17,
+     "chg": -8.28,
+     "scr": -8.27751,
+     "mcap_prev_musd": 303
+    },
+    {
+     "sym": "TOP",
+     "name": "TOP Financial Group Limited",
+     "exch": "NCM",
+     "prev": 12.12,
+     "close": 11.13,
+     "chg": -8.17,
+     "scr": -8.168315,
+     "mcap_prev_musd": 1475
+    },
+    {
+     "sym": "MTRI",
+     "name": "Mentari Therapeutics, Inc.",
+     "exch": "NCM",
+     "prev": 18.5,
+     "close": 17.0,
+     "chg": -8.11,
+     "scr": -8.108108,
+     "mcap_prev_musd": 1078
+    },
+    {
+     "sym": "BWAY",
+     "name": "Brainsway Ltd.",
+     "exch": "NGM",
+     "prev": 10.71,
+     "close": 9.88,
+     "chg": -7.75,
+     "scr": -7.7497663,
+     "mcap_prev_musd": 431
+    },
+    {
+     "sym": "SWBI",
+     "name": "Smith & Wesson Brands, Inc.",
+     "exch": "NMS",
+     "prev": 17.49,
+     "close": 16.14,
+     "chg": -7.72,
+     "scr": -7.7186985,
+     "mcap_prev_musd": 944
+    },
+    {
+     "sym": "WULF",
+     "name": "TeraWulf Inc.",
+     "exch": "NCM",
+     "prev": 11.24,
+     "close": 10.38,
+     "chg": -7.65,
+     "scr": -7.6512427,
+     "mcap_prev_musd": 5637
+    },
+    {
+     "sym": "ZGN",
+     "name": "Ermenegildo Zegna N.V.",
+     "exch": "NYQ",
+     "prev": 10.7,
+     "close": 9.91,
+     "chg": -7.38,
+     "scr": -7.38318,
+     "mcap_prev_musd": 2877
+    },
+    {
+     "sym": "OCS",
+     "name": "Oculis Holding AG",
+     "exch": "NGM",
+     "prev": 8.54,
+     "close": 7.91,
+     "chg": -7.38,
+     "scr": -7.377051,
+     "mcap_prev_musd": 476
+    },
+    {
+     "sym": "BBWI",
+     "name": "Bath & Body Works, Inc.",
+     "exch": "NYQ",
+     "prev": 15.02,
+     "close": 13.92,
+     "chg": -7.32,
+     "scr": -7.32357,
+     "mcap_prev_musd": 2971
+    },
+    {
+     "sym": "BIO-B",
+     "name": "Bio-Rad Laboratories, Inc.",
+     "exch": "NYQ",
+     "prev": 389.98,
+     "close": 361.53,
+     "chg": -7.3,
+     "scr": -7.29525,
+     "mcap_prev_musd": 1974
+    }
+   ],
+   "candidates": {
+    "up": [
+     {
+      "theme": "자율주행/전기차(RIVN, XPEV, HSAI)",
+      "selected": false,
+      "reason": "RIVN 로보택시·자율주행 기대, XPEV 칩 사업부 분사 검토 보도, HSAI 홍콩 피지컬AI 랠리 등 개별 재료. 공통 사건 없음"
+     },
+     {
+      "theme": "우주(ASTS, HAWK, KRMN)",
+      "selected": false,
+      "reason": "ASTS 통신3사 합작사 위성 파트너 선정, KRMN 장기계약, HAWK 원인 기사 없음. 공통 사건 없음"
+     }
+    ],
+    "down": [
+     {
+      "theme": "비트코인 채굴(MARA, WYFI, WULF)",
+      "selected": false,
+      "reason": "Cantor Fitzgerald의 MARA·WhiteFiber 개별 등급 하향(회사별 사유) 및 일반적 약세. 하나의 공통 사건 근거 부족",
+      "articles": [
+       "https://in.investing.com/news/stock-market-news/why-is-mara-holdings-stock-sliding-today-93CH-5768488",
+       "https://www.gurufocus.com/news/9266274/mara-stock-falls-7-as-crypto-miners-slide"
+      ]
+     },
+     {
+      "theme": "비만치료제(VKTX, MBX)",
+      "selected": false,
+      "reason": "VKTX는 AbbVie-Raynovent 계약으로 하락, MBX는 원인 기사 없음(GuruFocus: 회사 뉴스 없음). 2종목 연결 기사 없음"
+     }
+    ]
+   },
+   "result": {
+    "up": "조건을 충족한 상승 테마 없음",
+    "down": "조건을 충족한 하락 테마 없음"
+   }
+  }
+ },
+ "content": {
+  "ko": {
+   "parent": "📊 **Daily Theme Brief** | 2026-12-22 (화)\n_최근 24시간 마감 정규장·뉴스 · 12/21 07:00 ~ 12/22 07:00 KST_\n\n🇰🇷 **한국**\n_대상 정규장: 2026-12-21 (현지 거래일)_\n📈 **상승 · 비대면진료**\n• 복지부가 비대면진료를 24일부터 개정 의료법에 따른 정식 제도로 시행한다고 밝혔다.\n• 시범사업이 상시 제도로 바뀌며 진료 플랫폼·원격 모니터링 관련주가 함께 올랐다.\n\n📉 **하락** · 조건을 충족한 하락 테마 없음\n\n🇺🇸 **미국**\n_대상 정규장: 2026-12-21 (현지 거래일)_\n📈 **상승** · 조건을 충족한 상승 테마 없음\n\n📉 **하락** · 조건을 충족한 하락 테마 없음\n\n🧵 자세한 내용은 스레드에서 확인",
+   "replies": {
+    "KR_up": "🇰🇷 **한국 · 비대면진료** 📈 상승\n_대상 정규장: 2026-12-21 (현지 거래일)_\n\n**테마 한눈에**\n• 의사가 화상·전화로 환자를 진료하고 처방하는 서비스로, 앱 플랫폼과 의료 IT 기업이 참여한다.\n\n**관련 종목**\n• 마크로젠 — 유전자 검사 기반 헬스케어 플랫폼 '젠톡'을 운영하며 비대면진료 플랫폼 '나만의닥터'와 업무협약을 맺었다.\n• 인성정보 — 자회사 하이케어넷을 통해 원격으로 환자 상태를 살피는 모니터링 사업을 한다.\n\n**함께 볼 점**\n• 초진은 같은 시·도 의료기관만 이용할 수 있고 처방은 원칙적으로 7일 이내로 제한된다.\n• 약은 원칙적으로 약국에서 받아야 하며, 배송은 섬·벽지 주민 등 일부만 가능하다."
+   }
+  },
+  "en": {
+   "parent": "📚 **Daily Theme English Brief** | 2026-12-22 (화)\n_최근 24시간 마감 정규장·뉴스 · 12/21 07:00 ~ 12/22 07:00 KST_\n\n🇰🇷 **Korea / 한국**\n_대상 정규장: 2026-12-21 (현지 거래일)_\n📈 **Up · Telemedicine / 상승 · 비대면진료**\n• The health ministry said telemedicine will run as a formal system under the revised Medical Service Act from the 24th.\n  _복지부가 비대면진료를 24일부터 개정 의료법에 따른 정식 제도로 시행한다고 밝혔다._\n• As the pilot program becomes a permanent system, care platform and remote monitoring stocks rose together.\n  _시범사업이 상시 제도로 바뀌며 진료 플랫폼·원격 모니터링 관련주가 함께 올랐다._\n\n📉 **Down / 하락** · No falling theme met the criteria / 조건을 충족한 하락 테마 없음\n\n🇺🇸 **US / 미국**\n_대상 정규장: 2026-12-21 (현지 거래일)_\n📈 **Up / 상승** · No rising theme met the criteria / 조건을 충족한 상승 테마 없음\n\n📉 **Down / 하락** · No falling theme met the criteria / 조건을 충족한 하락 테마 없음\n\n🧵 Theme details in threads / 자세한 내용은 스레드에서 확인",
+   "replies": {
+    "KR_up": "🇰🇷 **Korea · Telemedicine / 한국 · 비대면진료** 📈 Up / 상승\n_대상 정규장: 2026-12-21 (현지 거래일)_\n\n**Theme at a glance / 테마 한눈에**\n• Doctors see and prescribe for patients by video or phone, with app platforms and medical IT firms taking part.\n  _의사가 화상·전화로 환자를 진료하고 처방하는 서비스로, 앱 플랫폼과 의료 IT 기업이 참여한다._\n\n**Related stocks / 관련 종목**\n• Macrogen — Runs GenTok, a genetic-testing-based health care platform, and signed a business agreement with telemedicine platform Naman-ui Doctor.\n  _마크로젠 — 유전자 검사 기반 헬스케어 플랫폼 '젠톡'을 운영하며 비대면진료 플랫폼 '나만의닥터'와 업무협약을 맺었다._\n• Insung Information — Runs a monitoring business that checks on patients' conditions remotely through its subsidiary Hicare.net.\n  _인성정보 — 자회사 하이케어넷을 통해 원격으로 환자 상태를 살피는 모니터링 사업을 한다._\n\n**Points to watch / 함께 볼 점**\n• First-time patients may only use clinics in the same city or province, and prescriptions are generally capped at seven days.\n  _초진은 같은 시·도 의료기관만 이용할 수 있고 처방은 원칙적으로 7일 이내로 제한된다._\n• Medicines must generally be picked up at a pharmacy, with delivery allowed only for some groups such as island residents.\n  _약은 원칙적으로 약국에서 받아야 하며, 배송은 섬·벽지 주민 등 일부만 가능하다._\n\n📝 `First-time patients` 초진 환자 · `capped at` ~로 상한이 정해진 · `signed a business agreement` 업무협약을 맺었다(sign)"
+   },
+   "expressions": [
+    "First-time patients",
+    "capped at",
+    "signed a business agreement"
+   ]
+  }
+ },
+ "validation": {
+  "char_counts": {
+   "theme_parent": 393,
+   "theme_KR_up": 363,
+   "english_parent": 821,
+   "english_KR_up": 1202
+  },
+  "korean_lines_match": true,
+  "no_links_or_figures": true,
+  "expressions_in_body": true,
+  "verified": true
+ },
+ "slack": {
+  "theme": {
+   "channel": "C0CDFHG8PL7",
+   "parent_ts": null,
+   "replies": {}
+  },
+  "english": {
+   "channel": "C0CMAQC3C0N",
+   "parent_ts": null,
+   "replies": {}
+  }
+ }
+}
