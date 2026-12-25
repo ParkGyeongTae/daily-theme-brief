@@ -1,0 +1,39 @@
+{
+  "brief_date": "2026-12-26",
+  "collection_window_kst": [
+    "2026-12-25T07:00+09:00",
+    "2026-12-26T07:00+09:00"
+  ],
+  "markets": {
+    "KR": {
+      "status": "거래 없음",
+      "reason": "2026-12-25 성탄절 KRX 휴장. NAVER daily-prices(005930, 000660, size=5) 최신 tradingDateKst=2026-12-24 (정규장 종료 12/24 15:30 KST, 기간 이전)",
+      "source": "https://stock.naver.com/api/stockSecurity/items/v2/domestic/{code}/daily-prices?size=5"
+    },
+    "US": {
+      "status": "거래 없음",
+      "reason": "2026-12-25 성탄절 NYSE/Nasdaq 휴장. Yahoo chart(SPY, range=10d) 최신 일봉 2026-12-24, 조기폐장 13:00 ET = 2026-12-25 03:00 KST (기간 이전)",
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?range=10d&interval=1d"
+    }
+  },
+  "themes": [],
+  "messages": {
+    "theme": {
+      "parent": "📊 **Daily Theme Brief** | 2026-12-26 (토)\n_최근 24시간 마감 정규장·뉴스 · 12/25 07:00 ~ 12/26 07:00 KST_\n\n🇰🇷 **한국**\n거래 없음\n\n🇺🇸 **미국**\n거래 없음",
+      "replies": []
+    },
+    "english": {
+      "parent": "📊 **Daily Theme English Brief** | 2026-12-26 (토)\n_최근 24시간 마감 정규장·뉴스 · 12/25 07:00 ~ 12/26 07:00 KST_\n\n🇰🇷 **Korea / 한국**\nNo trading session in this period / 거래 없음\n\n🇺🇸 **US / 미국**\nNo trading session in this period / 거래 없음",
+      "replies": []
+    }
+  },
+  "verified": true,
+  "posted": {
+    "theme": {
+      "parent_ts": "1798236231.553499"
+    },
+    "english": {
+      "parent_ts": "1798236232.801839"
+    }
+  }
+}
