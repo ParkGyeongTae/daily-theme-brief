@@ -1,0 +1,33 @@
+{
+  "brief_date": "2026-12-28",
+  "run_started_kst": "2026-12-28 07:03:24",
+  "collection_window_kst": [
+    "2026-12-27T07:00:00+09:00",
+    "2026-12-28T07:00:00+09:00"
+  ],
+  "markets": {
+    "KR": {
+      "status": "거래 없음",
+      "reason": "KRX 정규장은 12/26(토)·12/27(일) 휴장. 직전 정규장 2026-12-24 15:30 KST 종료(기간 밖), 2026-12-28 정규장은 09:00 KST 개장(기간 밖)."
+    },
+    "US": {
+      "status": "거래 없음",
+      "reason": "NYSE·Nasdaq 정규장 12/26(토)·12/27(일) 없음(12/25 성탄절 휴장). 직전 정규장 2026-12-24 13:00 ET 조기 폐장 = 12/25 03:00 KST(기간 밖)."
+    }
+  },
+  "themes": [],
+  "calendar": [],
+  "calendar_note": "선정 테마 없음 → 섹션 생략",
+  "messages": {
+    "parent": "📊 **Daily Theme Brief** | 2026-12-28 (월)\n_최근 24시간 마감 정규장·뉴스 · 12/27 07:00 ~ 12/28 07:00 KST_\n\n**Today's Themes**\n\n🇰🇷 **Korea**\nNo trading session in this period\n\n🇺🇸 **US**\nNo trading session in this period\n\n**오늘의 테마**\n\n🇰🇷 **한국**\n거래 없음\n\n🇺🇸 **미국**\n거래 없음",
+    "replies": []
+  },
+  "char_count": {
+    "parent": 251
+  },
+  "verified": true,
+  "slack": {
+    "channel": "C0CDFHG8PL7",
+    "parent_ts": "1798409024.659099"
+  }
+}
