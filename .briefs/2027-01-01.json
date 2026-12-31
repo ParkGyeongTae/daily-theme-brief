@@ -1,0 +1,999 @@
+{
+ "brief_date": "2027-01-01",
+ "collection_period_kst": [
+  "2026-12-31T07:00+09:00",
+  "2027-01-01T07:00+09:00"
+ ],
+ "run_started_kst": "2027-01-01T07:03:22+09:00",
+ "markets": {
+  "KR": {
+   "status": "no_trading",
+   "detail": "NAVER daily-prices (https://stock.naver.com/api/stockSecurity/items/v2/domestic/005930/daily-prices?size=5) latest tradingDateKst=2026-12-30 at run time; KRX year-end closure 12/31. 12/30 session closed 15:30 KST, before period start.",
+   "themes": {
+    "up": null,
+    "down": null
+   }
+  },
+  "US": {
+   "status": "traded",
+   "trading_day": "2026-12-31",
+   "close_kst": "2027-01-01T06:00+09:00",
+   "source": "Yahoo Finance custom screener (yfinance.screen, exchange in NMS/NYQ/NGM/NCM, intradaymarketcap>2e8, intradayprice>3, sorted percentchange asc/desc, 500 per direction of ~3740 total) + yfinance daily closes 2026-12-30 vs 2026-12-31 (auto_adjust=False)",
+   "filters": {
+    "floor": "prev close>=5 USD and prev close*sharesOutstanding>=3e8",
+    "nasdaqtrader_crosscheck": "nasdaqlisted.txt/otherlisted.txt; ETF/test issues/preferred/notes/units/warrants/rights/funds excluded",
+    "not_listed_or_other_exchange": [
+     "PSLV",
+     "SVAQ"
+    ],
+    "excluded_type_count": 71,
+    "excluded_type": [
+     [
+      "JSM",
+      "Navient LLC - 6% Senior Notes due December 15, 2043"
+     ],
+     [
+      "OXLC",
+      "Oxford Lane Capital Corp. - Closed End Fund"
+     ],
+     [
+      "BHFAP",
+      "Brighthouse Financial, Inc. - Depositary Shares 6.6% Non-Cumulative Preferred Stock, Series A"
+     ],
+     [
+      "OAK-PB",
+      "Brookfield Oaktree Holdings, LLC 6.550% Series B Preferred Units"
+     ],
+     [
+      "WRB-PE",
+      "W.R. Berkley Corporation 5.70% Subordinated Debentures due 2058"
+     ],
+     [
+      "NGL-PB",
+      "NGL ENERGY PARTNERS LP 9.00% Class B Fixed-to-Floating Rate Cumulative Redeemable Perpetual Preferred Units representing limited partnership interests"
+     ],
+     [
+      "RLJ-PA",
+      "RLJ Lodging Trust $1.95 Series A Cumulative Convertible  Preferred Shares"
+     ],
+     [
+      "GGT-PE",
+      "Gabelli Multi-Media Trust Inc. (The) 5.125% Series E Cumulative Preferred Stock"
+     ],
+     [
+      "CODI-PA",
+      "Compass Diversified Holdings 7.250% Series A Preferred Shares representing beneficial interest in Compass Diversified Holdings"
+     ],
+     [
+      "CMRE-PB",
+      "Costamare Inc. Perpetual Preferred Stock Series B (Marshall Islands)"
+     ],
+     [
+      "FUND",
+      "Sprott Focus Trust, Inc. - Closed End Fund"
+     ],
+     [
+      "SLG-PI",
+      "SL Green Realty Corporation Preferred Series I"
+     ],
+     [
+      "PSA-PK",
+      "Public Storage Depositary Shares Each Representing 1/1,000 of a 4.75% Cumulative Preferred Share of Beneficial Interest, Series K"
+     ],
+     [
+      "BHR-PD",
+      "Braemar Hotels & Resorts Inc. 8.25% Series D Cumulative Preferred Stock,  par value $0.01 per share"
+     ],
+     [
+      "EMF",
+      "Templeton Emerging Markets Fund Common Stock"
+     ],
+     [
+      "PBI-PB",
+      "Pitney Bowes Inc 6.70% Notes Due 2043"
+     ],
+     [
+      "PEB-PE",
+      "Pebblebrook Hotel Trust 6.375% Series E Cumulative Redeemable Preferred Shares of Beneficial Interest"
+     ],
+     [
+      "IVR-PC",
+      "INVESCO MORTGAGE CAPITAL INC 7.5% Fixed-to-Floating Series C Cumulative Redeemable Preferred Stock, Liquation Preference $25.00 per Share"
+     ],
+     [
+      "AB",
+      "AllianceBernstein Holding L.P.  Units"
+     ],
+     [
+      "NCV-PA",
+      "Virtus Convertible & Income Fund 5.625% Series A Cumulative Preferred Shares"
+     ],
+     [
+      "NGL-PC",
+      "NGL ENERGY PARTNERS LP 9.625% Class C Fixed-to-Floating Rate Cumulative  Redeemable Perpetual Preferred Units representing  limited partner interests"
+     ],
+     [
+      "PML",
+      "Pimco Municipal Income Fund II Common Shares of Beneficial Interest"
+     ],
+     [
+      "GBDC",
+      "Golub Capital BDC, Inc. - Closed End Fund"
+     ],
+     [
+      "PEB-PF",
+      "Pebblebrook Hotel Trust 6.3% Series F Cumulative Redeemable Preferred Shares of Beneficial Interest"
+     ],
+     [
+      "CAPL",
+      "CrossAmerica Partners LP Common Units representing limited partner interests"
+     ],
+     [
+      "TDF",
+      "Templeton Dragon Fund, Inc. Common Stock"
+     ],
+     [
+      "ACGLO",
+      "Arch Capital Group Ltd. - Depositary Shares Each Representing 1/1,000th Interest in a Share of5.45% Non-Cumulative Preferred Shares, Series F"
+     ],
+     [
+      "BML-PG",
+      "Bank of America Corporation Depositary Shares (Each representing a 1/1200th interest in a share of Floating Rate Non-Cumulative Preferred Stock , Series 1)"
+     ],
+     [
+      "SF-PB",
+      "Stifel Financial Corporation Depositary Shares, Each Representing 1/1,000th  Interest in a Share of 6.25% Non-Cumulative  Preferred Stock, Series B"
+     ],
+     [
+      "PDX",
+      "PIMCO Dynamic Income Strategy Fund Common Shares of Beneficial Interest"
+     ],
+     [
+      "CIM-PA",
+      "Chimera Investment Corporation 8.00% Series A Cumulative Redeemable Preferred Stock"
+     ],
+     [
+      "CGBD",
+      "Carlyle Secured Lending, Inc. - Closed End Fund"
+     ],
+     [
+      "CAF",
+      "Morgan Stanley China A Share Fund Inc. Common Stock"
+     ],
+     [
+      "PSA-PH",
+      "Public Storage Depositary Shares Each Representing 1/1,000 of a  5.60% Cumulative Preferred  Share of Beneficial Interest, Series H"
+     ],
+     [
+      "DMAAU",
+      "Drugs Made In America Acquisition Corp. - Units"
+     ],
+     [
+      "HIG-PG",
+      "The Hartford Insurance Group, Inc. Depositary Shares each representing a 1/1000th interest in a share of 6.000% Non-Cumulative Preferred Stock, Series G"
+     ],
+     [
+      "TEI",
+      "Templeton Emerging Markets Income Fund, Inc. Common Stock"
+     ],
+     [
+      "MSIF",
+      "MSC Income Fund, Inc. Common Stock"
+     ],
+     [
+      "ARLP",
+      "Alliance Resource Partners, L.P. - Common Units Representing Limited Partnership Interests"
+     ],
+     [
+      "OXLCO",
+      "Oxford Lane Capital Corp. - Preferred Stock Shares, 6.00% Series 2029"
+     ],
+     [
+      "AGM-PD",
+      "Federal Agricultural Mortgage Corporation 5.700% Non-Cumulative Preferred Stock, Series D"
+     ],
+     [
+      "FOF",
+      "Cohen & Steers Closed-End Opportunity Fund, Inc. Common Stock"
+     ],
+     [
+      "HPI",
+      "John Hancock Preferred Income Fund Common Shares of Beneficial Interest"
+     ],
+     [
+      "RIV",
+      "RiverNorth Opportunities Fund, Inc. Common Stock"
+     ],
+     [
+      "AGNCN",
+      "AGNC Investment Corp. - Depositary Shares Each Representing a 1/1,000th Interest in a Share of 7.00% Series C Fixed-To-Floating Rate Cumulative Redeemable Preferred Stock"
+     ],
+     [
+      "TXO",
+      "TXO Partners, L.P. Common Units Representing Limited Partner Interests"
+     ],
+     [
+      "RF-PC",
+      "Regions Financial Corporation Depositary Shares, each Representing a 1/40th Interest in a  Share of 5.700% Fixed-to-Floating Rate Non-Cumulative  Perpetual Preferred Stock, Series C"
+     ],
+     [
+      "HCXY",
+      "Hercules Capital, Inc. 6.25% Notes due 2033"
+     ],
+     [
+      "MS-PE",
+      "Morgan Stanley DEPOSITARY SHARES REP 1/1000TH SHARES FIXED/FLTG PREFERRED STOCK SERIES E"
+     ],
+     [
+      "SRG-PA",
+      "Seritage Growth Properties 7.00% Series A Cumulative Redeemable Preferred Shares of Beneficial Interest"
+     ],
+     [
+      "CODI-PB",
+      "Compass Diversified Holdings 7.875% Series B Fixed-to-Floating Rate Cumulative Preferred Shares representing beneficial interests in Compass Diversified Holdings"
+     ],
+     [
+      "OCSL",
+      "Oaktree Specialty Lending Corporation - Closed End Fund"
+     ],
+     [
+      "AMH-PH",
+      "American Homes 4 Rent Series H cumulative redeemable perpetual Preferred Shares of Beneficial Interest"
+     ],
+     [
+      "PBR-A",
+      "Petroleo Brasileiro S.A. Petrobras American Depositary Shares representing Preferred Shares"
+     ],
+     [
+      "GUT-PC",
+      "Gabelli Utility Trust (The) 5.375% Series C Cumulative Preferred Shares"
+     ],
+     [
+      "HFRO",
+      "Highland Opportunities and Income Fund Common Shares of Beneficial Interest"
+     ],
+     [
+      "MNR",
+      "Mach Natural Resources LP Common Units representing Limited Partner Interests"
+     ],
+     [
+      "WFC-PL",
+      "Wells Fargo & Company 7.50% Non-Cumulative Perpetual Convertible Class A Preferred Stock, Series L"
+     ],
+     [
+      "HOVNP",
+      "Hovnanian Enterprises Inc - Depositary Share representing 1/1000th of 7.625% Series A Preferred Stock"
+     ],
+     [
+      "MIY",
+      "Blackrock MuniYield Michigan Quality Fund, Inc. Common Stock"
+     ],
+     [
+      "NKX",
+      "Nuveen California AMT-Free Quality Municipal Income Fund"
+     ],
+     [
+      "AIRTP",
+      "Air T, Inc. - Trust Preferred Securities"
+     ],
+     [
+      "VCX",
+      "Fundrise Innovation Fund, LLC Common Shares of Limited Liability Company Interests"
+     ],
+     [
+      "MITT-PB",
+      "TPG Mortgage Investment Trust, Inc. 8.00% Series B Cumulative Redeemable Preferred Stock"
+     ],
+     [
+      "AWP",
+      "Aberdeen World Property Fund Common Shares of Beneficial Interest"
+     ],
+     [
+      "DSM",
+      "BNY Mellon Strategic Municipal Bond Fund, Inc. Common Stock"
+     ],
+     [
+      "IGR",
+      "CBRE Global Real Estate Income Fund Common Shares of Beneficial Interest"
+     ],
+     [
+      "DPG",
+      "Duff & Phelps Utility and Infrastructure Fund Inc."
+     ],
+     [
+      "BSM",
+      "Black Stone Minerals, L.P. Common units representing limited partner interests"
+     ],
+     [
+      "RQI",
+      "Cohen & Steers Quality Income Realty Fund Inc Common Shares"
+     ],
+     [
+      "JRS",
+      "Nuveen Real Estate Income Fund Common Shares of Beneficial Interest"
+     ]
+    ],
+    "no_shares_outstanding": [
+     "WDS",
+     "CYD",
+     "ARL"
+    ],
+    "below_floor_count": 154,
+    "split_excluded": [],
+    "ranked_universe_from_candidates": 770
+   },
+   "top30_up": [
+    {
+     "symbol": "FOIL",
+     "name": "Londian Wason New Energy Tech Inc. American Depositary Shares, each representing five Ordinary Shares",
+     "exch": "NYSE",
+     "prev_close": 18.75,
+     "close": 22.29,
+     "pct": 18.88,
+     "mcap_prev": 1477210144
+    },
+    {
+     "symbol": "HBM",
+     "name": "Hudbay Minerals Inc. Ordinary Shares (Canada)",
+     "exch": "NYSE",
+     "prev_close": 18.08,
+     "close": 20.44,
+     "pct": 13.05,
+     "mcap_prev": 8030246828
+    },
+    {
+     "symbol": "FCX",
+     "name": "Freeport-McMoRan, Inc. Common Stock",
+     "exch": "NYSE",
+     "prev_close": 50.03,
+     "close": 56.3,
+     "pct": 12.53,
+     "mcap_prev": 71789848029
+    },
+    {
+     "symbol": "YDES",
+     "name": "YD Bio Limited - Ordinary Shares",
+     "exch": "NASDAQ",
+     "prev_close": 7.47,
+     "close": 8.12,
+     "pct": 8.7,
+     "mcap_prev": 529110140
+    },
+    {
+     "symbol": "QSPC",
+     "name": "Quantum Space, Inc. Class A-1 Common Stock",
+     "exch": "NYSE",
+     "prev_close": 6.02,
+     "close": 6.52,
+     "pct": 8.31,
+     "mcap_prev": 567240187
+    },
+    {
+     "symbol": "SLS",
+     "name": "SELLAS Life Sciences Group, Inc.  - Common Stock",
+     "exch": "NASDAQ",
+     "prev_close": 9.53,
+     "close": 10.24,
+     "pct": 7.45,
+     "mcap_prev": 2069233422
+    },
+    {
+     "symbol": "AOMC",
+     "name": "American Ocean Minerals Corporation - Common Stock",
+     "exch": "NASDAQ",
+     "prev_close": 14.0,
+     "close": 15.01,
+     "pct": 7.21,
+     "mcap_prev": 450021992
+    },
+    {
+     "symbol": "SLGL",
+     "name": "Sol-Gel Therapeutics Ltd. - Ordinary Shares",
+     "exch": "NASDAQ",
+     "prev_close": 250.17,
+     "close": 267.96,
+     "pct": 7.11,
+     "mcap_prev": 883099843
+    },
+    {
+     "symbol": "HUN",
+     "name": "Huntsman Corporation Common Stock",
+     "exch": "NYSE",
+     "prev_close": 7.59,
+     "close": 8.09,
+     "pct": 6.59,
+     "mcap_prev": 1330787751
+    },
+    {
+     "symbol": "BOT",
+     "name": "RoboStrategy, Inc. - Common Stock",
+     "exch": "NASDAQ",
+     "prev_close": 22.11,
+     "close": 23.52,
+     "pct": 6.38,
+     "mcap_prev": 541591363
+    },
+    {
+     "symbol": "OLN",
+     "name": "Olin Corporation Common Stock",
+     "exch": "NYSE",
+     "prev_close": 13.88,
+     "close": 14.71,
+     "pct": 5.98,
+     "mcap_prev": 1582399490
+    },
+    {
+     "symbol": "SCZM",
+     "name": "Santacruz Silver Mining Ltd. - Common Shares",
+     "exch": "NASDAQ",
+     "prev_close": 8.08,
+     "close": 8.56,
+     "pct": 5.94,
+     "mcap_prev": 751396248
+    },
+    {
+     "symbol": "KC",
+     "name": "Kingsoft Cloud Holdings Limited - American Depositary Shares",
+     "exch": "NASDAQ",
+     "prev_close": 6.33,
+     "close": 6.68,
+     "pct": 5.53,
+     "mcap_prev": 1946202799
+    },
+    {
+     "symbol": "HCM",
+     "name": "HUTCHMED (China) Limited - American Depositary Shares",
+     "exch": "NASDAQ",
+     "prev_close": 13.73,
+     "close": 14.45,
+     "pct": 5.24,
+     "mcap_prev": 2386757189
+    },
+    {
+     "symbol": "SSMR",
+     "name": "Sunshine Silver Mining & Refining Company Common Stock",
+     "exch": "NYSE",
+     "prev_close": 11.34,
+     "close": 11.93,
+     "pct": 5.2,
+     "mcap_prev": 1632287481
+    },
+    {
+     "symbol": "AAPG",
+     "name": "Ascentage Pharma Group International - American Depository Shares",
+     "exch": "NASDAQ",
+     "prev_close": 14.95,
+     "close": 15.72,
+     "pct": 5.15,
+     "mcap_prev": 1395230290
+    },
+    {
+     "symbol": "AGLT",
+     "name": "Agility Robotics, Inc. - Ordinary Shares",
+     "exch": "NASDAQ",
+     "prev_close": 13.3,
+     "close": 13.97,
+     "pct": 5.04,
+     "mcap_prev": 3219795450
+    },
+    {
+     "symbol": "ERO",
+     "name": "Ero Copper Corp. Common Shares",
+     "exch": "NYSE",
+     "prev_close": 19.23,
+     "close": 20.19,
+     "pct": 4.99,
+     "mcap_prev": 2007981284
+    },
+    {
+     "symbol": "ANDE",
+     "name": "The Andersons, Inc. - Common Stock",
+     "exch": "NASDAQ",
+     "prev_close": 42.04,
+     "close": 44.04,
+     "pct": 4.76,
+     "mcap_prev": 1415173086
+    },
+    {
+     "symbol": "QDEL",
+     "name": "QuidelOrtho Corporation - Common Stock",
+     "exch": "NASDAQ",
+     "prev_close": 7.58,
+     "close": 7.94,
+     "pct": 4.75,
+     "mcap_prev": 520083412
+    },
+    {
+     "symbol": "GCT",
+     "name": "GigaCloud Technology Inc - Class A Ordinary Shares",
+     "exch": "NASDAQ",
+     "prev_close": 61.81,
+     "close": 64.68,
+     "pct": 4.64,
+     "mcap_prev": 1802830359
+    },
+    {
+     "symbol": "ELVR",
+     "name": "Elevra Lithium Limited - American Depository Shares",
+     "exch": "NASDAQ",
+     "prev_close": 21.46,
+     "close": 22.45,
+     "pct": 4.61,
+     "mcap_prev": 414507994
+    },
+    {
+     "symbol": "SCCO",
+     "name": "Southern Copper Corporation Common Stock",
+     "exch": "NYSE",
+     "prev_close": 139.6,
+     "close": 145.92,
+     "pct": 4.53,
+     "mcap_prev": 119119750586
+    },
+    {
+     "symbol": "PLAY",
+     "name": "Dave & Buster's Entertainment, Inc. - Common Stock",
+     "exch": "NASDAQ",
+     "prev_close": 10.69,
+     "close": 11.16,
+     "pct": 4.4,
+     "mcap_prev": 372878880
+    },
+    {
+     "symbol": "IOND",
+     "name": "Ionic Digital Inc. - Class A Common Stock",
+     "exch": "NASDAQ",
+     "prev_close": 55.28,
+     "close": 57.7,
+     "pct": 4.38,
+     "mcap_prev": 2487388499
+    },
+    {
+     "symbol": "TECK",
+     "name": "Teck Resources Ltd Ordinary Shares",
+     "exch": "NYSE",
+     "prev_close": 48.33,
+     "close": 50.43,
+     "pct": 4.35,
+     "mcap_prev": 23357524752
+    },
+    {
+     "symbol": "MUX",
+     "name": "McEwen Inc. Common Stock",
+     "exch": "NYSE",
+     "prev_close": 9.92,
+     "close": 10.34,
+     "pct": 4.23,
+     "mcap_prev": 611082887
+    },
+    {
+     "symbol": "SBSW",
+     "name": "D/B/A Sibanye-Stillwater Limited ADS",
+     "exch": "NYSE",
+     "prev_close": 7.58,
+     "close": 7.9,
+     "pct": 4.22,
+     "mcap_prev": 5946350487
+    },
+    {
+     "symbol": "CDRO",
+     "name": "Codere Online Luxembourg, S.A. - Ordinary Shares",
+     "exch": "NASDAQ",
+     "prev_close": 7.9,
+     "close": 8.23,
+     "pct": 4.18,
+     "mcap_prev": 359212333
+    },
+    {
+     "symbol": "AIFU",
+     "name": "AIFU Inc. - Class A Ordinary Share",
+     "exch": "NASDAQ",
+     "prev_close": 13.31,
+     "close": 13.86,
+     "pct": 4.13,
+     "mcap_prev": 826939558
+    }
+   ],
+   "top30_down": [
+    {
+     "symbol": "EVCM",
+     "name": "EverCommerce Inc. - Common Stock",
+     "exch": "NASDAQ",
+     "prev_close": 6.66,
+     "close": 5.69,
+     "pct": -14.56,
+     "mcap_prev": 1169723552
+    },
+    {
+     "symbol": "CTEV",
+     "name": "Claritev Corporation Class A Common Stock",
+     "exch": "NYSE",
+     "prev_close": 22.95,
+     "close": 20.53,
+     "pct": -10.54,
+     "mcap_prev": 391866329
+    },
+    {
+     "symbol": "ULCC",
+     "name": "Frontier Group Holdings, Inc. - Common Stock",
+     "exch": "NASDAQ",
+     "prev_close": 8.65,
+     "close": 7.76,
+     "pct": -10.29,
+     "mcap_prev": 1993111728
+    },
+    {
+     "symbol": "YB",
+     "name": "Yuanbao Inc. - American Depositary Shares",
+     "exch": "NASDAQ",
+     "prev_close": 13.1,
+     "close": 11.83,
+     "pct": -9.69,
+     "mcap_prev": 424328020
+    },
+    {
+     "symbol": "TRXB",
+     "name": "TRex Bio, Inc. - Common stock",
+     "exch": "NASDAQ",
+     "prev_close": 19.41,
+     "close": 17.62,
+     "pct": -9.22,
+     "mcap_prev": 558787770
+    },
+    {
+     "symbol": "SENEB",
+     "name": "Seneca Foods Corp. - Class B Common Stock",
+     "exch": "NASDAQ",
+     "prev_close": 37.77,
+     "close": 34.35,
+     "pct": -9.05,
+     "mcap_prev": 345635352
+    },
+    {
+     "symbol": "VLRS",
+     "name": "Controladora Vuela Compania de Aviacion, S.A.B. de C.V. American Depositary Shares, each representing ten (10) Ordinary Participation Certificates",
+     "exch": "NYSE",
+     "prev_close": 8.63,
+     "close": 7.94,
+     "pct": -8.0,
+     "mcap_prev": 992030336
+    },
+    {
+     "symbol": "LYCA",
+     "name": "Lycia Therapeutics, Inc. - Common Stock",
+     "exch": "NASDAQ",
+     "prev_close": 44.91,
+     "close": 41.32,
+     "pct": -7.99,
+     "mcap_prev": 2591474550
+    },
+    {
+     "symbol": "DRUG",
+     "name": "Bright Minds Biosciences Inc. - common stock",
+     "exch": "NASDAQ",
+     "prev_close": 35.29,
+     "close": 32.51,
+     "pct": -7.88,
+     "mcap_prev": 346532317
+    },
+    {
+     "symbol": "BBTX",
+     "name": "Bambusa Therapeutics, Inc. - Common stock",
+     "exch": "NASDAQ",
+     "prev_close": 15.0,
+     "close": 13.88,
+     "pct": -7.47,
+     "mcap_prev": 779620845
+    },
+    {
+     "symbol": "IIPR",
+     "name": "Innovative Industrial Properties, Inc. Common Stock",
+     "exch": "NYSE",
+     "prev_close": 44.04,
+     "close": 40.77,
+     "pct": -7.43,
+     "mcap_prev": 1214220744
+    },
+    {
+     "symbol": "RGNX",
+     "name": "REGENXBIO Inc. - Common Stock",
+     "exch": "NASDAQ",
+     "prev_close": 7.03,
+     "close": 6.54,
+     "pct": -6.97,
+     "mcap_prev": 464841892
+    },
+    {
+     "symbol": "MFA",
+     "name": "MFA Financial, Inc.",
+     "exch": "NYSE",
+     "prev_close": 6.54,
+     "close": 6.09,
+     "pct": -6.88,
+     "mcap_prev": 660868304
+    },
+    {
+     "symbol": "EOLS",
+     "name": "Evolus, Inc. - Common Stock",
+     "exch": "NASDAQ",
+     "prev_close": 7.15,
+     "close": 6.67,
+     "pct": -6.71,
+     "mcap_prev": 473246823
+    },
+    {
+     "symbol": "FRPH",
+     "name": "FRP Holdings, Inc. - Common Stock",
+     "exch": "NASDAQ",
+     "prev_close": 18.56,
+     "close": 17.32,
+     "pct": -6.68,
+     "mcap_prev": 356338274
+    },
+    {
+     "symbol": "ALK",
+     "name": "Alaska Air Group, Inc. Common Stock",
+     "exch": "NYSE",
+     "prev_close": 36.69,
+     "close": 34.25,
+     "pct": -6.65,
+     "mcap_prev": 4137766108
+    },
+    {
+     "symbol": "ASPE",
+     "name": "Aspen Neuroscience, Inc. - Common Stock",
+     "exch": "NASDAQ",
+     "prev_close": 12.26,
+     "close": 11.45,
+     "pct": -6.61,
+     "mcap_prev": 362716054
+    },
+    {
+     "symbol": "IRLA",
+     "name": "IRulya Therapeutics Inc. - Common Stock",
+     "exch": "NASDAQ",
+     "prev_close": 58.15,
+     "close": 54.38,
+     "pct": -6.48,
+     "mcap_prev": 630431497
+    },
+    {
+     "symbol": "CHPT",
+     "name": "ChargePoint Holdings, Inc. Common Stock",
+     "exch": "NYSE",
+     "prev_close": 11.98,
+     "close": 11.21,
+     "pct": -6.43,
+     "mcap_prev": 356237422
+    },
+    {
+     "symbol": "CTY",
+     "name": "City Therapeutics, Inc. - Common Stock",
+     "exch": "NASDAQ",
+     "prev_close": 22.73,
+     "close": 21.28,
+     "pct": -6.38,
+     "mcap_prev": 1219116025
+    },
+    {
+     "symbol": "WOLF",
+     "name": "Wolfspeed, Inc. Common Stock New",
+     "exch": "NYSE",
+     "prev_close": 27.55,
+     "close": 25.8,
+     "pct": -6.35,
+     "mcap_prev": 1476180698
+    },
+    {
+     "symbol": "SVV",
+     "name": "Savers Value Village, Inc. Common Stock",
+     "exch": "NYSE",
+     "prev_close": 9.97,
+     "close": 9.34,
+     "pct": -6.32,
+     "mcap_prev": 1531555579
+    },
+    {
+     "symbol": "RJET",
+     "name": "Republic Airways Holdings Inc. - Common Stock",
+     "exch": "NASDAQ",
+     "prev_close": 19.44,
+     "close": 18.23,
+     "pct": -6.22,
+     "mcap_prev": 908826187
+    },
+    {
+     "symbol": "JACK",
+     "name": "Jack In The Box Inc. - Common Stock",
+     "exch": "NASDAQ",
+     "prev_close": 16.12,
+     "close": 15.12,
+     "pct": -6.2,
+     "mcap_prev": 311039591
+    },
+    {
+     "symbol": "FTAI",
+     "name": "FTAI Aviation Ltd. - Common Stock",
+     "exch": "NASDAQ",
+     "prev_close": 193.32,
+     "close": 181.34,
+     "pct": -6.2,
+     "mcap_prev": 19769210555
+    },
+    {
+     "symbol": "CRNC",
+     "name": "Cerence Inc. - Common Stock",
+     "exch": "NASDAQ",
+     "prev_close": 7.85,
+     "close": 7.375,
+     "pct": -6.05,
+     "mcap_prev": 365029211
+    },
+    {
+     "symbol": "VITL",
+     "name": "Vital Farms, Inc. - Common Stock",
+     "exch": "NASDAQ",
+     "prev_close": 9.86,
+     "close": 9.27,
+     "pct": -5.98,
+     "mcap_prev": 423349044
+    },
+    {
+     "symbol": "IA",
+     "name": "Innovative Solutions and Support, Inc. - Common Stock",
+     "exch": "NASDAQ",
+     "prev_close": 24.72,
+     "close": 23.28,
+     "pct": -5.83,
+     "mcap_prev": 442583778
+    },
+    {
+     "symbol": "FWRD",
+     "name": "Forward Air Corporation - Common Stock",
+     "exch": "NASDAQ",
+     "prev_close": 21.76,
+     "close": 20.52,
+     "pct": -5.7,
+     "mcap_prev": 734455082
+    },
+    {
+     "symbol": "ANT",
+     "name": "Anthropic, PBC - Class A Common Stock",
+     "exch": "NASDAQ",
+     "prev_close": 153.37,
+     "close": 144.7,
+     "pct": -5.65,
+     "mcap_prev": 1185566012122
+    }
+   ]
+  }
+ },
+ "candidates": {
+  "US_up": [
+   {
+    "theme": "구리 채굴 / Copper mining",
+    "related_in_top30": [
+     "FCX",
+     "HBM",
+     "SCCO",
+     "ERO",
+     "TECK"
+    ],
+    "media": [
+     "Reuters (via Investing.com)",
+     "Investing.com",
+     "Yahoo Finance",
+     "Grafa",
+     "Benzinga (NewsBreak)"
+    ],
+    "selected": true
+   },
+   {
+    "theme": "은 채굴 (SCZM,SSMR,MUX,SBSW)",
+    "selected": false,
+    "reason": "common catalyst not verified by articles; fewer related stocks than copper"
+   }
+  ],
+  "US_down": [
+   {
+    "theme": "항공 / Airlines",
+    "related_in_top30": [
+     "ULCC",
+     "ALK"
+    ],
+    "unverified_in_top30": [
+     "VLRS",
+     "RJET"
+    ],
+    "media": [
+     "Investing.com",
+     "Tickeron",
+     "Benzinga (title only, fetch 403)"
+    ],
+    "selected": true
+   }
+  ]
+ },
+ "events": {
+  "US_up": {
+   "event": "Trump proclamation: 15% Section 232 tariff on refined copper imports effective 2027-01-01 00:01 ET, 30% from 2028-01-01",
+   "occurred_local": "2026-12-30 evening ET (released Wednesday evening; Reuters report 20:55 CST = 21:55 ET)",
+   "occurred_kst": "no later than 2026-12-31 11:55 KST",
+   "session_close_kst": "2027-01-01 06:00 KST",
+   "before_close": true
+  },
+  "US_down": {
+   "event": "NYT report that Trump is weighing renewed major strikes on Iran; Brent/WTI surged",
+   "occurred_local": "late 2026-12-30 ET (per CNBC); no later than CNBC publish 2026-12-31 03:40 EST",
+   "occurred_kst": "no later than 2026-12-31 17:40 KST",
+   "session_close_kst": "2027-01-01 06:00 KST",
+   "before_close": true
+  }
+ },
+ "articles": [
+  {
+   "url": "https://www.investing.com/news/stock-market-news/copper-miners-rise-as-trump-announces-tariffs-on-refined-copper-imports-5108582",
+   "outlet": "Reuters via Investing.com",
+   "published": "2026-12-31 05:33 (site time)",
+   "use": "FCX,SCCO,HBM,ERO,TECK rose on tariff; Aslam skepticism"
+  },
+  {
+   "url": "https://ca.finance.yahoo.com/news/trump-signs-proclamation-imposing-15-025544123.html",
+   "outlet": "Reuters via Yahoo",
+   "published": "2026-12-30 20:55 CST = 2026-12-31 11:55 KST",
+   "use": "proclamation details"
+  },
+  {
+   "url": "https://finance.yahoo.com/markets/stocks/articles/trekor-metals-soars-14-freeport-161936042.html",
+   "outlet": "Yahoo Finance",
+   "published": "2026-12-31 10:19 CST = 2027-01-01 01:19 KST",
+   "use": "Freeport ~70% US refined copper + smelter, most to gain; Southern Copper Peru/Mexico faces duty, gains from global prices; CRU US stocks ~1 year of use"
+  },
+  {
+   "url": "https://ph.investing.com/news/stock-market-news/why-is-hudbay-minerals-stock-surging-today-93CH-2772435",
+   "outlet": "Investing.com",
+   "published": "2026-12-31 17:06 (site time)",
+   "use": "Hudbay Copper World Arizona with Mitsubishi, direct beneficiary"
+  },
+  {
+   "url": "https://grafa.com/en/news/united-states/copper-mining-stocks-rally-us-refined-copper-tariffs",
+   "outlet": "Grafa",
+   "published": "2026-12-31 10:53 (site time)",
+   "use": "FCX,SCCO,HBM,ERO,TECK; ores/concentrates/scrap excluded"
+  },
+  {
+   "url": "https://www.investing.com/news/stock-market-news/why-is-frontier-stock-sliding-today-93CH-5109025",
+   "outlet": "Investing.com",
+   "published": "2026-12-31 14:11 (site time)",
+   "use": "Frontier fell on oil spike from Iran strike report; ULCCs bore the brunt; fuel ~29% of Q3 opex"
+  },
+  {
+   "url": "https://tickeron.com/blogs/why-is-alaska-air-group-alk-stock-down-5-75-today-83961/",
+   "outlet": "Tickeron",
+   "published": "2026-12-31 12:10 ET = 2027-01-01 02:10 KST",
+   "use": "ALK fell on crude spike from Iran strike reports; least room to absorb another spike"
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "outlet": "CNBC",
+   "published": "2026-12-31 03:40 EST = 17:40 KST",
+   "use": "NYT report late Wednesday; no final decision, timing/scale unclear"
+  }
+ ],
+ "calendar": [
+  {
+   "time_local": "2027-01-01 00:01 ET",
+   "time_kst": "2027-01-01 14:01 KST",
+   "theme": "구리 채굴",
+   "event": "US 15% refined copper import tariff takes effect",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+  }
+ ],
+ "messages": {
+  "parent": "📊 **Daily Theme Brief** | 2027-01-01 (금)\n_최근 24시간 마감 정규장·뉴스 · 12/31 07:00 ~ 1/1 07:00 KST_\n\n**Today's Themes**\n\n🇰🇷 **Korea**\nNo trading session in this period\n\n🇺🇸 **US**\n_Regular session: 2026-12-31 (local trading day)_\n📈 **Up · Copper mining**\n• President Trump signed a proclamation imposing a 15% tariff on refined copper imports from Jan. 1.\n• As copper prices jumped, copper miners rose together.\n\n📉 **Down · Airlines**\n• Oil prices surged on a report that President Trump is weighing renewed strikes on Iran.\n• Airline shares fell together on worries about higher fuel costs.\n\n🗓️ **On Today's Calendar**\n• 1/1 14:01 KST · Copper mining — U.S. 15% tariff on refined copper imports takes effect\n\n**오늘의 테마**\n\n🇰🇷 **한국**\n거래 없음\n\n🇺🇸 **미국**\n_대상 정규장: 2026-12-31 (현지 거래일)_\n📈 **상승 · 구리 채굴**\n• 트럼프 대통령이 1월 1일부터 정제 구리 수입에 15% 관세를 매기는 포고문에 서명했다.\n• 구리 가격이 뛰자 구리 채굴 기업이 함께 올랐다.\n\n📉 **하락 · 항공**\n• 트럼프 대통령이 이란 재공습을 검토한다는 보도에 국제 유가가 급등했다.\n• 연료비 부담 우려가 커지며 항공사 주가가 함께 내렸다.\n\n🗓️ **오늘 확인할 일정**\n• 1/1 14:01 KST · 구리 채굴 — 미국 정제 구리 수입 관세 15% 발효\n\n🧵 테마별 자세한 내용과 핵심 영어 표현은 스레드에서 확인하세요.",
+  "us_up": "🇺🇸 **US · Copper mining / 미국 · 구리 채굴** 📈 Up / 상승\n_대상 정규장: 2026-12-31 (현지 거래일)_\n\n**Theme at a glance**\n• Companies that develop and run copper mines, supplying copper for power grids, wiring and electronics.\n\n**Related stocks**\n• Freeport-McMoRan — Produces most of America's refined copper and owns a domestic smelter, so it has the most to gain from a U.S. premium.\n• Hudbay Minerals — Broke ground on the Copper World mine in Arizona with Mitsubishi, cited as a direct beneficiary of support for domestic mining.\n• Southern Copper — Mines and refines in Peru and Mexico, so refined copper it ships to the U.S. faces the duty, but it gains from higher global prices.\n\n**Points to watch**\n• U.S. refined copper stocks cover about a year of use, so a U.S. premium may be slow to show up.\n• Copper ores, concentrates and scrap are excluded from the tariff.\n\n**테마 한눈에**\n• 구리 광산을 개발·운영해 전력망·전선·전자제품용 구리를 공급하는 산업이다.\n\n**관련 종목**\n• 프리포트맥모란 — 미국 정제 구리 대부분을 생산하고 국내 제련소를 보유해 미국 내 프리미엄의 수혜가 가장 큰 기업으로 꼽혔다.\n• 허드베이 미네랄스 — 미쓰비시와 애리조나 코퍼월드 광산을 착공해 미국 내 채굴 지원의 직접 수혜 기업으로 거론됐다.\n• 서던코퍼 — 페루·멕시코에서 채굴·정련해 미국으로 보내는 정제 구리는 관세를 내지만, 국제 구리 가격 상승의 혜택을 받는다.\n\n**함께 볼 점**\n• 미국 내 정제 구리 재고가 약 1년 사용분이라 미국 내 프리미엄이 더디게 나타날 수 있다.\n• 구리 광석·정광·스크랩은 관세 대상에서 빠졌다.\n\n📝 `has the most to gain` 가장 큰 이득을 볼 위치에 있다 · `Broke ground on` (break ground on) ~을 착공했다 · `slow to show up` 더디게 나타나는",
+  "us_down": "🇺🇸 **US · Airlines / 미국 · 항공** 📉 Down / 하락\n_대상 정규장: 2026-12-31 (현지 거래일)_\n\n**Theme at a glance**\n• Passenger and cargo air transport, where jet fuel is a major operating cost.\n\n**Related stocks**\n• Frontier Group — An ultra-low-cost carrier with a heavy fuel bill, cited among the airlines hit hardest by the oil spike.\n• Alaska Air Group — Named as the major U.S. carrier with the least room to absorb another fuel spike.\n\n**Points to watch**\n• According to the report, President Trump has yet to make a final decision, and the timing and scale remain unclear.\n\n**테마 한눈에**\n• 여객·화물 항공 운송 산업으로, 항공유가 주요 운영 비용이다.\n\n**관련 종목**\n• 프런티어 그룹 — 연료비 부담이 큰 초저가 항공사로, 유가 급등의 타격을 가장 크게 받은 항공사로 꼽혔다.\n• 알래스카 에어 그룹 — 미국 주요 항공사 중 또 한 번의 연료비 급등을 흡수할 여력이 가장 적은 곳으로 지목됐다.\n\n**함께 볼 점**\n• 보도에 따르면 트럼프 대통령은 아직 최종 결정을 내리지 않았고, 공격 시기와 규모도 불분명하다.\n\n📝 `ultra-low-cost carrier` 초저가 항공사 · `least room to absorb` 흡수할 여력이 가장 적은 · `has yet to make a final decision` 아직 최종 결정을 내리지 않았다"
+ },
+ "verified": true,
+ "posted": {}
+}
